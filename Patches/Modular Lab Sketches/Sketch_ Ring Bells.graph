@@ -1,0 +1,276 @@
+{
+	"version": 1,
+	"max_voices": 8,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"preset": {
+		"format": 1,
+		"id": "11c7122a-2954-5170-9ba2-f36f0f23eed4",
+		"kind": "patch",
+		"name": "Sketch: Ring Bells",
+		"author": "Ilario De Angelis",
+		"description": "FM bells with a ring-modulated shimmer: an inharmonic modulator on the pitch and a ring oscillator on the amplitude.",
+		"category": "Bell & Mallet",
+		"tags": [
+			"Bright",
+			"FM",
+			"Poly",
+			"Ambient"
+		],
+		"created": "2026-12-01T00:00:00Z",
+		"modified": "2026-12-01T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"MIDIIn_Keys": {
+			"type": "NodeMIDIIn",
+			"params": {
+				"bend_range": 2.0
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"Oscillator_Modulator": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": 17.0,
+				"detune": 36.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 48.0
+		},
+		"ADSR_Strike": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1.0,
+				"decay_ms": 1200.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 600.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 960.0,
+			"position_y": 48.0
+		},
+		"Oscillator_Carrier": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": 0.0,
+				"detune": 0.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 816.0
+		},
+		"Oscillator_Ring": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": 31.0,
+				"detune": -14.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 1200.0
+		},
+		"Gain_Ring": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.5
+			},
+			"position_x": 960.0,
+			"position_y": 816.0
+		},
+		"ADSR_Amp": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1.0,
+				"decay_ms": 3000.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 1500.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 816.0
+		},
+		"Delay_Echo": {
+			"type": "NodeDelay",
+			"params": {
+				"interval": 420.0,
+				"feedback": 0.25,
+				"mix": 0.15
+			},
+			"position_x": 1824.0,
+			"position_y": 816.0
+		},
+		"Reverb_Hall": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 2,
+				"size": 0.8,
+				"decay": 0.7,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.35
+			},
+			"position_x": 2256.0,
+			"position_y": 816.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 0.8
+			},
+			"position_x": 2688.0,
+			"position_y": 816.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Modulator",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Strike",
+			"to_port": 1
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Carrier",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Ring",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Amp",
+			"to_port": 1
+		},
+		{
+			"from_node": "Oscillator_Modulator",
+			"from_port": 0,
+			"to_node": "ADSR_Strike",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Carrier",
+			"from_port": 0,
+			"to_node": "Gain_Ring",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Ring",
+			"from_port": 0,
+			"to_node": "ADSR_Amp",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Amp",
+			"from_port": 0,
+			"to_node": "Delay_Echo",
+			"to_port": 0
+		},
+		{
+			"from_node": "Delay_Echo",
+			"from_port": 0,
+			"to_node": "Reverb_Hall",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Hall",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "ADSR_Strike",
+			"source_port": 0,
+			"target_node": "Oscillator_Carrier",
+			"target_port": 2,
+			"depth": 600.0,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "audio",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -600.0,
+			"max_value": 600.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "FM strike",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 2,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "Oscillator_Ring",
+			"source_port": 0,
+			"target_node": "Gain_Ring",
+			"target_port": 1,
+			"depth": 0.5,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "audio",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -0.5,
+			"max_value": 0.5,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#a9b36a",
+			"label": "ring modulation",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}

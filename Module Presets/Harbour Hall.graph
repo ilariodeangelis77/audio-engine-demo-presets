@@ -1,0 +1,42 @@
+{
+	"version": 1,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"preset": {
+		"format": 1,
+		"id": "13b477ba-7f25-554b-9fa8-a278f9915af7",
+		"kind": "module",
+		"name": "Harbour Hall",
+		"author": "Ilario De Angelis",
+		"description": "A large, gently moving hall with a little pre-delay.",
+		"category": "FX & Texture",
+		"tags": [
+			"Wide",
+			"Ambient"
+		],
+		"module_type": "NodeReverb",
+		"created": "2026-12-01T00:00:00Z",
+		"modified": "2026-12-01T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"Reverb": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 2,
+				"size": 0.85,
+				"decay": 0.75,
+				"diffusion": 0.8,
+				"pre_delay": 35.0,
+				"motion": 0.3,
+				"mix": 0.35
+			},
+			"position_x": 96.0,
+			"position_y": 48.0
+		}
+	},
+	"connections": [],
+	"modulation_routes": []
+}

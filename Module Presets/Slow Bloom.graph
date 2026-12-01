@@ -1,0 +1,41 @@
+{
+	"version": 1,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"preset": {
+		"format": 1,
+		"id": "f318fb78-28a9-56ca-9aee-d8d77401edc0",
+		"kind": "module",
+		"name": "Slow Bloom",
+		"author": "Ilario De Angelis",
+		"description": "A slow pad envelope: two-second attack, long release.",
+		"category": "Utility",
+		"tags": [
+			"Soft",
+			"Evolving"
+		],
+		"module_type": "NodeADSR",
+		"created": "2026-12-01T00:00:00Z",
+		"modified": "2026-12-01T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"ADSR": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 2200.0,
+				"decay_ms": 1500.0,
+				"sustain_lvl": 0.9,
+				"release_ms": 3000.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 96.0,
+			"position_y": 48.0
+		}
+	},
+	"connections": [],
+	"modulation_routes": []
+}

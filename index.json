@@ -1,0 +1,547 @@
+{
+	"format": 1,
+	"id": "audio-engine-demo-presets",
+	"name": "Audio Engine Demo Presets",
+	"author": "Ilario De Angelis",
+	"description": "The example library of the Audio Engine preset manager, made real: patches, snippets and module presets built only from the engine's own modules.",
+	"homepage": "https://github.com/ilariodeangelis77/audio-engine-demo-presets",
+	"license": "CC-BY-4.0",
+	"updated": "2026-12-01T11:38:02Z",
+	"presets": [
+		{
+			"path": "Module Presets/Glacial Drift.graph",
+			"id": "f675c436-ec6d-5d81-92a6-9cb45df3267e",
+			"version": 1,
+			"sha256": "fd8cdf478b32573e458e24595684cb9aa50b04a4636ca270a3f323bc4b8904b2",
+			"size": 955,
+			"kind": "module",
+			"name": "Glacial Drift",
+			"category": "Utility",
+			"tags": [
+				"Evolving",
+				"Ambient"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Module Presets/Harbour Hall.graph",
+			"id": "13b477ba-7f25-554b-9fa8-a278f9915af7",
+			"version": 1,
+			"sha256": "fddf5084bb168d2b8f199801aee2906d9ed2a47fde91df38069cf76a766b1b96",
+			"size": 873,
+			"kind": "module",
+			"name": "Harbour Hall",
+			"category": "FX & Texture",
+			"tags": [
+				"Wide",
+				"Ambient"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Module Presets/Haze Lowpass.graph",
+			"id": "a4e07263-c94d-5cdf-8f95-3724efe269b8",
+			"version": 1,
+			"sha256": "c85e0cf35e301b10a5a470616102ac1701c3ed41283e5bae2b1870e4889ffb79",
+			"size": 872,
+			"kind": "module",
+			"name": "Haze Lowpass",
+			"category": "Utility",
+			"tags": [
+				"Warm",
+				"Retro"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Module Presets/Slow Bloom.graph",
+			"id": "f318fb78-28a9-56ca-9aee-d8d77401edc0",
+			"version": 1,
+			"sha256": "fa0f6b31eae713d91907175085a9299c986cfddbda7fed4996c30dd577c51ca4",
+			"size": 875,
+			"kind": "module",
+			"name": "Slow Bloom",
+			"category": "Utility",
+			"tags": [
+				"Soft",
+				"Evolving"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Essentials/Brass Stab Swell.graph",
+			"id": "6c7d8edb-6543-5717-a011-5bd39efa3019",
+			"version": 1,
+			"sha256": "2865e5ddf4c119ff5918e1ef520c1e38111fab547c9617ec84661fbcff3759ec",
+			"size": 12656,
+			"kind": "patch",
+			"name": "Brass Stab Swell",
+			"category": "Brass & Wind",
+			"tags": [
+				"Bright",
+				"Poly",
+				"Velocity",
+				"Aftertouch",
+				"Retro"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Essentials/Glass Pad.graph",
+			"id": "b661d7b3-8373-5448-97a4-fbe77e4772a9",
+			"version": 1,
+			"sha256": "bdede7a7d277f4a681c41f9e82476f5c7535b8e4ee64b87d7197a4ab100eaa65",
+			"size": 15784,
+			"kind": "patch",
+			"name": "Glass Pad",
+			"category": "Pad",
+			"tags": [
+				"Warm",
+				"Evolving",
+				"Wide",
+				"Mod wheel",
+				"Cinematic"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Essentials/Hammond Tonewheel Leslie.graph",
+			"id": "dff23395-7b0b-5264-9f5f-135660cf2f27",
+			"version": 1,
+			"sha256": "c58bf1d41f320ad1d74c01e75e0be4ac134113cc06acdcacb356fde24ebd3b9b",
+			"size": 17695,
+			"kind": "patch",
+			"name": "Hammond Tonewheel Leslie",
+			"category": "Keys",
+			"tags": [
+				"Warm",
+				"Poly",
+				"Mod wheel",
+				"Retro"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Essentials/Orbit Bass.graph",
+			"id": "afb6ab31-0a55-584d-9a37-df9cdf7dfa53",
+			"version": 1,
+			"sha256": "bb8e261386c4d19ac18f338e633dc012493c1f0186fb68a9250ab5df04c92d33",
+			"size": 5416,
+			"kind": "patch",
+			"name": "Orbit Bass",
+			"category": "Bass",
+			"tags": [
+				"Dark",
+				"Mono",
+				"Tempo-synced",
+				"Analog-style"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Essentials/Slow Bloom Keys.graph",
+			"id": "548037e5-0ae2-5efa-b2cb-0977e183e02b",
+			"version": 1,
+			"sha256": "289f19ea860e3d495e5892c8744da2a801c1857f61d777e2d748ffb600cbe9d3",
+			"size": 11910,
+			"kind": "patch",
+			"name": "Slow Bloom Keys",
+			"category": "Keys",
+			"tags": [
+				"Warm",
+				"Evolving",
+				"Poly",
+				"Velocity"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Experiments/Cryogenic Freeze Space Drone.graph",
+			"id": "06c7d7a3-1b0e-54e3-8a9e-8c7b89c15d71",
+			"version": 1,
+			"sha256": "cc8fbe53b9ed22e6a71c7522187e04a35d5b7c797d788bbb11607e1307bb5b60",
+			"size": 11867,
+			"kind": "patch",
+			"name": "Cryogenic Freeze Space Drone",
+			"category": "Drone & Atmosphere",
+			"tags": [
+				"Dark",
+				"Evolving",
+				"Wide",
+				"Granular",
+				"Cinematic"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Experiments/Cryogenic Freeze.graph",
+			"id": "12f75cc5-d6fb-5964-a210-7271525d84a0",
+			"version": 1,
+			"sha256": "07c321b52a34115226874e69d95991c3c8652bca62aae6cf0a3c63df13a3503e",
+			"size": 5689,
+			"kind": "patch",
+			"name": "Cryogenic Freeze",
+			"category": "FX & Texture",
+			"tags": [
+				"Static",
+				"Granular",
+				"Mod wheel",
+				"Wide"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Experiments/Lost Reveries Blackhole Pad.graph",
+			"id": "b6982e86-dd50-5c30-ae9d-13383084f6f4",
+			"version": 1,
+			"sha256": "129dbcd9f77364498ae08eac706d2b821c558be0a08c24c5f1b4316a25f46d74",
+			"size": 10675,
+			"kind": "patch",
+			"name": "Lost Reveries Blackhole Pad",
+			"category": "Pad",
+			"tags": [
+				"Dark",
+				"Evolving",
+				"Wide",
+				"Ambient",
+				"lofi tape"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Experiments/Mutating Jungle Breakbeat Pad.graph",
+			"id": "934a73b7-9bc6-58ce-a141-0ab3905199f2",
+			"version": 1,
+			"sha256": "5c7c03032f2e66e4cc82f271f1057ed37b81fdef6582ad1c2294d64dd076027e",
+			"size": 8588,
+			"kind": "patch",
+			"name": "Mutating Jungle Breakbeat Pad",
+			"category": "Arp & Sequence",
+			"tags": [
+				"Dark",
+				"Rhythmic",
+				"Evolving",
+				"Tempo-synced",
+				"Noise"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Grid Basics/Basic Saw Lead.graph",
+			"id": "81e6e6a2-8a4c-5d4b-af45-4880739f3fff",
+			"version": 1,
+			"sha256": "1ceb070b42f4d6ea82ce3af45179de7c66cc9ebcd1facded83277651ec0f43a1",
+			"size": 3347,
+			"kind": "patch",
+			"name": "Basic Saw Lead",
+			"category": "Lead",
+			"tags": [
+				"Bright",
+				"Mono",
+				"Analog-style"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Grid Basics/Basic Sub.graph",
+			"id": "54ca3fcf-bf86-546f-afee-7b62d0c3856f",
+			"version": 1,
+			"sha256": "43b7f9b1b0ed4981ecd4aa4c7a0274dc38cfc1cd3ada81bf752776a41e351ed8",
+			"size": 3038,
+			"kind": "patch",
+			"name": "Basic Sub",
+			"category": "Bass",
+			"tags": [
+				"Clean",
+				"Dark",
+				"Mono"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Modular Lab Sketches/Sketch_ FM Growl.graph",
+			"id": "250ab9ed-fdcb-524b-b155-4f0fabea94d4",
+			"version": 1,
+			"sha256": "f56911bab001e715c4675f26f511890ffb6539421134a89aef8ba2981dd5f312",
+			"size": 5697,
+			"kind": "patch",
+			"name": "Sketch: FM Growl",
+			"category": "Bass",
+			"tags": [
+				"Aggressive",
+				"Dirty",
+				"FM",
+				"Mono",
+				"Tempo-synced"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Modular Lab Sketches/Sketch_ Ring Bells.graph",
+			"id": "11c7122a-2954-5170-9ba2-f36f0f23eed4",
+			"version": 1,
+			"sha256": "76fcf34b73ad594edad1db67b3cf0bd6d9f514f633122b22ab8034d442fe4ecc",
+			"size": 5567,
+			"kind": "patch",
+			"name": "Sketch: Ring Bells",
+			"category": "Bell & Mallet",
+			"tags": [
+				"Bright",
+				"FM",
+				"Poly",
+				"Ambient"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Night Shift Pads/Harbour Lights.graph",
+			"id": "eb6641ae-664d-5954-b8ca-1995f41f52ca",
+			"version": 1,
+			"sha256": "a009e904e6b51fcdf2dc5e6409bb35fdc3968c6d56a9e9d6323e411acc1bc055",
+			"size": 9496,
+			"kind": "patch",
+			"name": "Harbour Lights",
+			"category": "Keys",
+			"tags": [
+				"Warm",
+				"Poly",
+				"FM",
+				"Ambient"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Night Shift Pads/Midnight Arp.graph",
+			"id": "60c9a1af-44b3-5223-8119-9d6f79a92953",
+			"version": 1,
+			"sha256": "5dc0fa6e188d93567d1d268c7b44c9f37e2d9242b4c19200fd7924785d05fb80",
+			"size": 10197,
+			"kind": "patch",
+			"name": "Midnight Arp",
+			"category": "Arp & Sequence",
+			"tags": [
+				"Dark",
+				"Rhythmic",
+				"Tempo-synced",
+				"Poly"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Night Shift Pads/Neon Rain.graph",
+			"id": "3a556455-29a3-5105-b7ae-f5edc131fc86",
+			"version": 1,
+			"sha256": "31f008851b1b47de039eac38ec153ac68f103dbc1e7ae99d53551e528ef85e64",
+			"size": 10973,
+			"kind": "patch",
+			"name": "Neon Rain",
+			"category": "Lead",
+			"tags": [
+				"Bright",
+				"Mono",
+				"Mod wheel",
+				"Modern"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Night Shift Pads/Night Bus Keys.graph",
+			"id": "d2f12417-a6f4-5cf6-aff4-9d08fbac8967",
+			"version": 1,
+			"sha256": "ef3d3c1e2f346eab0fedfd745355cbc7ea40f3a229701185f01c63fc85134505",
+			"size": 12181,
+			"kind": "patch",
+			"name": "Night Bus Keys",
+			"category": "Keys",
+			"tags": [
+				"Warm",
+				"Dirty",
+				"Poly",
+				"Retro"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Night Shift Pads/Salt Flats.graph",
+			"id": "90e092bb-e747-56c4-beae-6759d5454ba4",
+			"version": 1,
+			"sha256": "b7596035a3bf811f6f7c3fa72d0bfde563f0c777f5be5aa336dee43e045d4fe2",
+			"size": 9497,
+			"kind": "patch",
+			"name": "Salt Flats",
+			"category": "Pad",
+			"tags": [
+				"Bright",
+				"Wide",
+				"Static",
+				"Ambient"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Night Shift Pads/Sodium Haze.graph",
+			"id": "cec7586a-7a02-50cf-a54c-f8f12a0257de",
+			"version": 1,
+			"sha256": "b4e598af9d7d7a53faf23d1a56a767188eda30243ee0bc3df4cdba0f990d6192",
+			"size": 11601,
+			"kind": "patch",
+			"name": "Sodium Haze",
+			"category": "Pad",
+			"tags": [
+				"Warm",
+				"Evolving",
+				"Wide",
+				"Retro"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Night Shift Pads/Tidal Choir.graph",
+			"id": "b44401fd-335d-5d81-be83-523597ec9ef8",
+			"version": 1,
+			"sha256": "6bb94a9804f02f947668ac4bbf78be4089b4acc23c5a609b7b5bd88a29eba392",
+			"size": 12865,
+			"kind": "patch",
+			"name": "Tidal Choir",
+			"category": "Vocal",
+			"tags": [
+				"Soft",
+				"Evolving",
+				"Wide",
+				"Ambient"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Tape & Dust/Dust Halo.graph",
+			"id": "309e892c-d080-59d0-8251-aaf33422ee81",
+			"version": 1,
+			"sha256": "938878a3e5b2c03c03de3032b9d1ca9c2ba88a5c919f38fbb4ba516c6b88fb94",
+			"size": 7600,
+			"kind": "patch",
+			"name": "Dust Halo",
+			"category": "Drone & Atmosphere",
+			"tags": [
+				"Soft",
+				"Evolving",
+				"Retro",
+				"Noise"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Tape & Dust/Kelp Forest.graph",
+			"id": "81b3a346-9d19-5c7b-b8a8-06173feea098",
+			"version": 1,
+			"sha256": "834f6213b6166283aa93136c903c312abecd7f6ce8fc7452f55a9f9d1f77ab03",
+			"size": 6719,
+			"kind": "patch",
+			"name": "Kelp Forest",
+			"category": "FX & Texture",
+			"tags": [
+				"Dark",
+				"Evolving",
+				"Wide",
+				"Noise",
+				"Ambient"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Tape & Dust/Wow and Flutter.graph",
+			"id": "b82811a6-ce52-5274-ad55-ad7cbfecf391",
+			"version": 1,
+			"sha256": "de4e211a82857201b8f64e3c8a9aa0b2827c1c03d8228dc7b169cb13e963b66e",
+			"size": 7402,
+			"kind": "patch",
+			"name": "Wow and Flutter",
+			"category": "Keys",
+			"tags": [
+				"Warm",
+				"Dirty",
+				"Poly",
+				"Retro"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Snippets/Blackhole Tail.graph",
+			"id": "8d6c4ce9-9bb1-5317-af61-7342ea1cedb2",
+			"version": 1,
+			"sha256": "198044c094326e7231e23430b0cc2601e65a83b5aabafce0612a77215cf954c9",
+			"size": 1976,
+			"kind": "snippet",
+			"name": "Blackhole Tail",
+			"category": "FX & Texture",
+			"tags": [
+				"Dark",
+				"Wide",
+				"Ambient"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Snippets/Rotor Cabinet.graph",
+			"id": "bebb750b-14bd-5a22-b467-ae0b78235ffb",
+			"version": 1,
+			"sha256": "9372daa2336bd32e0f80efbdc0f790783b748fbb0d4b5500c31bd5c0c3dd2b24",
+			"size": 4252,
+			"kind": "snippet",
+			"name": "Rotor Cabinet",
+			"category": "FX & Texture",
+			"tags": [
+				"Warm",
+				"Wide",
+				"Retro"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Snippets/Tape Wobble.graph",
+			"id": "1e444666-485e-5fc5-bdcc-b20a2249719b",
+			"version": 1,
+			"sha256": "027abd8c2b4ff20d1bf8ac2570d029467c24dd7a9c1177bd9fa130dc9c50c7fd",
+			"size": 3561,
+			"kind": "snippet",
+			"name": "Tape Wobble",
+			"category": "FX & Texture",
+			"tags": [
+				"Warm",
+				"Dirty",
+				"Retro"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		}
+	],
+	"files": []
+}

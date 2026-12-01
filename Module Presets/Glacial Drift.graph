@@ -1,0 +1,45 @@
+{
+	"version": 1,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"preset": {
+		"format": 1,
+		"id": "f675c436-ec6d-5d81-92a6-9cb45df3267e",
+		"kind": "module",
+		"name": "Glacial Drift",
+		"author": "Ilario De Angelis",
+		"description": "A very slow sine (0.06 Hz) for cutoff and width drift.",
+		"category": "Utility",
+		"tags": [
+			"Evolving",
+			"Ambient"
+		],
+		"module_type": "NodeLFO",
+		"created": "2026-12-01T00:00:00Z",
+		"modified": "2026-12-01T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"LFO": {
+			"type": "NodeLFO",
+			"params": {
+				"frequency": 0.06,
+				"waveform": 0,
+				"polarity": 0,
+				"range_mode": 0,
+				"mode": 0,
+				"rate_mode": 0,
+				"trigger_mode": 0,
+				"phase_offset": 0.0,
+				"output_scale": 1.0,
+				"sync_division_beats": 1.0
+			},
+			"position_x": 96.0,
+			"position_y": 48.0
+		}
+	},
+	"connections": [],
+	"modulation_routes": []
+}

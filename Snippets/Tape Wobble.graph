@@ -1,0 +1,166 @@
+{
+	"version": 1,
+	"max_voices": 8,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"graph_role": "full_graph",
+	"preset": {
+		"format": 1,
+		"id": "1e444666-485e-5fc5-bdcc-b20a2249719b",
+		"kind": "snippet",
+		"name": "Tape Wobble",
+		"author": "Ilario De Angelis",
+		"description": "A tape stand-in to put after any voice: a driven low-pass and a chorus whose delay wows and flutters.",
+		"category": "FX & Texture",
+		"tags": [
+			"Warm",
+			"Dirty",
+			"Retro"
+		],
+		"created": "2026-12-01T00:00:00Z",
+		"modified": "2026-12-01T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"Filter_TapeHead": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 0,
+				"cutoff": 6000.0,
+				"resonance": 0.7,
+				"slope": 0,
+				"drive": 0.5,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 96.0,
+			"position_y": 48.0
+		},
+		"Chorus_Wow": {
+			"type": "NodeChorus",
+			"params": {
+				"rate_hz": 0.5,
+				"depth_ms": 2.0,
+				"delay_ms": 10.0,
+				"mix": 0.5,
+				"feedback": 0.0
+			},
+			"position_x": 528.0,
+			"position_y": 48.0
+		},
+		"LFO_Wow": {
+			"type": "NodeLFO",
+			"params": {
+				"frequency": 0.45,
+				"waveform": 0,
+				"polarity": 0,
+				"range_mode": 0,
+				"mode": 0,
+				"rate_mode": 0,
+				"trigger_mode": 0,
+				"phase_offset": 0.0,
+				"output_scale": 1.0,
+				"sync_division_beats": 1.0
+			},
+			"position_x": 96.0,
+			"position_y": 432.0
+		},
+		"LFO_Flutter": {
+			"type": "NodeLFO",
+			"params": {
+				"frequency": 7.0,
+				"waveform": 0,
+				"polarity": 0,
+				"range_mode": 0,
+				"mode": 0,
+				"rate_mode": 0,
+				"trigger_mode": 0,
+				"phase_offset": 0.0,
+				"output_scale": 1.0,
+				"sync_division_beats": 1.0
+			},
+			"position_x": 528.0,
+			"position_y": 432.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "Filter_TapeHead",
+			"from_port": 0,
+			"to_node": "Chorus_Wow",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Wow",
+			"source_port": 0,
+			"target_node": "Chorus_Wow",
+			"target_port": 3,
+			"depth": 2.0,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -2.0,
+			"max_value": 2.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "wow",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 2,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Flutter",
+			"source_port": 0,
+			"target_node": "Chorus_Wow",
+			"target_port": 2,
+			"depth": 0.5,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -0.5,
+			"max_value": 0.5,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#a9b36a",
+			"label": "flutter",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}

@@ -1,0 +1,558 @@
+{
+	"version": 1,
+	"max_voices": 1,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"snapshots": {
+		"format": 1,
+		"list": [
+			{
+				"id": 1,
+				"name": "Drizzle",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Oscillator_SawA": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -8.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_SawB": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 8.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Spark": {
+						"waveform": 1,
+						"transpose": 12.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Gain_SawA": {
+						"gain": 0.3
+					},
+					"Gain_SawB": {
+						"gain": 0.3
+					},
+					"Gain_Spark": {
+						"gain": 0.1
+					},
+					"Filter_Neon": {
+						"mode": 0,
+						"cutoff": 1600.0,
+						"resonance": 1.0,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 5.0,
+						"decay_ms": 300.0,
+						"sustain_lvl": 0.8,
+						"release_ms": 250.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"LFO_Vibrato": {
+						"frequency": 5.5,
+						"waveform": 0,
+						"polarity": 0,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 1.0
+					},
+					"Delay_Rain": {
+						"interval": 333.0,
+						"feedback": 0.55,
+						"mix": 0.4
+					},
+					"Reverb_Plate": {
+						"type": 3,
+						"size": 0.5,
+						"decay": 0.55,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.25
+					},
+					"Output_Main": {
+						"volume": 0.8
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 2,
+				"name": "Downpour",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Oscillator_SawA": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -8.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_SawB": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 8.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Spark": {
+						"waveform": 1,
+						"transpose": 12.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Gain_SawA": {
+						"gain": 0.3
+					},
+					"Gain_SawB": {
+						"gain": 0.3
+					},
+					"Gain_Spark": {
+						"gain": 0.1
+					},
+					"Filter_Neon": {
+						"mode": 0,
+						"cutoff": 5200.0,
+						"resonance": 3.0,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 5.0,
+						"decay_ms": 300.0,
+						"sustain_lvl": 0.8,
+						"release_ms": 250.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"LFO_Vibrato": {
+						"frequency": 5.5,
+						"waveform": 0,
+						"polarity": 0,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 1.0
+					},
+					"Delay_Rain": {
+						"interval": 333.0,
+						"feedback": 0.3,
+						"mix": 0.2
+					},
+					"Reverb_Plate": {
+						"type": 3,
+						"size": 0.5,
+						"decay": 0.55,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.25
+					},
+					"Output_Main": {
+						"volume": 0.8
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			}
+		],
+		"excluded": [],
+		"last_id": 2,
+		"morph": {
+			"mode": "ab",
+			"a": 1,
+			"b": 2,
+			"position": 0.0,
+			"corners": [
+				1,
+				2,
+				0,
+				0
+			],
+			"x": 0.0,
+			"y": 0.0,
+			"driver": null
+		}
+	},
+	"preset": {
+		"format": 1,
+		"id": "3a556455-29a3-5105-b7ae-f5edc131fc86",
+		"kind": "patch",
+		"name": "Neon Rain",
+		"author": "Ilario De Angelis",
+		"description": "A detuned mono lead with echoes falling behind it; the mod wheel brings in vibrato. Drizzle is soft and wet; Downpour is bright and biting.",
+		"category": "Lead",
+		"tags": [
+			"Bright",
+			"Mono",
+			"Mod wheel",
+			"Modern"
+		],
+		"created": "2026-12-01T00:00:00Z",
+		"modified": "2026-12-01T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"MIDIIn_Keys": {
+			"type": "NodeMIDIIn",
+			"params": {
+				"bend_range": 2.0
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"Oscillator_SawA": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 0.0,
+				"detune": -8.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 48.0
+		},
+		"Oscillator_SawB": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 0.0,
+				"detune": 8.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 432.0
+		},
+		"Oscillator_Spark": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 1,
+				"transpose": 12.0,
+				"detune": 0.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 816.0
+		},
+		"Gain_SawA": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.3
+			},
+			"position_x": 960.0,
+			"position_y": 48.0
+		},
+		"Gain_SawB": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.3
+			},
+			"position_x": 960.0,
+			"position_y": 432.0
+		},
+		"Gain_Spark": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.1
+			},
+			"position_x": 960.0,
+			"position_y": 816.0
+		},
+		"Filter_Neon": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 0,
+				"cutoff": 1600.0,
+				"resonance": 1.0,
+				"slope": 1,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 432.0
+		},
+		"ADSR_Amp": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 5.0,
+				"decay_ms": 300.0,
+				"sustain_lvl": 0.8,
+				"release_ms": 250.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 432.0
+		},
+		"LFO_Vibrato": {
+			"type": "NodeLFO",
+			"params": {
+				"frequency": 5.5,
+				"waveform": 0,
+				"polarity": 0,
+				"range_mode": 0,
+				"mode": 0,
+				"rate_mode": 0,
+				"trigger_mode": 0,
+				"phase_offset": 0.0,
+				"output_scale": 1.0,
+				"sync_division_beats": 1.0
+			},
+			"position_x": 960.0,
+			"position_y": 1200.0
+		},
+		"Delay_Rain": {
+			"type": "NodeDelay",
+			"params": {
+				"interval": 333.0,
+				"feedback": 0.55,
+				"mix": 0.4
+			},
+			"position_x": 2256.0,
+			"position_y": 432.0
+		},
+		"Reverb_Plate": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 3,
+				"size": 0.5,
+				"decay": 0.55,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.25
+			},
+			"position_x": 2688.0,
+			"position_y": 432.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 0.8
+			},
+			"position_x": 3120.0,
+			"position_y": 432.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_SawA",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_SawB",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Spark",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Amp",
+			"to_port": 1
+		},
+		{
+			"from_node": "Oscillator_SawA",
+			"from_port": 0,
+			"to_node": "Gain_SawA",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_SawA",
+			"from_port": 0,
+			"to_node": "Filter_Neon",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_SawB",
+			"from_port": 0,
+			"to_node": "Gain_SawB",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_SawB",
+			"from_port": 0,
+			"to_node": "Filter_Neon",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Spark",
+			"from_port": 0,
+			"to_node": "Gain_Spark",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Spark",
+			"from_port": 0,
+			"to_node": "Filter_Neon",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Neon",
+			"from_port": 0,
+			"to_node": "ADSR_Amp",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Amp",
+			"from_port": 0,
+			"to_node": "Delay_Rain",
+			"to_port": 0
+		},
+		{
+			"from_node": "Delay_Rain",
+			"from_port": 0,
+			"to_node": "Reverb_Plate",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Plate",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Vibrato",
+			"source_port": 0,
+			"target_node": "Oscillator_SawA",
+			"target_port": 2,
+			"depth": 4.0,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -4.0,
+			"max_value": 4.0,
+			"slew_ms": 0.0,
+			"has_scale_source": true,
+			"scale_node": "MIDIIn_Keys",
+			"scale_port": 4,
+			"ui_color": "#73c8ff",
+			"label": "vibrato on the mod wheel",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 2,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Vibrato",
+			"source_port": 0,
+			"target_node": "Oscillator_SawB",
+			"target_port": 2,
+			"depth": 4.0,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -4.0,
+			"max_value": 4.0,
+			"slew_ms": 0.0,
+			"has_scale_source": true,
+			"scale_node": "MIDIIn_Keys",
+			"scale_port": 4,
+			"ui_color": "#a9b36a",
+			"label": "vibrato on the mod wheel",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 3,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Vibrato",
+			"source_port": 0,
+			"target_node": "Oscillator_Spark",
+			"target_port": 2,
+			"depth": 4.0,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -4.0,
+			"max_value": 4.0,
+			"slew_ms": 0.0,
+			"has_scale_source": true,
+			"scale_node": "MIDIIn_Keys",
+			"scale_port": 4,
+			"ui_color": "#c18cff",
+			"label": "vibrato on the mod wheel",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}

@@ -1,0 +1,524 @@
+{
+	"version": 1,
+	"max_voices": 8,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"snapshots": {
+		"format": 1,
+		"list": [
+			{
+				"id": 1,
+				"name": "Noon",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Oscillator_TriA": {
+						"waveform": 3,
+						"transpose": 0.0,
+						"detune": -5.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_TriB": {
+						"waveform": 3,
+						"transpose": 0.0,
+						"detune": 5.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Glint": {
+						"waveform": 2,
+						"transpose": 12.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Noise_Air": {
+						"color": 0.5
+					},
+					"Gain_TriA": {
+						"gain": 0.3
+					},
+					"Gain_TriB": {
+						"gain": 0.3
+					},
+					"Gain_Glint": {
+						"gain": 0.08
+					},
+					"Gain_Air": {
+						"gain": 0.03
+					},
+					"Filter_Horizon": {
+						"mode": 1,
+						"cutoff": 180.0,
+						"resonance": 0.7,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Filter_Sun": {
+						"mode": 0,
+						"cutoff": 7500.0,
+						"resonance": 0.7,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 1200.0,
+						"decay_ms": 1000.0,
+						"sustain_lvl": 0.9,
+						"release_ms": 3000.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Phaser_Heat": {
+						"rate_hz": 0.07,
+						"center_hz": 1200.0,
+						"depth": 0.6,
+						"feedback": 0.3,
+						"mix": 0.3
+					},
+					"Stereo_Width": {
+						"mid_gain": 0.0,
+						"side_gain": 4.0,
+						"pan": 0.0
+					},
+					"Reverb_Hall": {
+						"type": 2,
+						"size": 0.9,
+						"decay": 0.75,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.4
+					},
+					"Output_Main": {
+						"volume": 0.8
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 2,
+				"name": "Dusk",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Oscillator_TriA": {
+						"waveform": 3,
+						"transpose": 0.0,
+						"detune": -5.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_TriB": {
+						"waveform": 3,
+						"transpose": 0.0,
+						"detune": 5.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Glint": {
+						"waveform": 2,
+						"transpose": 12.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Noise_Air": {
+						"color": 0.5
+					},
+					"Gain_TriA": {
+						"gain": 0.3
+					},
+					"Gain_TriB": {
+						"gain": 0.3
+					},
+					"Gain_Glint": {
+						"gain": 0.08
+					},
+					"Gain_Air": {
+						"gain": 0.03
+					},
+					"Filter_Horizon": {
+						"mode": 1,
+						"cutoff": 180.0,
+						"resonance": 0.7,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Filter_Sun": {
+						"mode": 0,
+						"cutoff": 2200.0,
+						"resonance": 0.7,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 1200.0,
+						"decay_ms": 1000.0,
+						"sustain_lvl": 0.9,
+						"release_ms": 3000.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Phaser_Heat": {
+						"rate_hz": 0.07,
+						"center_hz": 1200.0,
+						"depth": 0.6,
+						"feedback": 0.3,
+						"mix": 0.5
+					},
+					"Stereo_Width": {
+						"mid_gain": 0.0,
+						"side_gain": 2.0,
+						"pan": 0.0
+					},
+					"Reverb_Hall": {
+						"type": 2,
+						"size": 0.9,
+						"decay": 0.75,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.4
+					},
+					"Output_Main": {
+						"volume": 0.8
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			}
+		],
+		"excluded": [],
+		"last_id": 2,
+		"morph": {
+			"mode": "ab",
+			"a": 1,
+			"b": 2,
+			"position": 0.0,
+			"corners": [
+				1,
+				2,
+				0,
+				0
+			],
+			"x": 0.0,
+			"y": 0.0,
+			"driver": null
+		}
+	},
+	"preset": {
+		"format": 1,
+		"id": "90e092bb-e747-56c4-beae-6759d5454ba4",
+		"kind": "patch",
+		"name": "Salt Flats",
+		"author": "Ilario De Angelis",
+		"description": "A wide, airy triangle pad with a breath of noise and a slow phaser over a flat horizon. Noon is open and wide; Dusk is darker.",
+		"category": "Pad",
+		"tags": [
+			"Bright",
+			"Wide",
+			"Static",
+			"Ambient"
+		],
+		"created": "2026-12-01T00:00:00Z",
+		"modified": "2026-12-01T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"MIDIIn_Keys": {
+			"type": "NodeMIDIIn",
+			"params": {
+				"bend_range": 2.0
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"Oscillator_TriA": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 3,
+				"transpose": 0.0,
+				"detune": -5.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 48.0
+		},
+		"Oscillator_TriB": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 3,
+				"transpose": 0.0,
+				"detune": 5.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 432.0
+		},
+		"Oscillator_Glint": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 12.0,
+				"detune": 0.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 816.0
+		},
+		"Noise_Air": {
+			"type": "NodeNoise",
+			"params": {
+				"color": 0.5
+			},
+			"position_x": 528.0,
+			"position_y": 1200.0
+		},
+		"Gain_TriA": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.3
+			},
+			"position_x": 960.0,
+			"position_y": 48.0
+		},
+		"Gain_TriB": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.3
+			},
+			"position_x": 960.0,
+			"position_y": 432.0
+		},
+		"Gain_Glint": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.08
+			},
+			"position_x": 960.0,
+			"position_y": 816.0
+		},
+		"Gain_Air": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.03
+			},
+			"position_x": 960.0,
+			"position_y": 1200.0
+		},
+		"Filter_Horizon": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 1,
+				"cutoff": 180.0,
+				"resonance": 0.7,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 432.0
+		},
+		"Filter_Sun": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 0,
+				"cutoff": 7500.0,
+				"resonance": 0.7,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 432.0
+		},
+		"ADSR_Amp": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1200.0,
+				"decay_ms": 1000.0,
+				"sustain_lvl": 0.9,
+				"release_ms": 3000.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 2256.0,
+			"position_y": 432.0
+		},
+		"Phaser_Heat": {
+			"type": "NodePhaser",
+			"params": {
+				"rate_hz": 0.07,
+				"center_hz": 1200.0,
+				"depth": 0.6,
+				"feedback": 0.3,
+				"mix": 0.3
+			},
+			"position_x": 2688.0,
+			"position_y": 432.0
+		},
+		"Stereo_Width": {
+			"type": "NodeStereo",
+			"params": {
+				"mid_gain": 0.0,
+				"side_gain": 4.0,
+				"pan": 0.0
+			},
+			"position_x": 3120.0,
+			"position_y": 432.0
+		},
+		"Reverb_Hall": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 2,
+				"size": 0.9,
+				"decay": 0.75,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.4
+			},
+			"position_x": 3552.0,
+			"position_y": 432.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 0.8
+			},
+			"position_x": 3984.0,
+			"position_y": 432.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_TriA",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_TriB",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Glint",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Amp",
+			"to_port": 1
+		},
+		{
+			"from_node": "Oscillator_TriA",
+			"from_port": 0,
+			"to_node": "Gain_TriA",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_TriA",
+			"from_port": 0,
+			"to_node": "Filter_Horizon",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_TriB",
+			"from_port": 0,
+			"to_node": "Gain_TriB",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_TriB",
+			"from_port": 0,
+			"to_node": "Filter_Horizon",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Glint",
+			"from_port": 0,
+			"to_node": "Gain_Glint",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Glint",
+			"from_port": 0,
+			"to_node": "Filter_Horizon",
+			"to_port": 0
+		},
+		{
+			"from_node": "Noise_Air",
+			"from_port": 0,
+			"to_node": "Gain_Air",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Air",
+			"from_port": 0,
+			"to_node": "Filter_Horizon",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Horizon",
+			"from_port": 0,
+			"to_node": "Filter_Sun",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Sun",
+			"from_port": 0,
+			"to_node": "ADSR_Amp",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Amp",
+			"from_port": 0,
+			"to_node": "Phaser_Heat",
+			"to_port": 0
+		},
+		{
+			"from_node": "Phaser_Heat",
+			"from_port": 0,
+			"to_node": "Stereo_Width",
+			"to_port": 0
+		},
+		{
+			"from_node": "Stereo_Width",
+			"from_port": 0,
+			"to_node": "Reverb_Hall",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Hall",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": []
+}

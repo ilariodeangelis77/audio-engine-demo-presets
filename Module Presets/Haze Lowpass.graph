@@ -1,0 +1,42 @@
+{
+	"version": 1,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"preset": {
+		"format": 1,
+		"id": "a4e07263-c94d-5cdf-8f95-3724efe269b8",
+		"kind": "module",
+		"name": "Haze Lowpass",
+		"author": "Ilario De Angelis",
+		"description": "The driven 24 dB low-pass of Sodium Haze: a soft tape-like edge.",
+		"category": "Utility",
+		"tags": [
+			"Warm",
+			"Retro"
+		],
+		"module_type": "NodeFilter",
+		"created": "2026-12-01T00:00:00Z",
+		"modified": "2026-12-01T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"Filter": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 0,
+				"cutoff": 1400.0,
+				"resonance": 1.0,
+				"slope": 1,
+				"drive": 0.55,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 96.0,
+			"position_y": 48.0
+		}
+	},
+	"connections": [],
+	"modulation_routes": []
+}

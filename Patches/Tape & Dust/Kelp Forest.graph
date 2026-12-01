@@ -1,0 +1,332 @@
+{
+	"version": 1,
+	"max_voices": 4,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"preset": {
+		"format": 1,
+		"id": "81b3a346-9d19-5c7b-b8a8-06173feea098",
+		"kind": "patch",
+		"name": "Kelp Forest",
+		"author": "Ilario De Angelis",
+		"description": "Filtered noise swaying under random-walk modulation, like light through kelp.",
+		"category": "FX & Texture",
+		"tags": [
+			"Dark",
+			"Evolving",
+			"Wide",
+			"Noise",
+			"Ambient"
+		],
+		"created": "2026-12-01T00:00:00Z",
+		"modified": "2026-12-01T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"MIDIIn_Keys": {
+			"type": "NodeMIDIIn",
+			"params": {
+				"bend_range": 2.0
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"Noise_Current": {
+			"type": "NodeNoise",
+			"params": {
+				"color": -0.3
+			},
+			"position_x": 528.0,
+			"position_y": 432.0
+		},
+		"Filter_Frond": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 2,
+				"cutoff": 700.0,
+				"resonance": 6.0,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 960.0,
+			"position_y": 432.0
+		},
+		"Filter_Depth": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 0,
+				"cutoff": 2200.0,
+				"resonance": 0.9,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 432.0
+		},
+		"ADSR_Tide": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 800.0,
+				"decay_ms": 500.0,
+				"sustain_lvl": 1.0,
+				"release_ms": 2500.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 432.0
+		},
+		"Stereo_Sway": {
+			"type": "NodeStereo",
+			"params": {
+				"mid_gain": 0.0,
+				"side_gain": 2.0,
+				"pan": 0.0
+			},
+			"position_x": 2256.0,
+			"position_y": 432.0
+		},
+		"Chorus_Water": {
+			"type": "NodeChorus",
+			"params": {
+				"rate_hz": 0.15,
+				"depth_ms": 9.0,
+				"delay_ms": 22.0,
+				"mix": 0.4,
+				"feedback": 0.0
+			},
+			"position_x": 2688.0,
+			"position_y": 432.0
+		},
+		"Reverb_Hall": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 2,
+				"size": 0.8,
+				"decay": 0.75,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.45
+			},
+			"position_x": 3120.0,
+			"position_y": 432.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 0.8
+			},
+			"position_x": 3552.0,
+			"position_y": 432.0
+		},
+		"Random_Walk1": {
+			"type": "NodeRandom",
+			"params": {
+				"mode": 1,
+				"rate_hz": 0.6,
+				"rate_mode": 0,
+				"sync_division_beats": 1.0,
+				"trigger_mode": 0,
+				"polarity": 0,
+				"seed": 11,
+				"seed_mode": 0,
+				"output_scale": 1.0
+			},
+			"position_x": 960.0,
+			"position_y": 1200.0
+		},
+		"Random_Walk2": {
+			"type": "NodeRandom",
+			"params": {
+				"mode": 1,
+				"rate_hz": 0.25,
+				"rate_mode": 0,
+				"sync_division_beats": 1.0,
+				"trigger_mode": 0,
+				"polarity": 0,
+				"seed": 12,
+				"seed_mode": 0,
+				"output_scale": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 1584.0
+		},
+		"Random_Walk3": {
+			"type": "NodeRandom",
+			"params": {
+				"mode": 1,
+				"rate_hz": 0.4,
+				"rate_mode": 0,
+				"sync_division_beats": 1.0,
+				"trigger_mode": 0,
+				"polarity": 0,
+				"seed": 13,
+				"seed_mode": 0,
+				"output_scale": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 1968.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Tide",
+			"to_port": 1
+		},
+		{
+			"from_node": "Noise_Current",
+			"from_port": 0,
+			"to_node": "Filter_Frond",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Frond",
+			"from_port": 0,
+			"to_node": "Filter_Depth",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Depth",
+			"from_port": 0,
+			"to_node": "ADSR_Tide",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Tide",
+			"from_port": 0,
+			"to_node": "Stereo_Sway",
+			"to_port": 0
+		},
+		{
+			"from_node": "Stereo_Sway",
+			"from_port": 0,
+			"to_node": "Chorus_Water",
+			"to_port": 0
+		},
+		{
+			"from_node": "Chorus_Water",
+			"from_port": 0,
+			"to_node": "Reverb_Hall",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Hall",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "Random_Walk1",
+			"source_port": 0,
+			"target_node": "Filter_Frond",
+			"target_port": 1,
+			"depth": 450.0,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -450.0,
+			"max_value": 450.0,
+			"slew_ms": 300.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "random walk",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 2,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "Random_Walk2",
+			"source_port": 0,
+			"target_node": "Stereo_Sway",
+			"target_port": 3,
+			"depth": 0.6,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -0.6,
+			"max_value": 0.6,
+			"slew_ms": 500.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#a9b36a",
+			"label": "drifting pan",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 3,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "Random_Walk3",
+			"source_port": 0,
+			"target_node": "Filter_Depth",
+			"target_port": 1,
+			"depth": 800.0,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -800.0,
+			"max_value": 800.0,
+			"slew_ms": 400.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#c18cff",
+			"label": "murk",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}

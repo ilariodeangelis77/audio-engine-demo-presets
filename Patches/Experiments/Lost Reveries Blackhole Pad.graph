@@ -1,0 +1,522 @@
+{
+	"version": 1,
+	"max_voices": 8,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"preset": {
+		"format": 1,
+		"id": "b6982e86-dd50-5c30-ae9d-13383084f6f4",
+		"kind": "patch",
+		"name": "Lost Reveries Blackhole Pad",
+		"author": "Ilario De Angelis",
+		"description": "A long Void reverb tail run through an octave-up pitch shifter; hold a chord and let it grow.",
+		"category": "Pad",
+		"tags": [
+			"Dark",
+			"Evolving",
+			"Wide",
+			"Ambient",
+			"lofi tape"
+		],
+		"created": "2026-12-01T00:00:00Z",
+		"modified": "2026-12-01T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"MIDIIn_Keys": {
+			"type": "NodeMIDIIn",
+			"params": {
+				"bend_range": 2.0
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"Oscillator_LowSaw": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": -12.0,
+				"detune": -5.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 48.0
+		},
+		"Oscillator_DarkSaw": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 0.0,
+				"detune": 6.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 432.0
+		},
+		"Oscillator_ShadowFifth": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": 7.0,
+				"detune": 0.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 816.0
+		},
+		"Gain_Low": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.26
+			},
+			"position_x": 960.0,
+			"position_y": 48.0
+		},
+		"Gain_Dark": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.22
+			},
+			"position_x": 960.0,
+			"position_y": 432.0
+		},
+		"Gain_Fifth": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.14
+			},
+			"position_x": 960.0,
+			"position_y": 816.0
+		},
+		"Filter_Dusk": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 0,
+				"cutoff": 1100.0,
+				"resonance": 1.2,
+				"slope": 1,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 432.0
+		},
+		"ADSR_Amp": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1400.0,
+				"decay_ms": 1500.0,
+				"sustain_lvl": 0.8,
+				"release_ms": 4000.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 432.0
+		},
+		"ADSR_Bloom": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 2200.0,
+				"decay_ms": 2500.0,
+				"sustain_lvl": 0.6,
+				"release_ms": 4000.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 1200.0
+		},
+		"LFO_TapeSway": {
+			"type": "NodeLFO",
+			"params": {
+				"frequency": 0.17,
+				"waveform": 0,
+				"polarity": 0,
+				"range_mode": 0,
+				"mode": 0,
+				"rate_mode": 0,
+				"trigger_mode": 0,
+				"phase_offset": 0.0,
+				"output_scale": 1.0,
+				"sync_division_beats": 1.0
+			},
+			"position_x": 96.0,
+			"position_y": 1584.0
+		},
+		"LFO_Glacial": {
+			"type": "NodeLFO",
+			"params": {
+				"frequency": 0.06,
+				"waveform": 0,
+				"polarity": 0,
+				"range_mode": 0,
+				"mode": 0,
+				"rate_mode": 0,
+				"trigger_mode": 0,
+				"phase_offset": 0.0,
+				"output_scale": 1.0,
+				"sync_division_beats": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 1200.0
+		},
+		"Delay_PreEcho": {
+			"type": "NodeDelay",
+			"params": {
+				"interval": 380.0,
+				"feedback": 0.35,
+				"mix": 0.25
+			},
+			"position_x": 2256.0,
+			"position_y": 432.0
+		},
+		"Reverb_Blackhole": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 7,
+				"size": 0.95,
+				"decay": 0.92,
+				"diffusion": 0.8,
+				"pre_delay": 20.0,
+				"motion": 0.4,
+				"mix": 0.55
+			},
+			"position_x": 2688.0,
+			"position_y": 432.0
+		},
+		"PitchShifter_Halo": {
+			"type": "NodePitchShifter",
+			"params": {
+				"pitch": 12.0,
+				"grain": 80.0,
+				"smooth": 0.7,
+				"drift": 0.3,
+				"formant": 0.0,
+				"mix": 0.22
+			},
+			"position_x": 3120.0,
+			"position_y": 432.0
+		},
+		"Filter_TailShelf": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 6,
+				"cutoff": 3500.0,
+				"resonance": 0.707,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": -9.0,
+				"mix": 1.0
+			},
+			"position_x": 3552.0,
+			"position_y": 432.0
+		},
+		"Stereo_Nebula": {
+			"type": "NodeStereo",
+			"params": {
+				"mid_gain": 0.0,
+				"side_gain": 3.0,
+				"pan": 0.0
+			},
+			"position_x": 3984.0,
+			"position_y": 432.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 0.8
+			},
+			"position_x": 4416.0,
+			"position_y": 432.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_LowSaw",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_DarkSaw",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_ShadowFifth",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Amp",
+			"to_port": 1
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Bloom",
+			"to_port": 1
+		},
+		{
+			"from_node": "Oscillator_LowSaw",
+			"from_port": 0,
+			"to_node": "Gain_Low",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Low",
+			"from_port": 0,
+			"to_node": "Filter_Dusk",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_DarkSaw",
+			"from_port": 0,
+			"to_node": "Gain_Dark",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Dark",
+			"from_port": 0,
+			"to_node": "Filter_Dusk",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_ShadowFifth",
+			"from_port": 0,
+			"to_node": "Gain_Fifth",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Fifth",
+			"from_port": 0,
+			"to_node": "Filter_Dusk",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Dusk",
+			"from_port": 0,
+			"to_node": "ADSR_Amp",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Amp",
+			"from_port": 0,
+			"to_node": "Delay_PreEcho",
+			"to_port": 0
+		},
+		{
+			"from_node": "Delay_PreEcho",
+			"from_port": 0,
+			"to_node": "Reverb_Blackhole",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Blackhole",
+			"from_port": 0,
+			"to_node": "PitchShifter_Halo",
+			"to_port": 0
+		},
+		{
+			"from_node": "PitchShifter_Halo",
+			"from_port": 0,
+			"to_node": "Filter_TailShelf",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_TailShelf",
+			"from_port": 0,
+			"to_node": "Stereo_Nebula",
+			"to_port": 0
+		},
+		{
+			"from_node": "Stereo_Nebula",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "ADSR_Bloom",
+			"source_port": 1,
+			"target_node": "Filter_Dusk",
+			"target_port": 1,
+			"depth": 1800.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 1800.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "slow bloom",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 2,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_TapeSway",
+			"source_port": 0,
+			"target_node": "Oscillator_LowSaw",
+			"target_port": 2,
+			"depth": 1.2,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -1.2,
+			"max_value": 1.2,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#a9b36a",
+			"label": "tape sway",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 3,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_TapeSway",
+			"source_port": 0,
+			"target_node": "Oscillator_DarkSaw",
+			"target_port": 2,
+			"depth": 1.6,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -1.6,
+			"max_value": 1.6,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#c18cff",
+			"label": "tape sway",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 4,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Glacial",
+			"source_port": 0,
+			"target_node": "Reverb_Blackhole",
+			"target_port": 5,
+			"depth": 0.2,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -0.2,
+			"max_value": 0.2,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#ff9a6a",
+			"label": "tail motion",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 5,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Glacial",
+			"source_port": 0,
+			"target_node": "Stereo_Nebula",
+			"target_port": 2,
+			"depth": 2.0,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -2.0,
+			"max_value": 2.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#6ad6b0",
+			"label": "width drift",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}

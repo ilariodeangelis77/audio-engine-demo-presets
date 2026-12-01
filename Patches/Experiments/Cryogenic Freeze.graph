@@ -1,0 +1,298 @@
+{
+	"version": 1,
+	"max_voices": 8,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"preset": {
+		"format": 1,
+		"id": "12f75cc5-d6fb-5964-a210-7271525d84a0",
+		"kind": "patch",
+		"name": "Cryogenic Freeze",
+		"author": "Ilario De Angelis",
+		"description": "Play, then push the mod wheel: a live buffer freezes what you played and grains hold it as a cloud under the dry notes.",
+		"category": "FX & Texture",
+		"tags": [
+			"Static",
+			"Granular",
+			"Mod wheel",
+			"Wide"
+		],
+		"created": "2026-12-01T00:00:00Z",
+		"modified": "2026-12-01T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"MIDIIn_Keys": {
+			"type": "NodeMIDIIn",
+			"params": {
+				"bend_range": 2.0
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"Oscillator_Saw": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 0.0,
+				"detune": 0.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 48.0
+		},
+		"Oscillator_Octave": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 1,
+				"transpose": 12.0,
+				"detune": 4.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 432.0
+		},
+		"Gain_Saw": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.3
+			},
+			"position_x": 960.0,
+			"position_y": 48.0
+		},
+		"Gain_Octave": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.12
+			},
+			"position_x": 960.0,
+			"position_y": 432.0
+		},
+		"Filter_Pluck": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 0,
+				"cutoff": 4000.0,
+				"resonance": 0.9,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 48.0
+		},
+		"ADSR_Pluck": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 2.0,
+				"decay_ms": 500.0,
+				"sustain_lvl": 0.2,
+				"release_ms": 400.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 48.0
+		},
+		"Gain_Dry": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.6
+			},
+			"position_x": 2256.0,
+			"position_y": 48.0
+		},
+		"LiveBuffer_Freeze": {
+			"type": "NodeLiveBuffer",
+			"params": {
+				"length": 3000.0,
+				"record": 1.0,
+				"feedback": 0.0,
+				"freeze": 0.0,
+				"monitor": 0.0
+			},
+			"position_x": 2256.0,
+			"position_y": 816.0
+		},
+		"GranularBuffer_Cloud": {
+			"type": "NodeGranularBuffer",
+			"params": {
+				"position": 0.6,
+				"size": 300.0,
+				"density": 40.0,
+				"pitch": 0.0,
+				"spray": 0.3,
+				"shape": 0.5,
+				"jitter": 0.3,
+				"pan": 0.7,
+				"reverse": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 2688.0,
+			"position_y": 816.0
+		},
+		"Gain_Cloud": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.7
+			},
+			"position_x": 3120.0,
+			"position_y": 816.0
+		},
+		"Reverb_Hall": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 2,
+				"size": 0.75,
+				"decay": 0.7,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.4
+			},
+			"position_x": 3552.0,
+			"position_y": 432.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 0.8
+			},
+			"position_x": 3984.0,
+			"position_y": 432.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Saw",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Octave",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Pluck",
+			"to_port": 1
+		},
+		{
+			"from_node": "Oscillator_Saw",
+			"from_port": 0,
+			"to_node": "Gain_Saw",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Saw",
+			"from_port": 0,
+			"to_node": "Filter_Pluck",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Octave",
+			"from_port": 0,
+			"to_node": "Gain_Octave",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Octave",
+			"from_port": 0,
+			"to_node": "Filter_Pluck",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Pluck",
+			"from_port": 0,
+			"to_node": "ADSR_Pluck",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Pluck",
+			"from_port": 0,
+			"to_node": "Gain_Dry",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Dry",
+			"from_port": 0,
+			"to_node": "Reverb_Hall",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Hall",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Pluck",
+			"from_port": 0,
+			"to_node": "LiveBuffer_Freeze",
+			"to_port": 0
+		},
+		{
+			"from_node": "LiveBuffer_Freeze",
+			"from_port": 0,
+			"to_node": "GranularBuffer_Cloud",
+			"to_port": 0
+		},
+		{
+			"from_node": "GranularBuffer_Cloud",
+			"from_port": 0,
+			"to_node": "Gain_Cloud",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Cloud",
+			"from_port": 0,
+			"to_node": "Reverb_Hall",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "MIDIIn_Keys",
+			"source_port": 4,
+			"target_node": "LiveBuffer_Freeze",
+			"target_port": 3,
+			"depth": 1.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 1.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "mod wheel freezes",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}

@@ -1,0 +1,193 @@
+{
+	"version": 1,
+	"max_voices": 8,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"graph_role": "full_graph",
+	"preset": {
+		"format": 1,
+		"id": "bebb750b-14bd-5a22-b467-ae0b78235ffb",
+		"kind": "snippet",
+		"name": "Rotor Cabinet",
+		"author": "Ilario De Angelis",
+		"description": "The rotary speaker of Hammond Tonewheel Leslie on its own: tremolo, a Doppler chorus and a turning pan from one rotor LFO.",
+		"category": "FX & Texture",
+		"tags": [
+			"Warm",
+			"Wide",
+			"Retro"
+		],
+		"created": "2026-12-01T00:00:00Z",
+		"modified": "2026-12-01T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"Gain_Rotor": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.9
+			},
+			"position_x": 96.0,
+			"position_y": 48.0
+		},
+		"Chorus_Horn": {
+			"type": "NodeChorus",
+			"params": {
+				"rate_hz": 0.8,
+				"depth_ms": 3.0,
+				"delay_ms": 8.0,
+				"mix": 0.4,
+				"feedback": 0.0
+			},
+			"position_x": 528.0,
+			"position_y": 48.0
+		},
+		"Stereo_Cabinet": {
+			"type": "NodeStereo",
+			"params": {
+				"mid_gain": 0.0,
+				"side_gain": 2.0,
+				"pan": 0.0
+			},
+			"position_x": 960.0,
+			"position_y": 48.0
+		},
+		"LFO_Rotor": {
+			"type": "NodeLFO",
+			"params": {
+				"frequency": 0.8,
+				"waveform": 0,
+				"polarity": 0,
+				"range_mode": 0,
+				"mode": 0,
+				"rate_mode": 0,
+				"trigger_mode": 0,
+				"phase_offset": 0.0,
+				"output_scale": 1.0,
+				"sync_division_beats": 1.0
+			},
+			"position_x": 528.0,
+			"position_y": 432.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "Gain_Rotor",
+			"from_port": 0,
+			"to_node": "Chorus_Horn",
+			"to_port": 0
+		},
+		{
+			"from_node": "Chorus_Horn",
+			"from_port": 0,
+			"to_node": "Stereo_Cabinet",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Rotor",
+			"source_port": 0,
+			"target_node": "Gain_Rotor",
+			"target_port": 1,
+			"depth": 0.12,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -0.12,
+			"max_value": 0.12,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "rotor tremolo",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 2,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Rotor",
+			"source_port": 0,
+			"target_node": "Stereo_Cabinet",
+			"target_port": 3,
+			"depth": 0.5,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -0.5,
+			"max_value": 0.5,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#a9b36a",
+			"label": "rotor pan",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 3,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Rotor",
+			"source_port": 0,
+			"target_node": "Chorus_Horn",
+			"target_port": 1,
+			"depth": 0.4,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -0.4,
+			"max_value": 0.4,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#c18cff",
+			"label": "horn speed",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}

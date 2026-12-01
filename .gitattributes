@@ -1,0 +1,3 @@
+* text=auto eol=lf
+*.graph text eol=lf
+*.json text eol=lf
