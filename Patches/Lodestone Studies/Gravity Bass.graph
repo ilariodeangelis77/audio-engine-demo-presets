@@ -1,0 +1,638 @@
+{
+	"version": 1,
+	"max_voices": 1,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"snapshots": {
+		"format": 1,
+		"list": [
+			{
+				"id": 1,
+				"name": "Sub",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Oscillator_Top": {
+						"waveform": 0,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Sub": {
+						"waveform": 0,
+						"transpose": -12.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Gain_Top": {
+						"gain": 0.1
+					},
+					"Gain_Sub": {
+						"gain": 0.4
+					},
+					"Filter_Bass": {
+						"mode": 0,
+						"cutoff": 260.0,
+						"resonance": 0.8,
+						"slope": 1,
+						"drive": 0.1,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 2.0,
+						"decay_ms": 400.0,
+						"sustain_lvl": 0.8,
+						"release_ms": 120.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"ADSR_Pluck": {
+						"attack_ms": 1.0,
+						"decay_ms": 220.0,
+						"sustain_lvl": 0.1,
+						"release_ms": 120.0,
+						"amplitude": 0.15,
+						"output_scale": 1.0
+					},
+					"LFO_Wobble": {
+						"frequency": 2.0,
+						"waveform": 0,
+						"polarity": 1,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 0.0,
+						"sync_division_beats": 1.0
+					},
+					"Output_Main": {
+						"volume": 0.85
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 2,
+				"name": "Growl",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Oscillator_Top": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Sub": {
+						"waveform": 0,
+						"transpose": -12.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Gain_Top": {
+						"gain": 0.45
+					},
+					"Gain_Sub": {
+						"gain": 0.4
+					},
+					"Filter_Bass": {
+						"mode": 0,
+						"cutoff": 700.0,
+						"resonance": 4.0,
+						"slope": 1,
+						"drive": 0.85,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 2.0,
+						"decay_ms": 400.0,
+						"sustain_lvl": 0.8,
+						"release_ms": 120.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"ADSR_Pluck": {
+						"attack_ms": 1.0,
+						"decay_ms": 220.0,
+						"sustain_lvl": 0.1,
+						"release_ms": 120.0,
+						"amplitude": 0.6,
+						"output_scale": 1.0
+					},
+					"LFO_Wobble": {
+						"frequency": 4.0,
+						"waveform": 0,
+						"polarity": 1,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 0.15,
+						"sync_division_beats": 1.0
+					},
+					"Output_Main": {
+						"volume": 0.85
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 3,
+				"name": "Rubber",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Oscillator_Top": {
+						"waveform": 1,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Sub": {
+						"waveform": 0,
+						"transpose": -12.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Gain_Top": {
+						"gain": 0.35
+					},
+					"Gain_Sub": {
+						"gain": 0.4
+					},
+					"Filter_Bass": {
+						"mode": 0,
+						"cutoff": 380.0,
+						"resonance": 2.2,
+						"slope": 1,
+						"drive": 0.3,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 2.0,
+						"decay_ms": 400.0,
+						"sustain_lvl": 0.8,
+						"release_ms": 120.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"ADSR_Pluck": {
+						"attack_ms": 1.0,
+						"decay_ms": 220.0,
+						"sustain_lvl": 0.1,
+						"release_ms": 120.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"LFO_Wobble": {
+						"frequency": 2.0,
+						"waveform": 0,
+						"polarity": 1,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 0.0,
+						"sync_division_beats": 1.0
+					},
+					"Output_Main": {
+						"volume": 0.85
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 4,
+				"name": "Wobble",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Oscillator_Top": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Sub": {
+						"waveform": 0,
+						"transpose": -12.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Gain_Top": {
+						"gain": 0.4
+					},
+					"Gain_Sub": {
+						"gain": 0.4
+					},
+					"Filter_Bass": {
+						"mode": 0,
+						"cutoff": 450.0,
+						"resonance": 3.0,
+						"slope": 1,
+						"drive": 0.5,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 2.0,
+						"decay_ms": 400.0,
+						"sustain_lvl": 0.8,
+						"release_ms": 120.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"ADSR_Pluck": {
+						"attack_ms": 1.0,
+						"decay_ms": 220.0,
+						"sustain_lvl": 0.1,
+						"release_ms": 120.0,
+						"amplitude": 0.25,
+						"output_scale": 1.0
+					},
+					"LFO_Wobble": {
+						"frequency": 3.0,
+						"waveform": 0,
+						"polarity": 1,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 1.0
+					},
+					"Output_Main": {
+						"volume": 0.85
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			}
+		],
+		"excluded": [],
+		"last_id": 4,
+		"morph": {
+			"mode": "field",
+			"a": 1,
+			"b": 2,
+			"position": 0.0,
+			"corners": [
+				1,
+				2,
+				0,
+				0
+			],
+			"x": 0.2,
+			"y": 0.5,
+			"driver": null,
+			"field": {
+				"wells": [
+					{
+						"snapshot": 1,
+						"x": 0.2,
+						"y": 0.5,
+						"reach": 0.14,
+						"pull": 1.2,
+						"hue": 0
+					},
+					{
+						"snapshot": 2,
+						"x": 0.78,
+						"y": 0.78,
+						"reach": 0.13,
+						"pull": 1.0,
+						"hue": 3
+					},
+					{
+						"snapshot": 3,
+						"x": 0.55,
+						"y": 0.22,
+						"reach": 0.12,
+						"pull": 1.0,
+						"hue": 6
+					},
+					{
+						"snapshot": 4,
+						"x": 0.85,
+						"y": 0.4,
+						"reach": 0.12,
+						"pull": 0.9,
+						"hue": 8
+					}
+				],
+				"sharpness": 1.0,
+				"roam": 0.0,
+				"edits": "hand",
+				"record": false,
+				"record_always": false,
+				"motion": {
+					"run": "restart_on_note",
+					"frozen": false,
+					"pull": 0.6,
+					"friction": 0.2,
+					"drive": 0.45,
+					"wander": 0.05,
+					"speed": 1.0,
+					"walls": "bounce",
+					"seed": 7,
+					"sync": "seconds",
+					"launch": {
+						"x": 0.2,
+						"y": 0.5,
+						"vx": 1.1,
+						"vy": 0.5
+					}
+				}
+			}
+		}
+	},
+	"preset": {
+		"format": 1,
+		"id": "a416093d-0189-5bbc-8dfb-e1e8ca54ceac",
+		"kind": "patch",
+		"name": "Gravity Bass",
+		"author": "Ilario De Angelis",
+		"description": "A mono bass in the Lodestone field. Each note throws the stone from Sub, so every note glides through its own mix of Growl, Rubber and Wobble.",
+		"category": "Bass",
+		"tags": [
+			"Mono",
+			"Evolving",
+			"Aggressive",
+			"Lodestone"
+		],
+		"created": "2026-12-01T00:00:00Z",
+		"modified": "2026-12-01T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"MIDIIn_Keys": {
+			"type": "NodeMIDIIn",
+			"params": {
+				"bend_range": 2.0
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"Oscillator_Top": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": 0.0,
+				"detune": 0.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 48.0
+		},
+		"Oscillator_Sub": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": -12.0,
+				"detune": 0.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 432.0
+		},
+		"Gain_Top": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.1
+			},
+			"position_x": 960.0,
+			"position_y": 48.0
+		},
+		"Gain_Sub": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.4
+			},
+			"position_x": 960.0,
+			"position_y": 432.0
+		},
+		"Filter_Bass": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 0,
+				"cutoff": 260.0,
+				"resonance": 0.8,
+				"slope": 1,
+				"drive": 0.1,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 48.0
+		},
+		"ADSR_Amp": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 2.0,
+				"decay_ms": 400.0,
+				"sustain_lvl": 0.8,
+				"release_ms": 120.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 48.0
+		},
+		"ADSR_Pluck": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1.0,
+				"decay_ms": 220.0,
+				"sustain_lvl": 0.1,
+				"release_ms": 120.0,
+				"amplitude": 0.15,
+				"output_scale": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 816.0
+		},
+		"LFO_Wobble": {
+			"type": "NodeLFO",
+			"params": {
+				"frequency": 2.0,
+				"waveform": 0,
+				"polarity": 1,
+				"range_mode": 0,
+				"mode": 0,
+				"rate_mode": 0,
+				"trigger_mode": 0,
+				"phase_offset": 0.0,
+				"output_scale": 0.0,
+				"sync_division_beats": 1.0
+			},
+			"position_x": 960.0,
+			"position_y": 1200.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 0.85
+			},
+			"position_x": 2256.0,
+			"position_y": 48.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Top",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Sub",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Amp",
+			"to_port": 1
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Pluck",
+			"to_port": 1
+		},
+		{
+			"from_node": "Oscillator_Top",
+			"from_port": 0,
+			"to_node": "Gain_Top",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Top",
+			"from_port": 0,
+			"to_node": "Filter_Bass",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Sub",
+			"from_port": 0,
+			"to_node": "Gain_Sub",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Sub",
+			"from_port": 0,
+			"to_node": "Filter_Bass",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Bass",
+			"from_port": 0,
+			"to_node": "ADSR_Amp",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Amp",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "ADSR_Pluck",
+			"source_port": 1,
+			"target_node": "Filter_Bass",
+			"target_port": 1,
+			"depth": 1600.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 1600.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "pluck",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 2,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Wobble",
+			"source_port": 0,
+			"target_node": "Filter_Bass",
+			"target_port": 1,
+			"depth": 1200.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 1200.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#a9b36a",
+			"label": "wobble",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}

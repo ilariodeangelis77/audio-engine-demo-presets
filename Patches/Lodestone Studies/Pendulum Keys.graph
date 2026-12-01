@@ -1,0 +1,760 @@
+{
+	"version": 1,
+	"max_voices": 8,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"snapshots": {
+		"format": 1,
+		"list": [
+			{
+				"id": 1,
+				"name": "Felt",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Oscillator_Tine": {
+						"waveform": 0,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Bell": {
+						"waveform": 0,
+						"transpose": 24.0,
+						"detune": 7.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Reed": {
+						"waveform": 1,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Gain_Tine": {
+						"gain": 0.45
+					},
+					"Gain_Bell": {
+						"gain": 0.0
+					},
+					"Gain_Reed": {
+						"gain": 0.0
+					},
+					"Filter_Keys": {
+						"mode": 0,
+						"cutoff": 900.0,
+						"resonance": 0.7,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 3.0,
+						"decay_ms": 1500.0,
+						"sustain_lvl": 0.35,
+						"release_ms": 450.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Tremolo": {
+						"gain": 0.85
+					},
+					"LFO_Tremolo": {
+						"frequency": 4.0,
+						"waveform": 0,
+						"polarity": 0,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 0.0,
+						"sync_division_beats": 1.0
+					},
+					"Chorus_Keys": {
+						"rate_hz": 0.6,
+						"depth_ms": 3.5,
+						"delay_ms": 12.0,
+						"mix": 0.1,
+						"feedback": 0.0
+					},
+					"Reverb_Room": {
+						"type": 1,
+						"size": 0.35,
+						"decay": 0.45,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.15
+					},
+					"Output_Main": {
+						"volume": 0.8
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 2,
+				"name": "Bell",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Oscillator_Tine": {
+						"waveform": 0,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Bell": {
+						"waveform": 0,
+						"transpose": 24.0,
+						"detune": 7.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Reed": {
+						"waveform": 1,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Gain_Tine": {
+						"gain": 0.3
+					},
+					"Gain_Bell": {
+						"gain": 0.18
+					},
+					"Gain_Reed": {
+						"gain": 0.0
+					},
+					"Filter_Keys": {
+						"mode": 0,
+						"cutoff": 8000.0,
+						"resonance": 0.8,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 3.0,
+						"decay_ms": 1500.0,
+						"sustain_lvl": 0.35,
+						"release_ms": 450.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Tremolo": {
+						"gain": 0.85
+					},
+					"LFO_Tremolo": {
+						"frequency": 2.0,
+						"waveform": 0,
+						"polarity": 0,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 0.3,
+						"sync_division_beats": 1.0
+					},
+					"Chorus_Keys": {
+						"rate_hz": 0.6,
+						"depth_ms": 3.5,
+						"delay_ms": 12.0,
+						"mix": 0.35,
+						"feedback": 0.0
+					},
+					"Reverb_Room": {
+						"type": 1,
+						"size": 0.8,
+						"decay": 0.45,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.4
+					},
+					"Output_Main": {
+						"volume": 0.8
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 3,
+				"name": "Reed",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Oscillator_Tine": {
+						"waveform": 0,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Bell": {
+						"waveform": 0,
+						"transpose": 24.0,
+						"detune": 7.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Reed": {
+						"waveform": 1,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Gain_Tine": {
+						"gain": 0.25
+					},
+					"Gain_Bell": {
+						"gain": 0.0
+					},
+					"Gain_Reed": {
+						"gain": 0.22
+					},
+					"Filter_Keys": {
+						"mode": 0,
+						"cutoff": 2400.0,
+						"resonance": 1.2,
+						"slope": 0,
+						"drive": 0.55,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 3.0,
+						"decay_ms": 1500.0,
+						"sustain_lvl": 0.35,
+						"release_ms": 450.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Tremolo": {
+						"gain": 0.85
+					},
+					"LFO_Tremolo": {
+						"frequency": 5.5,
+						"waveform": 0,
+						"polarity": 0,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 1.0
+					},
+					"Chorus_Keys": {
+						"rate_hz": 0.6,
+						"depth_ms": 3.5,
+						"delay_ms": 12.0,
+						"mix": 0.15,
+						"feedback": 0.0
+					},
+					"Reverb_Room": {
+						"type": 1,
+						"size": 0.3,
+						"decay": 0.45,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.12
+					},
+					"Output_Main": {
+						"volume": 0.8
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 4,
+				"name": "Tines",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Oscillator_Tine": {
+						"waveform": 0,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Bell": {
+						"waveform": 0,
+						"transpose": 24.0,
+						"detune": 7.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Reed": {
+						"waveform": 1,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Gain_Tine": {
+						"gain": 0.35
+					},
+					"Gain_Bell": {
+						"gain": 0.08
+					},
+					"Gain_Reed": {
+						"gain": 0.05
+					},
+					"Filter_Keys": {
+						"mode": 0,
+						"cutoff": 3500.0,
+						"resonance": 3.5,
+						"slope": 0,
+						"drive": 0.1,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 3.0,
+						"decay_ms": 1500.0,
+						"sustain_lvl": 0.35,
+						"release_ms": 450.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Tremolo": {
+						"gain": 0.85
+					},
+					"LFO_Tremolo": {
+						"frequency": 0.8,
+						"waveform": 0,
+						"polarity": 0,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 0.6,
+						"sync_division_beats": 1.0
+					},
+					"Chorus_Keys": {
+						"rate_hz": 0.6,
+						"depth_ms": 3.5,
+						"delay_ms": 12.0,
+						"mix": 0.6,
+						"feedback": 0.0
+					},
+					"Reverb_Room": {
+						"type": 1,
+						"size": 0.6,
+						"decay": 0.45,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.5
+					},
+					"Output_Main": {
+						"volume": 0.8
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			}
+		],
+		"excluded": [],
+		"last_id": 4,
+		"morph": {
+			"mode": "field",
+			"a": 1,
+			"b": 2,
+			"position": 0.0,
+			"corners": [
+				1,
+				2,
+				0,
+				0
+			],
+			"x": 0.5,
+			"y": 0.5,
+			"driver": null,
+			"field": {
+				"wells": [
+					{
+						"snapshot": 1,
+						"x": 0.25,
+						"y": 0.25,
+						"reach": 0.15,
+						"pull": 1.0,
+						"hue": 0
+					},
+					{
+						"snapshot": 2,
+						"x": 0.75,
+						"y": 0.3,
+						"reach": 0.15,
+						"pull": 1.0,
+						"hue": 3
+					},
+					{
+						"snapshot": 3,
+						"x": 0.7,
+						"y": 0.78,
+						"reach": 0.15,
+						"pull": 1.0,
+						"hue": 6
+					},
+					{
+						"snapshot": 4,
+						"x": 0.22,
+						"y": 0.72,
+						"reach": 0.15,
+						"pull": 1.0,
+						"hue": 8
+					}
+				],
+				"sharpness": 1.0,
+				"roam": 0.0,
+				"edits": "hand",
+				"record": false,
+				"record_always": false,
+				"motion": {
+					"run": "restart_on_play",
+					"frozen": false,
+					"pull": 0.6,
+					"friction": 0.06,
+					"drive": 0.5,
+					"wander": 0.1,
+					"speed": 0.5,
+					"walls": "wrap",
+					"seed": 7,
+					"sync": "tempo",
+					"launch": {
+						"x": 0.5,
+						"y": 0.5,
+						"vx": 0.3,
+						"vy": 0.2
+					}
+				}
+			}
+		}
+	},
+	"preset": {
+		"format": 1,
+		"id": "31a149f6-dcc7-56f2-b28e-5e41aaca2a57",
+		"kind": "patch",
+		"name": "Pendulum Keys",
+		"author": "Ilario De Angelis",
+		"description": "Electric keys in the Lodestone field, its time synced to the song's tempo and its walls wrapping around: Felt, Bell, a driven Reed with tremolo, and chorused Tines.",
+		"category": "Keys",
+		"tags": [
+			"Poly",
+			"Evolving",
+			"Tempo-synced",
+			"Retro",
+			"Lodestone"
+		],
+		"created": "2026-12-01T00:00:00Z",
+		"modified": "2026-12-01T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"MIDIIn_Keys": {
+			"type": "NodeMIDIIn",
+			"params": {
+				"bend_range": 2.0
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"Oscillator_Tine": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": 0.0,
+				"detune": 0.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 48.0
+		},
+		"Oscillator_Bell": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": 24.0,
+				"detune": 7.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 432.0
+		},
+		"Oscillator_Reed": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 1,
+				"transpose": 0.0,
+				"detune": 0.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 816.0
+		},
+		"Gain_Tine": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.45
+			},
+			"position_x": 960.0,
+			"position_y": 48.0
+		},
+		"Gain_Bell": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.0
+			},
+			"position_x": 960.0,
+			"position_y": 432.0
+		},
+		"Gain_Reed": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.0
+			},
+			"position_x": 960.0,
+			"position_y": 816.0
+		},
+		"Filter_Keys": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 0,
+				"cutoff": 900.0,
+				"resonance": 0.7,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 432.0
+		},
+		"ADSR_Amp": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 3.0,
+				"decay_ms": 1500.0,
+				"sustain_lvl": 0.35,
+				"release_ms": 450.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 432.0
+		},
+		"Gain_Tremolo": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.85
+			},
+			"position_x": 2256.0,
+			"position_y": 432.0
+		},
+		"LFO_Tremolo": {
+			"type": "NodeLFO",
+			"params": {
+				"frequency": 4.0,
+				"waveform": 0,
+				"polarity": 0,
+				"range_mode": 0,
+				"mode": 0,
+				"rate_mode": 0,
+				"trigger_mode": 0,
+				"phase_offset": 0.0,
+				"output_scale": 0.0,
+				"sync_division_beats": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 1200.0
+		},
+		"Chorus_Keys": {
+			"type": "NodeChorus",
+			"params": {
+				"rate_hz": 0.6,
+				"depth_ms": 3.5,
+				"delay_ms": 12.0,
+				"mix": 0.1,
+				"feedback": 0.0
+			},
+			"position_x": 2688.0,
+			"position_y": 432.0
+		},
+		"Reverb_Room": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 1,
+				"size": 0.35,
+				"decay": 0.45,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.15
+			},
+			"position_x": 3120.0,
+			"position_y": 432.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 0.8
+			},
+			"position_x": 3552.0,
+			"position_y": 432.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Tine",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Bell",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Reed",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Amp",
+			"to_port": 1
+		},
+		{
+			"from_node": "Oscillator_Tine",
+			"from_port": 0,
+			"to_node": "Gain_Tine",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Tine",
+			"from_port": 0,
+			"to_node": "Filter_Keys",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Bell",
+			"from_port": 0,
+			"to_node": "Gain_Bell",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Bell",
+			"from_port": 0,
+			"to_node": "Filter_Keys",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Reed",
+			"from_port": 0,
+			"to_node": "Gain_Reed",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Reed",
+			"from_port": 0,
+			"to_node": "Filter_Keys",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Keys",
+			"from_port": 0,
+			"to_node": "ADSR_Amp",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Amp",
+			"from_port": 0,
+			"to_node": "Gain_Tremolo",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Tremolo",
+			"from_port": 0,
+			"to_node": "Chorus_Keys",
+			"to_port": 0
+		},
+		{
+			"from_node": "Chorus_Keys",
+			"from_port": 0,
+			"to_node": "Reverb_Room",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Room",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Tremolo",
+			"source_port": 0,
+			"target_node": "Gain_Tremolo",
+			"target_port": 1,
+			"depth": 0.15,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -0.15,
+			"max_value": 0.15,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "tremolo",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}

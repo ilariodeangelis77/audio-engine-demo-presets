@@ -6,7 +6,7 @@
 	"description": "The example library of the Audio Engine preset manager, made real: patches, snippets and module presets built only from the engine's own modules.",
 	"homepage": "https://github.com/ilariodeangelis77/audio-engine-demo-presets",
 	"license": "CC-BY-4.0",
-	"updated": "2026-12-01T22:09:57Z",
+	"updated": "2026-12-01T23:45:14Z",
 	"presets": [
 		{
 			"path": "Module Presets/Glacial Drift.graph",
@@ -269,6 +269,100 @@
 				"Clean",
 				"Dark",
 				"Mono"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Lodestone Studies/Comet Pluck.graph",
+			"id": "30d5fb4f-90b9-5164-b9b5-d3477034da16",
+			"version": 1,
+			"sha256": "40b80a8e6abb9ef3944469830dc030e286fe1cf544d754fa7fba375eada7cfc6",
+			"size": 15821,
+			"kind": "patch",
+			"name": "Comet Pluck",
+			"category": "Pluck",
+			"tags": [
+				"Bright",
+				"Poly",
+				"Evolving",
+				"Wide",
+				"Lodestone"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Lodestone Studies/Gravity Bass.graph",
+			"id": "a416093d-0189-5bbc-8dfb-e1e8ca54ceac",
+			"version": 1,
+			"sha256": "819571d2f5736662d11c80f2f24d7d543e00f3d753c6e6d9694b48fd4a7299ca",
+			"size": 12313,
+			"kind": "patch",
+			"name": "Gravity Bass",
+			"category": "Bass",
+			"tags": [
+				"Mono",
+				"Evolving",
+				"Aggressive",
+				"Lodestone"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Lodestone Studies/Lodestone Drift.graph",
+			"id": "04e17d82-fe51-5d54-852b-ff44bb394596",
+			"version": 1,
+			"sha256": "85f4d89bda87b803bad19fdc6db42acc27809e092f4f2d0cdefe47f560ffb360",
+			"size": 16558,
+			"kind": "patch",
+			"name": "Lodestone Drift",
+			"category": "Pad",
+			"tags": [
+				"Evolving",
+				"Wide",
+				"Poly",
+				"Ambient",
+				"Lodestone"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Lodestone Studies/Pendulum Keys.graph",
+			"id": "31a149f6-dcc7-56f2-b28e-5e41aaca2a57",
+			"version": 1,
+			"sha256": "fe23a84e85a6c4a46af2340af4cc64c86e2356198d398174815bf3af5197fe7b",
+			"size": 14298,
+			"kind": "patch",
+			"name": "Pendulum Keys",
+			"category": "Keys",
+			"tags": [
+				"Poly",
+				"Evolving",
+				"Tempo-synced",
+				"Retro",
+				"Lodestone"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Lodestone Studies/Tidal Field.graph",
+			"id": "78adba28-979c-55d0-8774-0987a3193ed6",
+			"version": 1,
+			"sha256": "5544bcda3f4a6f78c53224f92c42727acabea5acf1dcd57277df51125bc2072e",
+			"size": 15162,
+			"kind": "patch",
+			"name": "Tidal Field",
+			"category": "Drone & Atmosphere",
+			"tags": [
+				"Evolving",
+				"Noise",
+				"Wide",
+				"Ambient",
+				"Lodestone"
 			],
 			"author": "Ilario De Angelis",
 			"license": "CC-BY-4.0"
@@ -638,6 +732,32 @@
 					]
 				},
 				"accent": "#b5cf5a",
+				"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
+			}
+		},
+		{
+			"id": "lodestone-studies",
+			"name": "Lodestone Studies",
+			"description": "Patches saved in the Lodestone field: open the Field panel and the stone already moves among their snapshots.",
+			"folders": [
+				"Patches/Lodestone Studies"
+			],
+			"art": {
+				"tile": {
+					"path": "packs/lodestone-studies/tile.png",
+					"sha256": "5e901d251e7b0f13fe0b420fcc73eda3d58ea502e13cc951bb4708b0b3520d15",
+					"size": 48538
+				},
+				"banner": {
+					"path": "packs/lodestone-studies/banner.png",
+					"sha256": "d92770a125e3c4d51cde07c532712ec2941fde49c2475650f9aca19ac4dec126",
+					"size": 122876,
+					"focus": [
+						0.71875,
+						0.5
+					]
+				},
+				"accent": "#3fb29c",
 				"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
 			}
 		},
