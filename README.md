@@ -49,9 +49,23 @@ Every preset is built from the engine's own modules: no samples, SoundFonts, MID
 | Harbour Hall | module | FX & Texture | None | Module Presets |
 | Slow Bloom | module | Utility | None | Module Presets |
 
+## Packs and art
+
+Each folder of `Patches/` is a pack of its own in the browser, with its own art; the snippets and module presets belong to the repository itself. Every picture is original, drawn by the same script from shapes and noise: a square tile (512 x 512) and a 3:1 banner (1536 x 512), palette PNGs without interlacing. The browser crops a banner to its height and keeps its focus point (x, y from 0 to 1) in view; the accent is a hint the app snaps to its own pack hues.
+
+| Pack | Folder | Accent | Focus | Tile | Banner |
+| --- | --- | --- | --- | --- | --- |
+| Audio Engine Demo Presets | (the repository) | `#d08a4e` | 0.75, 0.50 | 58 KiB | 121 KiB |
+| Essentials | Patches/Essentials | `#dbb155` | 0.72, 0.50 | 64 KiB | 137 KiB |
+| Experiments | Patches/Experiments | `#ed6335` | 0.72, 0.50 | 65 KiB | 138 KiB |
+| Grid Basics | Patches/Grid Basics | `#b5cf5a` | 0.69, 0.50 | 40 KiB | 123 KiB |
+| Modular Lab Sketches | Patches/Modular Lab Sketches | `#4fc4d1` | 0.72, 0.50 | 56 KiB | 120 KiB |
+| Night Shift Pads | Patches/Night Shift Pads | `#e07a8f` | 0.72, 0.41 | 36 KiB | 68 KiB |
+| Tape & Dust | Patches/Tape & Dust | `#e5c07b` | 0.72, 0.50 | 58 KiB | 118 KiB |
+
 ## Licence
 
-All presets are by Ilario De Angelis and licensed under the Creative Commons Attribution 4.0 International licence (CC-BY-4.0): you may use, share and adapt them, including commercially, with credit. Sounds you make or record with them are yours, with no credit needed. See LICENSE.md.
+All presets and pictures are by Ilario De Angelis and licensed under the Creative Commons Attribution 4.0 International licence (CC-BY-4.0): you may use, share and adapt them, including commercially, with credit. Sounds you make or record with the presets are yours, with no credit needed. See LICENSE.md.
 
 ## How it is made
 

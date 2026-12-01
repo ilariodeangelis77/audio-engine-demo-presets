@@ -6,7 +6,7 @@
 	"description": "The example library of the Audio Engine preset manager, made real: patches, snippets and module presets built only from the engine's own modules.",
 	"homepage": "https://github.com/ilariodeangelis77/audio-engine-demo-presets",
 	"license": "CC-BY-4.0",
-	"updated": "2026-12-01T11:38:02Z",
+	"updated": "2026-12-01T22:09:57Z",
 	"presets": [
 		{
 			"path": "Module Presets/Glacial Drift.graph",
@@ -543,5 +543,181 @@
 			"license": "CC-BY-4.0"
 		}
 	],
-	"files": []
+	"files": [],
+	"art": {
+		"tile": {
+			"path": "art/tile.png",
+			"sha256": "b86f685959ffa251fb62815f7da9d11fe7f248aa04c6426b7bc7f186c79a6fe2",
+			"size": 59473
+		},
+		"banner": {
+			"path": "art/banner.png",
+			"sha256": "aa29a8972a8a2050a3426d33d2e5892b4db88ebd55503487bd19b53502c653d7",
+			"size": 123507,
+			"focus": [
+				0.75,
+				0.5
+			]
+		},
+		"accent": "#d08a4e",
+		"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
+	},
+	"packs": [
+		{
+			"id": "essentials",
+			"name": "Essentials",
+			"description": "Everyday starting points: pads, keys, brass, organ and bass.",
+			"folders": [
+				"Patches/Essentials"
+			],
+			"art": {
+				"tile": {
+					"path": "packs/essentials/tile.png",
+					"sha256": "64367291af8ed9822bb931d182aa3f21dd073528be9cffbb2fe7fb2cc8f65184",
+					"size": 65082
+				},
+				"banner": {
+					"path": "packs/essentials/banner.png",
+					"sha256": "d5b8c23c9d0b9f93ae71a4e8e2744dd2d38a2bee41b2cfafc95a9fc111cdbf09",
+					"size": 139958,
+					"focus": [
+						0.71875,
+						0.5
+					]
+				},
+				"accent": "#dbb155",
+				"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
+			}
+		},
+		{
+			"id": "experiments",
+			"name": "Experiments",
+			"description": "Drones, freezes and black-hole pads that push the modules further.",
+			"folders": [
+				"Patches/Experiments"
+			],
+			"art": {
+				"tile": {
+					"path": "packs/experiments/tile.png",
+					"sha256": "597c2201655e5d3dadeea57707c09d4d855f962c453cd17ca41b37fd7de04647",
+					"size": 66294
+				},
+				"banner": {
+					"path": "packs/experiments/banner.png",
+					"sha256": "fbf18bffe2466cfbdbeffafd2aa2a2163bea514e2ddddbb1755ace614d7d1afd",
+					"size": 141721,
+					"focus": [
+						0.71875,
+						0.5
+					]
+				},
+				"accent": "#ed6335",
+				"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
+			}
+		},
+		{
+			"id": "grid-basics",
+			"name": "Grid Basics",
+			"description": "The smallest useful patches: one oscillator, one filter, one envelope.",
+			"folders": [
+				"Patches/Grid Basics"
+			],
+			"art": {
+				"tile": {
+					"path": "packs/grid-basics/tile.png",
+					"sha256": "4a3707336cc8780d57aaad6972220f104eb5565c3dca7a2f9915618f4e621ebd",
+					"size": 40641
+				},
+				"banner": {
+					"path": "packs/grid-basics/banner.png",
+					"sha256": "a72d2bde4b1fabe110997d4b48cde7e3927502e98e6361581018aa5a8938dc29",
+					"size": 125563,
+					"focus": [
+						0.6875,
+						0.5
+					]
+				},
+				"accent": "#b5cf5a",
+				"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
+			}
+		},
+		{
+			"id": "modular-lab-sketches",
+			"name": "Modular Lab Sketches",
+			"description": "Quick lab sketches: FM growls and ring-modulated bells.",
+			"folders": [
+				"Patches/Modular Lab Sketches"
+			],
+			"art": {
+				"tile": {
+					"path": "packs/modular-lab-sketches/tile.png",
+					"sha256": "790e8f9019ff3536b1d3d191fc1d87dc9c67bd3e414825dce9f9ee2a34be27c4",
+					"size": 57020
+				},
+				"banner": {
+					"path": "packs/modular-lab-sketches/banner.png",
+					"sha256": "a6ce9e6a262f2b50d0169ea03dca9800bf4ea6782e5fc32590c66a179c2a6477",
+					"size": 122572,
+					"focus": [
+						0.71875,
+						0.5
+					]
+				},
+				"accent": "#4fc4d1",
+				"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
+			}
+		},
+		{
+			"id": "night-shift-pads",
+			"name": "Night Shift Pads",
+			"description": "Slow pads for late sessions, each with two snapshots to morph between.",
+			"folders": [
+				"Patches/Night Shift Pads"
+			],
+			"art": {
+				"tile": {
+					"path": "packs/night-shift-pads/tile.png",
+					"sha256": "a7484ab09b47ba2b30c079a654927adadfcc2510a767063ea2a6307758c107e4",
+					"size": 36545
+				},
+				"banner": {
+					"path": "packs/night-shift-pads/banner.png",
+					"sha256": "7fd676794de8ea5730f66c11887cffecb804a8a80300e453b109304a35a44e1c",
+					"size": 69655,
+					"focus": [
+						0.71875,
+						0.40625
+					]
+				},
+				"accent": "#e07a8f",
+				"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
+			}
+		},
+		{
+			"id": "tape-dust",
+			"name": "Tape & Dust",
+			"description": "Worn tape, wow and flutter, dust and crackle.",
+			"folders": [
+				"Patches/Tape & Dust"
+			],
+			"art": {
+				"tile": {
+					"path": "packs/tape-dust/tile.png",
+					"sha256": "ba20e44290504468100a04f2befd398ed945e8ca499c7b6be446c77f61d5c285",
+					"size": 59002
+				},
+				"banner": {
+					"path": "packs/tape-dust/banner.png",
+					"sha256": "1f242008048016e430ff5257e52a8c4157213a0b6fe42c2f3e4f612dd9c4b5c0",
+					"size": 121118,
+					"focus": [
+						0.71875,
+						0.5
+					]
+				},
+				"accent": "#e5c07b",
+				"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
+			}
+		}
+	]
 }
