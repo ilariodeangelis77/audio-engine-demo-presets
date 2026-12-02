@@ -66,6 +66,10 @@ The patches in `Patches/Lodestone Studies` are saved in the Lodestone field: eac
 | Comet Pluck | Dry, Dotted, Starlight, Wide, Underwater, Glare (pushes) | restarts on play; speed 0.7; friction 0.03, drive 0.6, wander 0.1 |
 | Tidal Field | Calm Sea, Surf, Rain, Wind, Deep | runs freely; speed 0.3; friction 0.25, drive 0.35, wander 0.35; wells roam 0.6 |
 
+## Filter blends
+
+Where snapshots differ in Filter type (Low Pass, Band Pass, High Pass), blending them glides the filter through Band Pass instead of switching halfway. Glass Pad, Lodestone Drift, Tidal Field do this. Gravity Bass and Pendulum Keys use the Filter's Morph type, whose knob moves smoothly between low, band and high pass; the snapshots set the knob, and in Gravity Bass the wobble LFO sweeps it too. These need an Audio Engine build from 2026-12-02 or later: an older build plays the Morph type as Tilt.
+
 ## Packs and art
 
 Each folder of `Patches/` is a pack of its own in the browser, with its own art; the snippets and module presets belong to the repository itself. Every picture is original, drawn by the same script from shapes and noise: a square tile (512 x 512) and a 3:1 banner (1536 x 512), palette PNGs without interlacing. The browser crops a banner to its height and keeps its focus point (x, y from 0 to 1) in view; the accent is a hint the app snaps to its own pack hues.

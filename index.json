@@ -6,7 +6,7 @@
 	"description": "The example library of the Audio Engine preset manager, made real: patches, snippets and module presets built only from the engine's own modules.",
 	"homepage": "https://github.com/ilariodeangelis77/audio-engine-demo-presets",
 	"license": "CC-BY-4.0",
-	"updated": "2026-12-01T23:45:14Z",
+	"updated": "2026-12-02T02:04:12Z",
 	"presets": [
 		{
 			"path": "Module Presets/Glacial Drift.graph",
@@ -295,9 +295,9 @@
 		{
 			"path": "Patches/Lodestone Studies/Gravity Bass.graph",
 			"id": "a416093d-0189-5bbc-8dfb-e1e8ca54ceac",
-			"version": 1,
-			"sha256": "819571d2f5736662d11c80f2f24d7d543e00f3d753c6e6d9694b48fd4a7299ca",
-			"size": 12313,
+			"version": 2,
+			"sha256": "18b4365f41b4a1bf82c42b5df242f200507637626c630890cd6442288277b7b3",
+			"size": 13374,
 			"kind": "patch",
 			"name": "Gravity Bass",
 			"category": "Bass",
@@ -332,9 +332,9 @@
 		{
 			"path": "Patches/Lodestone Studies/Pendulum Keys.graph",
 			"id": "31a149f6-dcc7-56f2-b28e-5e41aaca2a57",
-			"version": 1,
-			"sha256": "fe23a84e85a6c4a46af2340af4cc64c86e2356198d398174815bf3af5197fe7b",
-			"size": 14298,
+			"version": 2,
+			"sha256": "810e3eb17ab5c00ba17d3e09f739f9f2429585cc0a2c900ec2c8d036c6afe80c",
+			"size": 14506,
 			"kind": "patch",
 			"name": "Pendulum Keys",
 			"category": "Keys",

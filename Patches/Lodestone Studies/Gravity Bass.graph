@@ -35,13 +35,14 @@
 						"gain": 0.4
 					},
 					"Filter_Bass": {
-						"mode": 0,
+						"mode": 8,
 						"cutoff": 260.0,
 						"resonance": 0.8,
 						"slope": 1,
 						"drive": 0.1,
 						"gain": 0.0,
-						"mix": 1.0
+						"mix": 1.0,
+						"morph": 0.0
 					},
 					"ADSR_Amp": {
 						"attack_ms": 2.0,
@@ -106,13 +107,14 @@
 						"gain": 0.4
 					},
 					"Filter_Bass": {
-						"mode": 0,
+						"mode": 8,
 						"cutoff": 700.0,
 						"resonance": 4.0,
 						"slope": 1,
 						"drive": 0.85,
 						"gain": 0.0,
-						"mix": 1.0
+						"mix": 1.0,
+						"morph": 0.3
 					},
 					"ADSR_Amp": {
 						"attack_ms": 2.0,
@@ -177,13 +179,14 @@
 						"gain": 0.4
 					},
 					"Filter_Bass": {
-						"mode": 0,
+						"mode": 8,
 						"cutoff": 380.0,
 						"resonance": 2.2,
 						"slope": 1,
 						"drive": 0.3,
 						"gain": 0.0,
-						"mix": 1.0
+						"mix": 1.0,
+						"morph": 0.0
 					},
 					"ADSR_Amp": {
 						"attack_ms": 2.0,
@@ -248,13 +251,14 @@
 						"gain": 0.4
 					},
 					"Filter_Bass": {
-						"mode": 0,
+						"mode": 8,
 						"cutoff": 450.0,
 						"resonance": 3.0,
 						"slope": 1,
 						"drive": 0.5,
 						"gain": 0.0,
-						"mix": 1.0
+						"mix": 1.0,
+						"morph": 0.1
 					},
 					"ADSR_Amp": {
 						"attack_ms": 2.0,
@@ -375,7 +379,7 @@
 		"kind": "patch",
 		"name": "Gravity Bass",
 		"author": "Ilario De Angelis",
-		"description": "A mono bass in the Lodestone field. Each note throws the stone from Sub, so every note glides through its own mix of Growl, Rubber and Wobble.",
+		"description": "A mono bass in the Lodestone field. Each note throws the stone from Sub, so every note glides through its own mix of Growl, Rubber and Wobble. Its Filter is the Morph type: Growl leans toward band pass, and Wobble's LFO sweeps it there and back; the sub stays clean beside the filter.",
 		"category": "Bass",
 		"tags": [
 			"Mono",
@@ -440,13 +444,14 @@
 		"Filter_Bass": {
 			"type": "NodeFilter",
 			"params": {
-				"mode": 0,
+				"mode": 8,
 				"cutoff": 260.0,
 				"resonance": 0.8,
 				"slope": 1,
 				"drive": 0.1,
 				"gain": 0.0,
-				"mix": 1.0
+				"mix": 1.0,
+				"morph": 0.0
 			},
 			"position_x": 1392.0,
 			"position_y": 48.0
@@ -549,7 +554,7 @@
 		{
 			"from_node": "Gain_Sub",
 			"from_port": 0,
-			"to_node": "Filter_Bass",
+			"to_node": "ADSR_Amp",
 			"to_port": 0
 		},
 		{
@@ -627,6 +632,40 @@
 			"scale_port": 0,
 			"ui_color": "#a9b36a",
 			"label": "wobble",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 3,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Wobble",
+			"source_port": 0,
+			"target_node": "Filter_Bass",
+			"target_port": 6,
+			"depth": 0.45,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 0.45,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#c18cff",
+			"label": "wobble talks",
 			"selected": false,
 			"voice_mode": "auto",
 			"source_voice_scope": "auto",
