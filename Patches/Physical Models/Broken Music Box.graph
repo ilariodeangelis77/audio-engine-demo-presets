@@ -1,0 +1,405 @@
+{
+	"version": 1,
+	"max_voices": 8,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"snapshots": {
+		"format": 1,
+		"list": [
+			{
+				"id": 1,
+				"name": "Lullaby",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Resonator_Comb": {
+						"body_type": 5,
+						"tune": 12.0,
+						"tune_mod_depth": 0.0,
+						"decay": 2.2,
+						"decay_mod_depth": 0.0,
+						"material": 0.35,
+						"material_mod_depth": 0.0,
+						"position": 0.15,
+						"position_mod_depth": 0.0,
+						"inharmonicity": 0.0,
+						"inharmonicity_mod_depth": 0.0,
+						"brightness": 0.0,
+						"listen": 0.7,
+						"listen_mod_depth": 0.0,
+						"width": 0.3,
+						"release": 1.0,
+						"modes": 32,
+						"plate_ratio": 1.5,
+						"stereo": 0,
+						"courses": 1,
+						"detune": 4.0,
+						"tension": 0.04,
+						"rattle": 0.0,
+						"drive": 0.0,
+						"track": 0,
+						"frequency": 220.0,
+						"frequency_mod_depth": 0.0,
+						"level": 0.3,
+						"exciter_type": 1,
+						"hardness": 0.85,
+						"hardness_mod_depth": 0.0,
+						"color": 0.5,
+						"color_mod_depth": 0.0,
+						"noise": 0.03,
+						"length": 0.1,
+						"density": 50.0,
+						"density_mod_depth": 0.0,
+						"velocity_amount": 0.5,
+						"exciter_level": 1.0,
+						"bow_pressure": 0.5,
+						"bow_pressure_mod_depth": 0.0,
+						"bow_speed": 0.5,
+						"bow_speed_mod_depth": 0.0
+					},
+					"Random_Warble": {
+						"mode": 1,
+						"rate_hz": 0.6,
+						"rate_mode": 0,
+						"sync_division_beats": 1.0,
+						"trigger_mode": 0,
+						"polarity": 0,
+						"seed": 19,
+						"seed_mode": 0,
+						"output_scale": 1.0
+					},
+					"Chorus_Worn": {
+						"rate_hz": 0.35,
+						"depth_ms": 4.0,
+						"delay_ms": 12.0,
+						"mix": 0.3,
+						"feedback": 0.0
+					},
+					"Reverb_Room": {
+						"type": 1,
+						"size": 0.5,
+						"decay": 0.55,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.22
+					},
+					"Output_Main": {
+						"volume": 0.5
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 2,
+				"name": "Warped",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Resonator_Comb": {
+						"body_type": 5,
+						"tune": 12.0,
+						"tune_mod_depth": 0.0,
+						"decay": 2.2,
+						"decay_mod_depth": 0.0,
+						"material": 0.35,
+						"material_mod_depth": 0.0,
+						"position": 0.15,
+						"position_mod_depth": 0.0,
+						"inharmonicity": 0.0,
+						"inharmonicity_mod_depth": 0.0,
+						"brightness": 0.0,
+						"listen": 0.7,
+						"listen_mod_depth": 0.0,
+						"width": 0.3,
+						"release": 1.0,
+						"modes": 32,
+						"plate_ratio": 1.5,
+						"stereo": 0,
+						"courses": 1,
+						"detune": 4.0,
+						"tension": 0.04,
+						"rattle": 0.0,
+						"drive": 0.0,
+						"track": 0,
+						"frequency": 220.0,
+						"frequency_mod_depth": 0.0,
+						"level": 0.3,
+						"exciter_type": 1,
+						"hardness": 0.85,
+						"hardness_mod_depth": 0.0,
+						"color": 0.5,
+						"color_mod_depth": 0.0,
+						"noise": 0.03,
+						"length": 0.1,
+						"density": 50.0,
+						"density_mod_depth": 0.0,
+						"velocity_amount": 0.5,
+						"exciter_level": 1.0,
+						"bow_pressure": 0.5,
+						"bow_pressure_mod_depth": 0.0,
+						"bow_speed": 0.5,
+						"bow_speed_mod_depth": 0.0
+					},
+					"Random_Warble": {
+						"mode": 1,
+						"rate_hz": 1.8,
+						"rate_mode": 0,
+						"sync_division_beats": 1.0,
+						"trigger_mode": 0,
+						"polarity": 0,
+						"seed": 19,
+						"seed_mode": 0,
+						"output_scale": 1.0
+					},
+					"Chorus_Worn": {
+						"rate_hz": 0.35,
+						"depth_ms": 4.0,
+						"delay_ms": 12.0,
+						"mix": 0.6,
+						"feedback": 0.0
+					},
+					"Reverb_Room": {
+						"type": 1,
+						"size": 0.5,
+						"decay": 0.55,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.5
+					},
+					"Output_Main": {
+						"volume": 0.5
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			}
+		],
+		"excluded": [],
+		"last_id": 2,
+		"morph": {
+			"mode": "ab",
+			"a": 1,
+			"b": 2,
+			"position": 0.0,
+			"corners": [
+				1,
+				2,
+				0,
+				0
+			],
+			"x": 0.0,
+			"y": 0.0,
+			"driver": null
+		}
+	},
+	"preset": {
+		"format": 1,
+		"id": "181aa5fb-22d4-51a1-9b4e-3b894b5641d9",
+		"kind": "patch",
+		"name": "Broken Music Box",
+		"author": "Ilario De Angelis",
+		"description": "A music box comb that has seen better days: the Tine body plucked hard, a slow random warble on its tuning like a stretched spring, then a worn chorus. Lullaby is gentle; Warped pulls the tuning further and drowns it.",
+		"category": "Keys",
+		"tags": [
+			"Bright",
+			"Dark",
+			"Poly",
+			"Cinematic",
+			"Physical"
+		],
+		"created": "2026-12-01T00:00:00Z",
+		"modified": "2026-12-01T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"MIDIIn_Keys": {
+			"type": "NodeMIDIIn",
+			"params": {
+				"bend_range": 2.0
+			},
+			"position_x": 96.0,
+			"position_y": 864.0
+		},
+		"Resonator_Comb": {
+			"type": "NodeResonator",
+			"params": {
+				"body_type": 5,
+				"tune": 12.0,
+				"tune_mod_depth": 0.0,
+				"decay": 2.2,
+				"decay_mod_depth": 0.0,
+				"material": 0.35,
+				"material_mod_depth": 0.0,
+				"position": 0.15,
+				"position_mod_depth": 0.0,
+				"inharmonicity": 0.0,
+				"inharmonicity_mod_depth": 0.0,
+				"brightness": 0.0,
+				"listen": 0.7,
+				"listen_mod_depth": 0.0,
+				"width": 0.3,
+				"release": 1.0,
+				"modes": 32,
+				"plate_ratio": 1.5,
+				"stereo": 0,
+				"courses": 1,
+				"detune": 4.0,
+				"tension": 0.04,
+				"rattle": 0.0,
+				"drive": 0.0,
+				"track": 0,
+				"frequency": 220.0,
+				"frequency_mod_depth": 0.0,
+				"level": 0.3,
+				"exciter_type": 1,
+				"hardness": 0.85,
+				"hardness_mod_depth": 0.0,
+				"color": 0.5,
+				"color_mod_depth": 0.0,
+				"noise": 0.03,
+				"length": 0.1,
+				"density": 50.0,
+				"density_mod_depth": 0.0,
+				"velocity_amount": 0.5,
+				"exciter_level": 1.0,
+				"bow_pressure": 0.5,
+				"bow_pressure_mod_depth": 0.0,
+				"bow_speed": 0.5,
+				"bow_speed_mod_depth": 0.0
+			},
+			"position_x": 528.0,
+			"position_y": 816.0
+		},
+		"Random_Warble": {
+			"type": "NodeRandom",
+			"params": {
+				"mode": 1,
+				"rate_hz": 0.6,
+				"rate_mode": 0,
+				"sync_division_beats": 1.0,
+				"trigger_mode": 0,
+				"polarity": 0,
+				"seed": 19,
+				"seed_mode": 0,
+				"output_scale": 1.0
+			},
+			"position_x": 528.0,
+			"position_y": 1584.0
+		},
+		"Chorus_Worn": {
+			"type": "NodeChorus",
+			"params": {
+				"rate_hz": 0.35,
+				"depth_ms": 4.0,
+				"delay_ms": 12.0,
+				"mix": 0.3,
+				"feedback": 0.0
+			},
+			"position_x": 960.0,
+			"position_y": 816.0
+		},
+		"Reverb_Room": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 1,
+				"size": 0.5,
+				"decay": 0.55,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.22
+			},
+			"position_x": 1392.0,
+			"position_y": 816.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 0.5
+			},
+			"position_x": 1824.0,
+			"position_y": 816.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 0,
+			"to_node": "Resonator_Comb",
+			"to_port": 2
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 2,
+			"to_node": "Resonator_Comb",
+			"to_port": 5
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 1,
+			"to_node": "Resonator_Comb",
+			"to_port": 4
+		},
+		{
+			"from_node": "Resonator_Comb",
+			"from_port": 1,
+			"to_node": "Chorus_Worn",
+			"to_port": 0
+		},
+		{
+			"from_node": "Chorus_Worn",
+			"from_port": 0,
+			"to_node": "Reverb_Room",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Room",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "Random_Warble",
+			"source_port": 0,
+			"target_node": "Resonator_Comb",
+			"target_port": 6,
+			"depth": 0.25,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -0.25,
+			"max_value": 0.25,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "warble",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}

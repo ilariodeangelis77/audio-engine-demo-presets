@@ -6,7 +6,7 @@
 	"description": "The example library of the Audio Engine preset manager, made real: patches, snippets and module presets built only from the engine's own modules.",
 	"homepage": "https://github.com/ilariodeangelis77/audio-engine-demo-presets",
 	"license": "CC-BY-4.0",
-	"updated": "2026-12-02T02:04:12Z",
+	"updated": "2026-12-03T22:58:07Z",
 	"presets": [
 		{
 			"path": "Module Presets/Glacial Drift.graph",
@@ -531,6 +531,198 @@
 			"license": "CC-BY-4.0"
 		},
 		{
+			"path": "Patches/Physical Models/Bottle Blow.graph",
+			"id": "92693546-2b68-5590-b643-fcdc1065645d",
+			"version": 1,
+			"sha256": "1d57ec3424a22628bd0c2c7eec3acf15f6fe1822e7000e060d7cd94de1713e40",
+			"size": 6277,
+			"kind": "patch",
+			"name": "Bottle Blow",
+			"category": "Brass & Wind",
+			"tags": [
+				"Soft",
+				"Dark",
+				"Poly",
+				"Noise",
+				"Physical"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Physical Models/Bowed Metal.graph",
+			"id": "a0ffb5e9-75c5-5fec-9e0c-515dddf0d675",
+			"version": 1,
+			"sha256": "cb9e5d1c0c434163bfbe8d19048c3df3ed289aacff0f40eae54849419a852d3a",
+			"size": 8014,
+			"kind": "patch",
+			"name": "Bowed Metal",
+			"category": "Drone & Atmosphere",
+			"tags": [
+				"Dark",
+				"Evolving",
+				"Poly",
+				"Cinematic",
+				"Physical"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Physical Models/Broken Music Box.graph",
+			"id": "181aa5fb-22d4-51a1-9b4e-3b894b5641d9",
+			"version": 1,
+			"sha256": "edb65f7a91af0ab4024b55553e4df213c92cda49405f3b7b05801de95c4a64b2",
+			"size": 8518,
+			"kind": "patch",
+			"name": "Broken Music Box",
+			"category": "Keys",
+			"tags": [
+				"Bright",
+				"Dark",
+				"Poly",
+				"Cinematic",
+				"Physical"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Physical Models/Hammered Dulcimer.graph",
+			"id": "74d73895-d666-572a-b08a-83dbb07420ed",
+			"version": 1,
+			"sha256": "4749767a471c83ce4f8beaa57994dcc76089f6cd8e6ef7bd97087da8e785a4ac",
+			"size": 6296,
+			"kind": "patch",
+			"name": "Hammered Dulcimer",
+			"category": "Pluck",
+			"tags": [
+				"Bright",
+				"Wide",
+				"Poly",
+				"Velocity",
+				"Physical"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Physical Models/Hand Drum.graph",
+			"id": "72d3e4c1-c433-5e2b-b404-80b65f8da7ae",
+			"version": 1,
+			"sha256": "ecd43373db8dfcf1f41cde0b862199dd96d9e43c28f2721252f42d137c067229",
+			"size": 6307,
+			"kind": "patch",
+			"name": "Hand Drum",
+			"category": "Drum & Percussion",
+			"tags": [
+				"Warm",
+				"Poly",
+				"Velocity",
+				"Physical"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Physical Models/Hollow Comb.graph",
+			"id": "9b22a313-a9cf-5f8b-b5ce-686c6c62632e",
+			"version": 1,
+			"sha256": "200c7f281ee776a32be2ab890ffb5720317d4a28441539b81466cc2264c2b75f",
+			"size": 9767,
+			"kind": "patch",
+			"name": "Hollow Comb",
+			"category": "Pad",
+			"tags": [
+				"Evolving",
+				"Wide",
+				"Poly",
+				"Noise",
+				"Physical"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Physical Models/Iron Garden.graph",
+			"id": "7eed9cc6-f5ac-5c5c-a4ee-c28eec08d57b",
+			"version": 1,
+			"sha256": "1af749898fac255bff3ed0a35afcf7c55b678e06fefd7c32194f7610e08f818e",
+			"size": 141426,
+			"kind": "patch",
+			"name": "Iron Garden",
+			"category": "Drone & Atmosphere",
+			"tags": [
+				"Evolving",
+				"Ambient",
+				"Wide",
+				"Rhythmic",
+				"Cinematic",
+				"Generative",
+				"Lodestone",
+				"Physical"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Physical Models/Rattle Bass.graph",
+			"id": "cd807927-b34e-5f04-83b8-23a05eec51cc",
+			"version": 1,
+			"sha256": "3953a06372229f83366505036b85a00ba7d738cc072254a056e276b91fde9077",
+			"size": 6965,
+			"kind": "patch",
+			"name": "Rattle Bass",
+			"category": "Bass",
+			"tags": [
+				"Dirty",
+				"Aggressive",
+				"Mono",
+				"Velocity",
+				"Physical"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Physical Models/Rosewood to Steel.graph",
+			"id": "fd398ee1-e6a0-5a7e-a8f1-a991eeed872d",
+			"version": 1,
+			"sha256": "6c4283f976578b52a261254ad49c9a096ae7c44a97b02ca7e1dd12ae2ce1e5a5",
+			"size": 6290,
+			"kind": "patch",
+			"name": "Rosewood to Steel",
+			"category": "Bell & Mallet",
+			"tags": [
+				"Warm",
+				"Bright",
+				"Poly",
+				"Velocity",
+				"Physical"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Physical Models/Tremolo Mandolin.graph",
+			"id": "0f5a8e1f-cef0-5eea-96e1-9f31c07fcf67",
+			"version": 1,
+			"sha256": "f906b7c0c95806196f89d9db84ac3922dcd99276ae8cd6a9dcfc4a8d0dc4cc37",
+			"size": 8096,
+			"kind": "patch",
+			"name": "Tremolo Mandolin",
+			"category": "Pluck",
+			"tags": [
+				"Bright",
+				"Rhythmic",
+				"Poly",
+				"Tempo-synced",
+				"Physical"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
 			"path": "Patches/Tape & Dust/Dust Halo.graph",
 			"id": "309e892c-d080-59d0-8251-aaf33422ee81",
 			"version": 1,
@@ -810,6 +1002,32 @@
 					]
 				},
 				"accent": "#e07a8f",
+				"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
+			}
+		},
+		{
+			"id": "physical-models",
+			"name": "Physical Models",
+			"description": "Strings, bars, tubes, membranes, plates and bells from the Resonator and the Comb, struck, plucked, blown and bowed; Iron Garden plays them all by itself.",
+			"folders": [
+				"Patches/Physical Models"
+			],
+			"art": {
+				"tile": {
+					"path": "packs/physical-models/tile.png",
+					"sha256": "827278d2817210c938d234c5fb5e2dcf7cd1b0f1add110907d75f14b92880840",
+					"size": 63308
+				},
+				"banner": {
+					"path": "packs/physical-models/banner.png",
+					"sha256": "c9c467d47b7faf5874c0c2ad5bc4a9b3ac9ec07b40b229a24f455afba058c6d7",
+					"size": 144828,
+					"focus": [
+						0.71875,
+						0.5
+					]
+				},
+				"accent": "#6fc082",
 				"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
 			}
 		},

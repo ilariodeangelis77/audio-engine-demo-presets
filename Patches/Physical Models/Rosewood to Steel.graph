@@ -1,0 +1,300 @@
+{
+	"version": 1,
+	"max_voices": 8,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"snapshots": {
+		"format": 1,
+		"list": [
+			{
+				"id": 1,
+				"name": "Rosewood",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Resonator_Bar": {
+						"body_type": 4,
+						"tune": 0.0,
+						"tune_mod_depth": 0.0,
+						"decay": 1.4,
+						"decay_mod_depth": 0.0,
+						"material": 0.62,
+						"material_mod_depth": 0.0,
+						"position": 0.22,
+						"position_mod_depth": 0.0,
+						"inharmonicity": 0.0,
+						"inharmonicity_mod_depth": 0.0,
+						"brightness": 0.0,
+						"listen": 0.7,
+						"listen_mod_depth": 0.0,
+						"width": 0.35,
+						"release": 1.0,
+						"modes": 32,
+						"plate_ratio": 1.5,
+						"stereo": 0,
+						"courses": 1,
+						"detune": 4.0,
+						"tension": 0.0,
+						"rattle": 0.0,
+						"drive": 0.0,
+						"track": 0,
+						"frequency": 220.0,
+						"frequency_mod_depth": 0.0,
+						"level": 1.0,
+						"exciter_type": 0,
+						"hardness": 0.35,
+						"hardness_mod_depth": 0.0,
+						"color": 0.5,
+						"color_mod_depth": 0.0,
+						"noise": 0.05,
+						"length": 0.1,
+						"density": 50.0,
+						"density_mod_depth": 0.0,
+						"velocity_amount": 0.8,
+						"exciter_level": 1.0,
+						"bow_pressure": 0.5,
+						"bow_pressure_mod_depth": 0.0,
+						"bow_speed": 0.5,
+						"bow_speed_mod_depth": 0.0
+					},
+					"Reverb_Hall": {
+						"type": 2,
+						"size": 0.65,
+						"decay": 0.6,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.18
+					},
+					"Output_Main": {
+						"volume": 0.9
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 2,
+				"name": "Steel",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Resonator_Bar": {
+						"body_type": 4,
+						"tune": 0.0,
+						"tune_mod_depth": 0.0,
+						"decay": 4.5,
+						"decay_mod_depth": 0.0,
+						"material": 0.12,
+						"material_mod_depth": 0.0,
+						"position": 0.22,
+						"position_mod_depth": 0.0,
+						"inharmonicity": 0.0,
+						"inharmonicity_mod_depth": 0.0,
+						"brightness": 0.0,
+						"listen": 0.7,
+						"listen_mod_depth": 0.0,
+						"width": 0.35,
+						"release": 1.0,
+						"modes": 32,
+						"plate_ratio": 1.5,
+						"stereo": 0,
+						"courses": 1,
+						"detune": 4.0,
+						"tension": 0.0,
+						"rattle": 0.0,
+						"drive": 0.0,
+						"track": 0,
+						"frequency": 220.0,
+						"frequency_mod_depth": 0.0,
+						"level": 0.1,
+						"exciter_type": 0,
+						"hardness": 0.85,
+						"hardness_mod_depth": 0.0,
+						"color": 0.5,
+						"color_mod_depth": 0.0,
+						"noise": 0.05,
+						"length": 0.1,
+						"density": 50.0,
+						"density_mod_depth": 0.0,
+						"velocity_amount": 0.8,
+						"exciter_level": 1.0,
+						"bow_pressure": 0.5,
+						"bow_pressure_mod_depth": 0.0,
+						"bow_speed": 0.5,
+						"bow_speed_mod_depth": 0.0
+					},
+					"Reverb_Hall": {
+						"type": 2,
+						"size": 0.65,
+						"decay": 0.6,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.3
+					},
+					"Output_Main": {
+						"volume": 0.9
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			}
+		],
+		"excluded": [],
+		"last_id": 2,
+		"morph": {
+			"mode": "ab",
+			"a": 1,
+			"b": 2,
+			"position": 0.0,
+			"corners": [
+				1,
+				2,
+				0,
+				0
+			],
+			"x": 0.0,
+			"y": 0.0,
+			"driver": null
+		}
+	},
+	"preset": {
+		"format": 1,
+		"id": "fd398ee1-e6a0-5a7e-a8f1-a991eeed872d",
+		"kind": "patch",
+		"name": "Rosewood to Steel",
+		"author": "Ilario De Angelis",
+		"description": "One mallet instrument whose bar changes what it is made of: Rosewood is a soft, dark marimba; Steel is a hard, ringing metal bar. Blend A to B and the material, the mallet and the decay all move together.",
+		"category": "Bell & Mallet",
+		"tags": [
+			"Warm",
+			"Bright",
+			"Poly",
+			"Velocity",
+			"Physical"
+		],
+		"created": "2026-12-01T00:00:00Z",
+		"modified": "2026-12-01T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"MIDIIn_Keys": {
+			"type": "NodeMIDIIn",
+			"params": {
+				"bend_range": 2.0
+			},
+			"position_x": 96.0,
+			"position_y": 864.0
+		},
+		"Resonator_Bar": {
+			"type": "NodeResonator",
+			"params": {
+				"body_type": 4,
+				"tune": 0.0,
+				"tune_mod_depth": 0.0,
+				"decay": 1.4,
+				"decay_mod_depth": 0.0,
+				"material": 0.62,
+				"material_mod_depth": 0.0,
+				"position": 0.22,
+				"position_mod_depth": 0.0,
+				"inharmonicity": 0.0,
+				"inharmonicity_mod_depth": 0.0,
+				"brightness": 0.0,
+				"listen": 0.7,
+				"listen_mod_depth": 0.0,
+				"width": 0.35,
+				"release": 1.0,
+				"modes": 32,
+				"plate_ratio": 1.5,
+				"stereo": 0,
+				"courses": 1,
+				"detune": 4.0,
+				"tension": 0.0,
+				"rattle": 0.0,
+				"drive": 0.0,
+				"track": 0,
+				"frequency": 220.0,
+				"frequency_mod_depth": 0.0,
+				"level": 1.0,
+				"exciter_type": 0,
+				"hardness": 0.35,
+				"hardness_mod_depth": 0.0,
+				"color": 0.5,
+				"color_mod_depth": 0.0,
+				"noise": 0.05,
+				"length": 0.1,
+				"density": 50.0,
+				"density_mod_depth": 0.0,
+				"velocity_amount": 0.8,
+				"exciter_level": 1.0,
+				"bow_pressure": 0.5,
+				"bow_pressure_mod_depth": 0.0,
+				"bow_speed": 0.5,
+				"bow_speed_mod_depth": 0.0
+			},
+			"position_x": 528.0,
+			"position_y": 816.0
+		},
+		"Reverb_Hall": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 2,
+				"size": 0.65,
+				"decay": 0.6,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.18
+			},
+			"position_x": 960.0,
+			"position_y": 816.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 0.9
+			},
+			"position_x": 1392.0,
+			"position_y": 816.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 0,
+			"to_node": "Resonator_Bar",
+			"to_port": 2
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 2,
+			"to_node": "Resonator_Bar",
+			"to_port": 5
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 1,
+			"to_node": "Resonator_Bar",
+			"to_port": 4
+		},
+		{
+			"from_node": "Resonator_Bar",
+			"from_port": 1,
+			"to_node": "Reverb_Hall",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Hall",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": []
+}

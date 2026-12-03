@@ -46,6 +46,16 @@ Every preset is built from the engine's own modules: no samples, SoundFonts, MID
 | Pendulum Keys | patch | Keys | Felt, Bell, Reed, Tines | Field | Patches/Lodestone Studies |
 | Comet Pluck | patch | Pluck | Dry, Dotted, Starlight, Wide, Underwater, Glare | Field | Patches/Lodestone Studies |
 | Tidal Field | patch | Drone & Atmosphere | Calm Sea, Surf, Rain, Wind, Deep | Field | Patches/Lodestone Studies |
+| Rosewood to Steel | patch | Bell & Mallet | Rosewood, Steel | A/B | Patches/Physical Models |
+| Hammered Dulcimer | patch | Pluck | Close, Hall | A/B | Patches/Physical Models |
+| Broken Music Box | patch | Keys | Lullaby, Warped | A/B | Patches/Physical Models |
+| Tremolo Mandolin | patch | Pluck | Soft, Bright | A/B | Patches/Physical Models |
+| Bowed Metal | patch | Drone & Atmosphere | Whisper, Scream | A/B | Patches/Physical Models |
+| Hand Drum | patch | Drum & Percussion | Tight, Loose | A/B | Patches/Physical Models |
+| Bottle Blow | patch | Brass & Wind | Hush, Hoot | A/B | Patches/Physical Models |
+| Hollow Comb | patch | Pad | Odd, Even | A/B | Patches/Physical Models |
+| Rattle Bass | patch | Bass | Clean, Buzz | A/B | Patches/Physical Models |
+| Iron Garden | patch | Drone & Atmosphere | Workshop, Glasshouse, Monsoon, Foundry, Night | Field | Patches/Physical Models |
 | Tape Wobble | snippet | FX & Texture | None |  | Snippets |
 | Rotor Cabinet | snippet | FX & Texture | None |  | Snippets |
 | Blackhole Tail | snippet | FX & Texture | None |  | Snippets |
@@ -56,7 +66,7 @@ Every preset is built from the engine's own modules: no samples, SoundFonts, MID
 
 ## Lodestone Studies
 
-The patches in `Patches/Lodestone Studies` are saved in the Lodestone field: each snapshot is a well, and a stone moves among them under their pull, so the sound keeps blending on its own as soon as you play. Load one and open the Field panel from the Snapshots bar to watch the stone, throw it, or move the wells.
+The patches in `Patches/Lodestone Studies` are saved in the Lodestone field: each snapshot is a well, and a stone moves among them under their pull, so the sound keeps blending on its own as soon as you play. Load one and open the Field panel from the Snapshots bar to watch the stone, throw it, or move the wells. Iron Garden (in `Patches/Physical Models`) is saved in the field too. 
 
 | Patch | Wells | Motion |
 | --- | --- | --- |
@@ -65,6 +75,24 @@ The patches in `Patches/Lodestone Studies` are saved in the Lodestone field: eac
 | Pendulum Keys | Felt, Bell, Reed, Tines | restarts on play; speed 0.5, synced to the tempo; friction 0.06, drive 0.5, wander 0.1; walls wrap |
 | Comet Pluck | Dry, Dotted, Starlight, Wide, Underwater, Glare (pushes) | restarts on play; speed 0.7; friction 0.03, drive 0.6, wander 0.1 |
 | Tidal Field | Calm Sea, Surf, Rain, Wind, Deep | runs freely; speed 0.3; friction 0.25, drive 0.35, wander 0.35; wells roam 0.6 |
+| Iron Garden | Workshop, Glasshouse, Monsoon, Foundry, Night | runs freely; speed 0.25; friction 0.7, drive 0.15, wander 0.45 |
+
+## Physical Models
+
+The patches in `Patches/Physical Models` sound from modelled bodies instead of oscillators: the Resonator strikes, plucks, blows or bows a string, a tube, a bar, a membrane, a plate or a bell, and the Comb rings whatever goes through it. Play them on the keys; each one you play has two snapshots to blend on the A/B slider. Iron Garden needs no keys. The pack's showcase plays itself: a garden of twelve bodies and two Combs, made of nothing but physics, over a D-A-F-G progression in D dorian. Mallets walk a line on a bar and ring a Comb tuned to D; bells answer from Euclid rhythms; a doubled string picks an arpeggio that sets three sympathetic strings ringing; a music box sings back notes a Shift Register remembers. Every four bars a tremolo mandolin and a blown bottle take turns on the chord. A skin drum keeps a heartbeat, toms fall in by chance, a Comb is plucked by noise bursts, and under it all a plate and a glass are bowed without end while rain falls on a third. Five Lodestone wells (Workshop, Glasshouse, Monsoon, Foundry, Night) turn every body from wood to glass to rusted iron. These need an Audio Engine build with the Resonator and the Comb (2026-12-03 or later).
+
+| Patch | Bodies | Snapshots |
+| --- | --- | --- |
+| Rosewood to Steel | Marimba | Rosewood, Steel |
+| Hammered Dulcimer | String | Close, Hall |
+| Broken Music Box | Tine | Lullaby, Warped |
+| Tremolo Mandolin | String | Soft, Bright |
+| Bowed Metal | Plate | Whisper, Scream |
+| Hand Drum | Membrane | Tight, Loose |
+| Bottle Blow | Closed tube | Hush, Hoot |
+| Hollow Comb | Comb | Odd, Even |
+| Rattle Bass | String | Clean, Buzz |
+| Iron Garden | Marimba, Bell x2, String x3, Tine, Closed tube, Membrane x2, Plate x2, Comb x2 | Workshop, Glasshouse, Monsoon, Foundry, Night |
 
 ## Filter blends
 
@@ -84,6 +112,7 @@ Each folder of `Patches/` is a pack of its own in the browser, with its own art;
 | Night Shift Pads | Patches/Night Shift Pads | `#e07a8f` | 0.72, 0.41 | 36 KiB | 68 KiB |
 | Tape & Dust | Patches/Tape & Dust | `#e5c07b` | 0.72, 0.50 | 58 KiB | 118 KiB |
 | Lodestone Studies | Patches/Lodestone Studies | `#3fb29c` | 0.72, 0.50 | 47 KiB | 120 KiB |
+| Physical Models | Patches/Physical Models | `#6fc082` | 0.72, 0.50 | 62 KiB | 141 KiB |
 
 ## Licence
 
