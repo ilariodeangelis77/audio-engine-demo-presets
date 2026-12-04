@@ -16,7 +16,7 @@
 					},
 					"Resonator_Plate": {
 						"body_type": 7,
-						"tune": -12.0,
+						"tune": 0.0,
 						"tune_mod_depth": 0.0,
 						"decay": 6.0,
 						"decay_mod_depth": 0.0,
@@ -42,7 +42,7 @@
 						"track": 0,
 						"frequency": 220.0,
 						"frequency_mod_depth": 0.0,
-						"level": 1.0,
+						"level": 0.85,
 						"exciter_type": 4,
 						"hardness": 0.5,
 						"hardness_mod_depth": 0.0,
@@ -96,7 +96,7 @@
 					},
 					"Resonator_Plate": {
 						"body_type": 7,
-						"tune": -12.0,
+						"tune": 0.0,
 						"tune_mod_depth": 0.0,
 						"decay": 6.0,
 						"decay_mod_depth": 0.0,
@@ -122,7 +122,7 @@
 						"track": 0,
 						"frequency": 220.0,
 						"frequency_mod_depth": 0.0,
-						"level": 0.57,
+						"level": 0.6,
 						"exciter_type": 4,
 						"hardness": 0.5,
 						"hardness_mod_depth": 0.0,
@@ -213,13 +213,13 @@
 				"bend_range": 2.0
 			},
 			"position_x": 96.0,
-			"position_y": 864.0
+			"position_y": 816.0
 		},
 		"Resonator_Plate": {
 			"type": "NodeResonator",
 			"params": {
 				"body_type": 7,
-				"tune": -12.0,
+				"tune": 0.0,
 				"tune_mod_depth": 0.0,
 				"decay": 6.0,
 				"decay_mod_depth": 0.0,
@@ -245,7 +245,7 @@
 				"track": 0,
 				"frequency": 220.0,
 				"frequency_mod_depth": 0.0,
-				"level": 1.0,
+				"level": 0.85,
 				"exciter_type": 4,
 				"hardness": 0.5,
 				"hardness_mod_depth": 0.0,
@@ -308,19 +308,19 @@
 	"connections": [
 		{
 			"from_node": "MIDIIn_Keys",
-			"from_port": 0,
+			"from_port": 5,
 			"to_node": "Resonator_Plate",
 			"to_port": 2
 		},
 		{
 			"from_node": "MIDIIn_Keys",
-			"from_port": 2,
+			"from_port": 5,
 			"to_node": "Resonator_Plate",
 			"to_port": 5
 		},
 		{
 			"from_node": "MIDIIn_Keys",
-			"from_port": 1,
+			"from_port": 5,
 			"to_node": "Resonator_Plate",
 			"to_port": 4
 		},

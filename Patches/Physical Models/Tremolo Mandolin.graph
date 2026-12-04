@@ -15,12 +15,20 @@
 						"bend_range": 2.0
 					},
 					"Clock_Pick": {
-						"rate": 21,
+						"rate": 18,
 						"tempo_source": 0,
 						"bpm": 96.0,
 						"swing": 0.0,
 						"gate": 0.5,
 						"run": 0
+					},
+					"ADSR_Held": {
+						"attack_ms": 1.0,
+						"decay_ms": 1.0,
+						"sustain_lvl": 1.0,
+						"release_ms": 1.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
 					},
 					"Logic_Held": {
 						"operator": 0
@@ -53,7 +61,7 @@
 						"track": 0,
 						"frequency": 220.0,
 						"frequency_mod_depth": 0.0,
-						"level": 0.3,
+						"level": 0.25,
 						"exciter_type": 1,
 						"hardness": 0.5,
 						"hardness_mod_depth": 0.0,
@@ -103,12 +111,20 @@
 						"bend_range": 2.0
 					},
 					"Clock_Pick": {
-						"rate": 21,
+						"rate": 18,
 						"tempo_source": 0,
 						"bpm": 96.0,
 						"swing": 0.0,
 						"gate": 0.5,
 						"run": 0
+					},
+					"ADSR_Held": {
+						"attack_ms": 1.0,
+						"decay_ms": 1.0,
+						"sustain_lvl": 1.0,
+						"release_ms": 1.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
 					},
 					"Logic_Held": {
 						"operator": 0
@@ -141,9 +157,9 @@
 						"track": 0,
 						"frequency": 220.0,
 						"frequency_mod_depth": 0.0,
-						"level": 0.09,
+						"level": 0.1,
 						"exciter_type": 1,
-						"hardness": 0.85,
+						"hardness": 0.7,
 						"hardness_mod_depth": 0.0,
 						"color": 0.5,
 						"color_mod_depth": 0.0,
@@ -208,7 +224,7 @@
 		"kind": "patch",
 		"name": "Tremolo Mandolin",
 		"author": "Ilario De Angelis",
-		"description": "Hold a chord and every string is picked again and again: a Clock's thirty-second notes, let through only while a key is down, re-strike paired steel courses. The pick speed follows the tempo; Soft and Bright change the pick and the room.",
+		"description": "Hold a chord and every string is picked again and again: a Clock's sixteenth notes, let through only while its key is down, re-strike paired steel courses. The pick speed follows the tempo; Soft and Bright change the pick and the room.",
 		"category": "Pluck",
 		"tags": [
 			"Bright",
@@ -229,12 +245,12 @@
 				"bend_range": 2.0
 			},
 			"position_x": 96.0,
-			"position_y": 864.0
+			"position_y": 816.0
 		},
 		"Clock_Pick": {
 			"type": "NodeClock",
 			"params": {
-				"rate": 21,
+				"rate": 18,
 				"tempo_source": 0,
 				"bpm": 96.0,
 				"swing": 0.0,
@@ -243,6 +259,19 @@
 			},
 			"position_x": 96.0,
 			"position_y": 1584.0
+		},
+		"ADSR_Held": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1.0,
+				"decay_ms": 1.0,
+				"sustain_lvl": 1.0,
+				"release_ms": 1.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 96.0,
+			"position_y": 2160.0
 		},
 		"Logic_Held": {
 			"type": "NodeLogic",
@@ -282,7 +311,7 @@
 				"track": 0,
 				"frequency": 220.0,
 				"frequency_mod_depth": 0.0,
-				"level": 0.3,
+				"level": 0.25,
 				"exciter_type": 1,
 				"hardness": 0.5,
 				"hardness_mod_depth": 0.0,
@@ -342,19 +371,25 @@
 	"connections": [
 		{
 			"from_node": "MIDIIn_Keys",
-			"from_port": 0,
+			"from_port": 5,
+			"to_node": "ADSR_Held",
+			"to_port": 1
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
 			"to_node": "Resonator_Mandolin",
 			"to_port": 2
 		},
 		{
 			"from_node": "MIDIIn_Keys",
-			"from_port": 2,
+			"from_port": 5,
 			"to_node": "Resonator_Mandolin",
 			"to_port": 5
 		},
 		{
 			"from_node": "MIDIIn_Keys",
-			"from_port": 1,
+			"from_port": 5,
 			"to_node": "Resonator_Mandolin",
 			"to_port": 4
 		},
@@ -365,8 +400,8 @@
 			"to_port": 0
 		},
 		{
-			"from_node": "MIDIIn_Keys",
-			"from_port": 1,
+			"from_node": "ADSR_Held",
+			"from_port": 0,
 			"to_node": "Logic_Held",
 			"to_port": 1
 		},

@@ -74,7 +74,7 @@
 						"decay_ms": 600.0,
 						"sustain_lvl": 0.85,
 						"release_ms": 1800.0,
-						"amplitude": 1.0,
+						"amplitude": 0.68,
 						"output_scale": 1.0
 					},
 					"Chorus_Wide": {
@@ -167,7 +167,7 @@
 						"decay_ms": 600.0,
 						"sustain_lvl": 0.85,
 						"release_ms": 1800.0,
-						"amplitude": 1.0,
+						"amplitude": 1.32,
 						"output_scale": 1.0
 					},
 					"Chorus_Wide": {
@@ -239,7 +239,7 @@
 				"bend_range": 2.0
 			},
 			"position_x": 96.0,
-			"position_y": 864.0
+			"position_y": 816.0
 		},
 		"Oscillator_Saw": {
 			"type": "NodeOscillator",
@@ -338,7 +338,7 @@
 				"decay_ms": 600.0,
 				"sustain_lvl": 0.85,
 				"release_ms": 1800.0,
-				"amplitude": 1.0,
+				"amplitude": 0.68,
 				"output_scale": 1.0
 			},
 			"position_x": 2256.0,
@@ -394,7 +394,7 @@
 		},
 		{
 			"from_node": "MIDIIn_Keys",
-			"from_port": 0,
+			"from_port": 5,
 			"to_node": "Comb_Hollow",
 			"to_port": 2
 		},
