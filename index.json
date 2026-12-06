@@ -6,7 +6,7 @@
 	"description": "The example library of the Audio Engine preset manager, made real: patches, snippets and module presets built only from the engine's own modules.",
 	"homepage": "https://github.com/ilariodeangelis77/audio-engine-demo-presets",
 	"license": "CC-BY-4.0",
-	"updated": "2026-12-04T12:14:42Z",
+	"updated": "2026-12-06T12:31:47Z",
 	"presets": [
 		{
 			"path": "Module Presets/Glacial Drift.graph",
@@ -531,6 +531,24 @@
 			"license": "CC-BY-4.0"
 		},
 		{
+			"path": "Patches/Physical Models/Banjo Head.graph",
+			"id": "e88316a8-1efb-5c95-9cbe-514850910404",
+			"version": 1,
+			"sha256": "a6ddcea41ffb59bb6577009dbda38152979d7835cb61fc5ae27ffc1ca10c7d69",
+			"size": 10196,
+			"kind": "patch",
+			"name": "Banjo Head",
+			"category": "Pluck",
+			"tags": [
+				"Bright",
+				"Poly",
+				"Velocity",
+				"Physical"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
 			"path": "Patches/Physical Models/Bottle Blow.graph",
 			"id": "92693546-2b68-5590-b643-fcdc1065645d",
 			"version": 2,
@@ -666,6 +684,42 @@
 			"license": "CC-BY-4.0"
 		},
 		{
+			"path": "Patches/Physical Models/Nylon and Spruce.graph",
+			"id": "90449e7f-d28d-5090-9a0b-e30f427c0528",
+			"version": 1,
+			"sha256": "fc144222cfb9321aa11cf280731818ba7b516a75381c105949c991fe37427ee0",
+			"size": 10240,
+			"kind": "patch",
+			"name": "Nylon and Spruce",
+			"category": "Pluck",
+			"tags": [
+				"Warm",
+				"Poly",
+				"Velocity",
+				"Physical"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Physical Models/Parlor to Dreadnought.graph",
+			"id": "607a4705-05fb-56f4-971d-d00f4cacb291",
+			"version": 1,
+			"sha256": "f64c830b8ee29fb0507461025eb4555e9d33d03fc47ae420732c16a96bc49aef",
+			"size": 10260,
+			"kind": "patch",
+			"name": "Parlor to Dreadnought",
+			"category": "Pluck",
+			"tags": [
+				"Bright",
+				"Poly",
+				"Velocity",
+				"Physical"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
 			"path": "Patches/Physical Models/Rattle Bass.graph",
 			"id": "cd807927-b34e-5f04-83b8-23a05eec51cc",
 			"version": 2,
@@ -717,6 +771,24 @@
 				"Rhythmic",
 				"Poly",
 				"Tempo-synced",
+				"Physical"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Physical Models/Twelve-String Box.graph",
+			"id": "d8d1777c-e7dc-54a5-8f11-25f67cf20029",
+			"version": 1,
+			"sha256": "a488098a86477427e57c7d640cb21e9bd79127a2eec06940b4ea19f1025f83b3",
+			"size": 10198,
+			"kind": "patch",
+			"name": "Twelve-String Box",
+			"category": "Pluck",
+			"tags": [
+				"Bright",
+				"Wide",
+				"Poly",
 				"Physical"
 			],
 			"author": "Ilario De Angelis",

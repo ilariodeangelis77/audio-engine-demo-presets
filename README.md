@@ -55,6 +55,10 @@ Every preset is built from the engine's own modules: no samples, SoundFonts, MID
 | Bottle Blow | patch | Brass & Wind | Hush, Hoot | A/B | Patches/Physical Models |
 | Hollow Comb | patch | Pad | Odd, Even | A/B | Patches/Physical Models |
 | Rattle Bass | patch | Bass | Clean, Buzz | A/B | Patches/Physical Models |
+| Nylon and Spruce | patch | Pluck | Bare string, In the box | A/B | Patches/Physical Models |
+| Parlor to Dreadnought | patch | Pluck | Parlor, Dreadnought | A/B | Patches/Physical Models |
+| Twelve-String Box | patch | Pluck | Close, Room | A/B | Patches/Physical Models |
+| Banjo Head | patch | Pluck | Tight head, Loose head | A/B | Patches/Physical Models |
 | Iron Garden | patch | Drone & Atmosphere | Workshop, Glasshouse, Monsoon, Foundry, Night | Field | Patches/Physical Models |
 | Tape Wobble | snippet | FX & Texture | None |  | Snippets |
 | Rotor Cabinet | snippet | FX & Texture | None |  | Snippets |
@@ -81,6 +85,8 @@ The patches in `Patches/Lodestone Studies` are saved in the Lodestone field: eac
 
 The patches in `Patches/Physical Models` sound from modelled bodies instead of oscillators: the Resonator strikes, plucks, blows or bows a string, a tube, a bar, a membrane, a plate or a bell, and the Comb rings whatever goes through it. Play them on the keys; each one you play has two snapshots to blend on the A/B slider. Iron Garden needs no keys. The pack's showcase plays itself: a garden of twelve bodies and two Combs, made of nothing but physics, over a D-A-F-G progression in D dorian. Mallets walk a line on a bar and ring a Comb tuned to D; bells answer from Euclid rhythms; a doubled string picks an arpeggio that sets three sympathetic strings ringing; a music box sings back notes a Shift Register remembers. Every four bars a tremolo mandolin and a blown bottle take turns on the chord. A skin drum keeps a heartbeat, toms fall in by chance, a Comb is plucked by noise bursts, and under it all a plate and a glass are bowed without end while rain falls on a third. Five Lodestone wells (Workshop, Glasshouse, Monsoon, Foundry, Night) turn every body from wood to glass to rusted iron. These need an Audio Engine build with the Resonator and the Comb (2026-12-03 or later).
 
+Nylon and Spruce, Parlor to Dreadnought, Twelve-String Box and Banjo Head put a second Resonator after the first, as a body: the string drives it through its Excite input, the body rings at its own fixed resonances (a guitar's soundboard, a banjo's skin), and both are heard together. The coupling runs one way only: the body colours the sound but does not yet drain or detune the string, as a real instrument's body does.
+
 | Patch | Bodies | Snapshots |
 | --- | --- | --- |
 | Rosewood to Steel | Marimba | Rosewood, Steel |
@@ -92,6 +98,10 @@ The patches in `Patches/Physical Models` sound from modelled bodies instead of o
 | Bottle Blow | Closed tube | Hush, Hoot |
 | Hollow Comb | Comb | Odd, Even |
 | Rattle Bass | String | Clean, Buzz |
+| Nylon and Spruce | String, Plate | Bare string, In the box |
+| Parlor to Dreadnought | String, Plate | Parlor, Dreadnought |
+| Twelve-String Box | String, Plate | Close, Room |
+| Banjo Head | String, Membrane | Tight head, Loose head |
 | Iron Garden | Marimba, Bell x2, String x3, Tine, Closed tube, Membrane x2, Plate x2, Comb x2 | Workshop, Glasshouse, Monsoon, Foundry, Night |
 
 ## Filter blends
