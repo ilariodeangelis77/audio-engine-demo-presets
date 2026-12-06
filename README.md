@@ -59,6 +59,7 @@ Every preset is built from the engine's own modules: no samples, SoundFonts, MID
 | Parlor to Dreadnought | patch | Pluck | Parlor, Dreadnought | A/B | Patches/Physical Models |
 | Twelve-String Box | patch | Pluck | Close, Room | A/B | Patches/Physical Models |
 | Banjo Head | patch | Pluck | Tight head, Loose head | A/B | Patches/Physical Models |
+| Vibraphone Tubes | patch | Bell & Mallet | Bar alone, With tubes | A/B | Patches/Physical Models |
 | Iron Garden | patch | Drone & Atmosphere | Workshop, Glasshouse, Monsoon, Foundry, Night | Field | Patches/Physical Models |
 | Tape Wobble | snippet | FX & Texture | None |  | Snippets |
 | Rotor Cabinet | snippet | FX & Texture | None |  | Snippets |
@@ -85,7 +86,7 @@ The patches in `Patches/Lodestone Studies` are saved in the Lodestone field: eac
 
 The patches in `Patches/Physical Models` sound from modelled bodies instead of oscillators: the Resonator strikes, plucks, blows or bows a string, a tube, a bar, a membrane, a plate or a bell, and the Comb rings whatever goes through it. Play them on the keys; each one you play has two snapshots to blend on the A/B slider. Iron Garden needs no keys. The pack's showcase plays itself: a garden of twelve bodies and two Combs, made of nothing but physics, over a D-A-F-G progression in D dorian. Mallets walk a line on a bar and ring a Comb tuned to D; bells answer from Euclid rhythms; a doubled string picks an arpeggio that sets three sympathetic strings ringing; a music box sings back notes a Shift Register remembers. Every four bars a tremolo mandolin and a blown bottle take turns on the chord. A skin drum keeps a heartbeat, toms fall in by chance, a Comb is plucked by noise bursts, and under it all a plate and a glass are bowed without end while rain falls on a third. Five Lodestone wells (Workshop, Glasshouse, Monsoon, Foundry, Night) turn every body from wood to glass to rusted iron. These need an Audio Engine build with the Resonator and the Comb (2026-12-03 or later).
 
-Nylon and Spruce, Parlor to Dreadnought, Twelve-String Box and Banjo Head put a second Resonator after the first, as a body: the string drives it through its Excite input, the body rings at its own fixed resonances (a guitar's soundboard, a banjo's skin), and both are heard together. The coupling runs one way only: the body colours the sound but does not yet drain or detune the string, as a real instrument's body does.
+Nylon and Spruce, Parlor to Dreadnought, Twelve-String Box, Banjo Head and Vibraphone Tubes put a second Resonator after the first, as a body: the string or bar drives it through its Excite input, and both are heard together. The guitar and banjo bodies ring at their own fixed resonances (a soundboard, a skin); the vibraphone's tube follows the note. The coupling runs one way only: the body colours the sound but does not yet drain or detune the string or bar, as a real instrument's body does. These need an Audio Engine build from 2026-12-06 or later, when the Excite input was evened out.
 
 | Patch | Bodies | Snapshots |
 | --- | --- | --- |
@@ -102,6 +103,7 @@ Nylon and Spruce, Parlor to Dreadnought, Twelve-String Box and Banjo Head put a 
 | Parlor to Dreadnought | String, Plate | Parlor, Dreadnought |
 | Twelve-String Box | String, Plate | Close, Room |
 | Banjo Head | String, Membrane | Tight head, Loose head |
+| Vibraphone Tubes | Beam, Tube | Bar alone, With tubes |
 | Iron Garden | Marimba, Bell x2, String x3, Tine, Closed tube, Membrane x2, Plate x2, Comb x2 | Workshop, Glasshouse, Monsoon, Foundry, Night |
 
 ## Filter blends

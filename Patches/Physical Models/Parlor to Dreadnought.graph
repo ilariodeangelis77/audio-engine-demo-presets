@@ -87,7 +87,7 @@
 						"track": 1,
 						"frequency": 140.0,
 						"frequency_mod_depth": 0.0,
-						"level": 0.7,
+						"level": 0.42,
 						"exciter_type": 0,
 						"hardness": 0.5,
 						"hardness_mod_depth": 0.0,
@@ -114,7 +114,7 @@
 						"mix": 0.16
 					},
 					"Gain_Trim": {
-						"gain": 0.188
+						"gain": 0.17
 					},
 					"Output_Main": {
 						"volume": 1.0
@@ -203,7 +203,7 @@
 						"track": 1,
 						"frequency": 98.0,
 						"frequency_mod_depth": 0.0,
-						"level": 1.0,
+						"level": 0.6,
 						"exciter_type": 0,
 						"hardness": 0.5,
 						"hardness_mod_depth": 0.0,
@@ -230,7 +230,7 @@
 						"mix": 0.16
 					},
 					"Gain_Trim": {
-						"gain": 0.169
+						"gain": 0.144
 					},
 					"Output_Main": {
 						"volume": 1.0
@@ -366,7 +366,7 @@
 				"track": 1,
 				"frequency": 140.0,
 				"frequency_mod_depth": 0.0,
-				"level": 0.7,
+				"level": 0.42,
 				"exciter_type": 0,
 				"hardness": 0.5,
 				"hardness_mod_depth": 0.0,
@@ -403,7 +403,7 @@
 		"Gain_Trim": {
 			"type": "NodeGain",
 			"params": {
-				"gain": 0.188
+				"gain": 0.17
 			},
 			"position_x": 1824.0,
 			"position_y": 816.0

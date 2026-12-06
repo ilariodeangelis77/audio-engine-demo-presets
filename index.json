@@ -6,7 +6,7 @@
 	"description": "The example library of the Audio Engine preset manager, made real: patches, snippets and module presets built only from the engine's own modules.",
 	"homepage": "https://github.com/ilariodeangelis77/audio-engine-demo-presets",
 	"license": "CC-BY-4.0",
-	"updated": "2026-12-06T12:31:47Z",
+	"updated": "2026-12-06T13:09:18Z",
 	"presets": [
 		{
 			"path": "Module Presets/Glacial Drift.graph",
@@ -533,9 +533,9 @@
 		{
 			"path": "Patches/Physical Models/Banjo Head.graph",
 			"id": "e88316a8-1efb-5c95-9cbe-514850910404",
-			"version": 1,
-			"sha256": "a6ddcea41ffb59bb6577009dbda38152979d7835cb61fc5ae27ffc1ca10c7d69",
-			"size": 10196,
+			"version": 2,
+			"sha256": "17982e5bf445444eee16792e47dc1ec04e0d5628b708576dba7eb64ee7c3bb29",
+			"size": 10194,
 			"kind": "patch",
 			"name": "Banjo Head",
 			"category": "Pluck",
@@ -664,8 +664,8 @@
 		{
 			"path": "Patches/Physical Models/Iron Garden.graph",
 			"id": "7eed9cc6-f5ac-5c5c-a4ee-c28eec08d57b",
-			"version": 2,
-			"sha256": "86b6040575878e438e7f84e74d53a3e90a26d1a8cbf2c54441be4a9c31e7ca9d",
+			"version": 3,
+			"sha256": "ae39630188173c90196dbfa479a6c4ba064ee95058ec21a42a6c4c4430b465c0",
 			"size": 141420,
 			"kind": "patch",
 			"name": "Iron Garden",
@@ -686,8 +686,8 @@
 		{
 			"path": "Patches/Physical Models/Nylon and Spruce.graph",
 			"id": "90449e7f-d28d-5090-9a0b-e30f427c0528",
-			"version": 1,
-			"sha256": "fc144222cfb9321aa11cf280731818ba7b516a75381c105949c991fe37427ee0",
+			"version": 2,
+			"sha256": "c9bc64ab85a86eb5024cfe2be1ea78595d7ea38b0989d96154389a7cf12d7981",
 			"size": 10240,
 			"kind": "patch",
 			"name": "Nylon and Spruce",
@@ -704,8 +704,8 @@
 		{
 			"path": "Patches/Physical Models/Parlor to Dreadnought.graph",
 			"id": "607a4705-05fb-56f4-971d-d00f4cacb291",
-			"version": 1,
-			"sha256": "f64c830b8ee29fb0507461025eb4555e9d33d03fc47ae420732c16a96bc49aef",
+			"version": 2,
+			"sha256": "4d4fde36a939d0e50ac88475379a60575d8e6c788ce4c138545fa3f67ca59d6d",
 			"size": 10260,
 			"kind": "patch",
 			"name": "Parlor to Dreadnought",
@@ -779,8 +779,8 @@
 		{
 			"path": "Patches/Physical Models/Twelve-String Box.graph",
 			"id": "d8d1777c-e7dc-54a5-8f11-25f67cf20029",
-			"version": 1,
-			"sha256": "a488098a86477427e57c7d640cb21e9bd79127a2eec06940b4ea19f1025f83b3",
+			"version": 2,
+			"sha256": "f3edc9122f732de560a8c52230c145db122a198955609ed70c940b88cb4612a1",
 			"size": 10198,
 			"kind": "patch",
 			"name": "Twelve-String Box",
@@ -789,6 +789,24 @@
 				"Bright",
 				"Wide",
 				"Poly",
+				"Physical"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Physical Models/Vibraphone Tubes.graph",
+			"id": "3a6600b1-a25c-5770-8439-7674c0209a86",
+			"version": 1,
+			"sha256": "39768eb42502b706cb4d4e1b063f6bf5a8f217fb12ac8f0a4d17f50fb085536f",
+			"size": 10270,
+			"kind": "patch",
+			"name": "Vibraphone Tubes",
+			"category": "Bell & Mallet",
+			"tags": [
+				"Warm",
+				"Poly",
+				"Velocity",
 				"Physical"
 			],
 			"author": "Ilario De Angelis",
