@@ -1,0 +1,501 @@
+{
+	"version": 1,
+	"max_voices": 8,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"snapshots": {
+		"format": 1,
+		"list": [
+			{
+				"id": 1,
+				"name": "Clean",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Oscillator_Foot": {
+						"waveform": 0,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Octave": {
+						"waveform": 0,
+						"transpose": 12.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Twelfth": {
+						"waveform": 0,
+						"transpose": 19.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Buzz": {
+						"waveform": 1,
+						"transpose": -12.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true,
+						"shape": 0.5
+					},
+					"Gain_Foot": {
+						"gain": 0.35
+					},
+					"Gain_Octave": {
+						"gain": 0.25
+					},
+					"Gain_Twelfth": {
+						"gain": 0.18
+					},
+					"Gain_Buzz": {
+						"gain": 0.06
+					},
+					"Filter_Drive": {
+						"mode": 0,
+						"cutoff": 4200.0,
+						"resonance": 0.8,
+						"slope": 0,
+						"drive": 0.1,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 4.0,
+						"decay_ms": 50.0,
+						"sustain_lvl": 1.0,
+						"release_ms": 60.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Chorus_Rotor": {
+						"rate_hz": 6.5,
+						"depth_ms": 2.5,
+						"delay_ms": 4.0,
+						"mix": 0.45,
+						"feedback": 0.1
+					},
+					"Reverb_Room": {
+						"type": 1,
+						"size": 0.4,
+						"decay": 0.4,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.14
+					},
+					"Gain_Trim": {
+						"gain": 0.311
+					},
+					"Output_Main": {
+						"volume": 1.0
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 2,
+				"name": "Overdrive",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Oscillator_Foot": {
+						"waveform": 0,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Octave": {
+						"waveform": 0,
+						"transpose": 12.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Twelfth": {
+						"waveform": 0,
+						"transpose": 19.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Buzz": {
+						"waveform": 1,
+						"transpose": -12.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true,
+						"shape": 0.5
+					},
+					"Gain_Foot": {
+						"gain": 0.35
+					},
+					"Gain_Octave": {
+						"gain": 0.25
+					},
+					"Gain_Twelfth": {
+						"gain": 0.18
+					},
+					"Gain_Buzz": {
+						"gain": 0.14
+					},
+					"Filter_Drive": {
+						"mode": 0,
+						"cutoff": 2800.0,
+						"resonance": 0.8,
+						"slope": 0,
+						"drive": 0.75,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 4.0,
+						"decay_ms": 50.0,
+						"sustain_lvl": 1.0,
+						"release_ms": 60.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Chorus_Rotor": {
+						"rate_hz": 6.5,
+						"depth_ms": 2.5,
+						"delay_ms": 4.0,
+						"mix": 0.45,
+						"feedback": 0.1
+					},
+					"Reverb_Room": {
+						"type": 1,
+						"size": 0.4,
+						"decay": 0.4,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.14
+					},
+					"Gain_Trim": {
+						"gain": 0.337
+					},
+					"Output_Main": {
+						"volume": 1.0
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			}
+		],
+		"excluded": [],
+		"last_id": 2,
+		"morph": {
+			"mode": "ab",
+			"a": 1,
+			"b": 2,
+			"position": 0.0,
+			"corners": [
+				1,
+				2,
+				0,
+				0
+			],
+			"x": 0.0,
+			"y": 0.0,
+			"driver": null
+		}
+	},
+	"preset": {
+		"format": 1,
+		"id": "5075161f-13e1-58f1-bbdf-6d29934228a4",
+		"kind": "patch",
+		"name": "Grind Organ",
+		"author": "Ilario De Angelis",
+		"description": "A big-beat organ: three drawbars (the note, its octave and the twelfth above), a buzzy sub and a fast rotor. Clean is round; Overdrive pushes it into the filter's drive.",
+		"category": "Keys",
+		"tags": [
+			"Dirty",
+			"Poly",
+			"Retro",
+			"Funk"
+		],
+		"created": "2026-12-01T00:00:00Z",
+		"modified": "2026-12-01T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"MIDIIn_Keys": {
+			"type": "NodeMIDIIn",
+			"params": {
+				"bend_range": 2.0
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"Oscillator_Foot": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": 0.0,
+				"detune": 0.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 48.0
+		},
+		"Oscillator_Octave": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": 12.0,
+				"detune": 0.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 432.0
+		},
+		"Oscillator_Twelfth": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": 19.0,
+				"detune": 0.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 816.0
+		},
+		"Oscillator_Buzz": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 1,
+				"transpose": -12.0,
+				"detune": 0.0,
+				"frequency": 440.0,
+				"retrig": true,
+				"shape": 0.5
+			},
+			"position_x": 528.0,
+			"position_y": 1200.0
+		},
+		"Gain_Foot": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.35
+			},
+			"position_x": 960.0,
+			"position_y": 48.0
+		},
+		"Gain_Octave": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.25
+			},
+			"position_x": 960.0,
+			"position_y": 432.0
+		},
+		"Gain_Twelfth": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.18
+			},
+			"position_x": 960.0,
+			"position_y": 816.0
+		},
+		"Gain_Buzz": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.06
+			},
+			"position_x": 960.0,
+			"position_y": 1200.0
+		},
+		"Filter_Drive": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 0,
+				"cutoff": 4200.0,
+				"resonance": 0.8,
+				"slope": 0,
+				"drive": 0.1,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 432.0
+		},
+		"ADSR_Amp": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 4.0,
+				"decay_ms": 50.0,
+				"sustain_lvl": 1.0,
+				"release_ms": 60.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 432.0
+		},
+		"Chorus_Rotor": {
+			"type": "NodeChorus",
+			"params": {
+				"rate_hz": 6.5,
+				"depth_ms": 2.5,
+				"delay_ms": 4.0,
+				"mix": 0.45,
+				"feedback": 0.1
+			},
+			"position_x": 2256.0,
+			"position_y": 432.0
+		},
+		"Reverb_Room": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 1,
+				"size": 0.4,
+				"decay": 0.4,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.14
+			},
+			"position_x": 2688.0,
+			"position_y": 432.0
+		},
+		"Gain_Trim": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.311
+			},
+			"position_x": 3120.0,
+			"position_y": 432.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 1.0
+			},
+			"position_x": 3552.0,
+			"position_y": 432.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Foot",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Octave",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Twelfth",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Buzz",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Amp",
+			"to_port": 1
+		},
+		{
+			"from_node": "Oscillator_Foot",
+			"from_port": 0,
+			"to_node": "Gain_Foot",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Foot",
+			"from_port": 0,
+			"to_node": "Filter_Drive",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Octave",
+			"from_port": 0,
+			"to_node": "Gain_Octave",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Octave",
+			"from_port": 0,
+			"to_node": "Filter_Drive",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Twelfth",
+			"from_port": 0,
+			"to_node": "Gain_Twelfth",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Twelfth",
+			"from_port": 0,
+			"to_node": "Filter_Drive",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Buzz",
+			"from_port": 0,
+			"to_node": "Gain_Buzz",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Buzz",
+			"from_port": 0,
+			"to_node": "Filter_Drive",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Drive",
+			"from_port": 0,
+			"to_node": "ADSR_Amp",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Amp",
+			"from_port": 0,
+			"to_node": "Chorus_Rotor",
+			"to_port": 0
+		},
+		{
+			"from_node": "Chorus_Rotor",
+			"from_port": 0,
+			"to_node": "Reverb_Room",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Room",
+			"from_port": 0,
+			"to_node": "Gain_Trim",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Trim",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": []
+}

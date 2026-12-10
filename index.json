@@ -6,7 +6,7 @@
 	"description": "The example library of the Audio Engine preset manager, made real: patches, snippets and module presets built only from the engine's own modules.",
 	"homepage": "https://github.com/ilariodeangelis77/audio-engine-demo-presets",
 	"license": "CC-BY-4.0",
-	"updated": "2026-12-06T13:09:18Z",
+	"updated": "2026-12-10T21:46:55Z",
 	"presets": [
 		{
 			"path": "Module Presets/Glacial Drift.graph",
@@ -235,6 +235,199 @@
 				"Evolving",
 				"Tempo-synced",
 				"Noise"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Fog and Rust/Dead Channel.graph",
+			"id": "b73297d3-3911-5ddc-ac57-5786cb1c3238",
+			"version": 1,
+			"sha256": "33baf84640521d10c0cc14112cab0681d2687d974fc86d4626cd61f2664d8f61",
+			"size": 12472,
+			"kind": "patch",
+			"name": "Dead Channel",
+			"category": "FX & Texture",
+			"tags": [
+				"Dirty",
+				"Rhythmic",
+				"Poly",
+				"Noise",
+				"Horror"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Fog and Rust/Fog Siren.graph",
+			"id": "05a28031-62ab-580b-a92d-d5c60945e832",
+			"version": 1,
+			"sha256": "b8bdcc9a9e27260860440c9a80b645a5a157e6d8f817f8b9107c45c74fe261d4",
+			"size": 12870,
+			"kind": "patch",
+			"name": "Fog Siren",
+			"category": "FX & Texture",
+			"tags": [
+				"Dark",
+				"Evolving",
+				"Poly",
+				"Cinematic",
+				"Horror"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Fog and Rust/Fog to Rust.graph",
+			"id": "627418c8-9a91-51be-869b-3d4bcdf7eefc",
+			"version": 1,
+			"sha256": "29f434e96fcc2cd12cf4d0a94bbf3c8627a1ff785805e8ce51e9812438662b39",
+			"size": 10502,
+			"kind": "patch",
+			"name": "Fog to Rust",
+			"category": "Pad",
+			"tags": [
+				"Dark",
+				"Evolving",
+				"Poly",
+				"Cinematic",
+				"Horror"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Fog and Rust/Hammered Grief.graph",
+			"id": "e3a12d2f-a43f-5f9e-b2c7-a84425538b73",
+			"version": 1,
+			"sha256": "195f1478c78570eac24957c5a7b7943ecbab50ccc327036ae07f6c7a1b51063a",
+			"size": 7248,
+			"kind": "patch",
+			"name": "Hammered Grief",
+			"category": "Keys",
+			"tags": [
+				"Warm",
+				"Soft",
+				"Poly",
+				"Velocity",
+				"Physical",
+				"Horror"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Fog and Rust/Heartbeat Under the Floor.graph",
+			"id": "0fcfd6e6-d745-5540-ab43-5f0a0cf7dc3e",
+			"version": 1,
+			"sha256": "5dd8f29784c2191374b4f514dc7341b7af1b627ac97a8593acc20e926629d768",
+			"size": 7812,
+			"kind": "patch",
+			"name": "Heartbeat Under the Floor",
+			"category": "Drum & Percussion",
+			"tags": [
+				"Dark",
+				"Rhythmic",
+				"Poly",
+				"Velocity",
+				"Physical",
+				"Horror"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Fog and Rust/Hollow Choir.graph",
+			"id": "662c9ab4-24f7-51a1-bec0-5745820987e5",
+			"version": 1,
+			"sha256": "db40aca5b32ba11900528b75d25ffa81ca70df1678dc8f9a56f29ee81f382248",
+			"size": 9982,
+			"kind": "patch",
+			"name": "Hollow Choir",
+			"category": "Vocal",
+			"tags": [
+				"Dark",
+				"Soft",
+				"Poly",
+				"Cinematic",
+				"Horror"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Fog and Rust/Pipe Hammer.graph",
+			"id": "12b28231-3fc2-5f9f-b6ae-91cc60b6abd9",
+			"version": 1,
+			"sha256": "b465b09d3a23f9491a32b1f4173728900bbec195cc86fb791e60d588f2fc0730",
+			"size": 7296,
+			"kind": "patch",
+			"name": "Pipe Hammer",
+			"category": "Drum & Percussion",
+			"tags": [
+				"Aggressive",
+				"Poly",
+				"Velocity",
+				"Physical",
+				"Horror"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Fog and Rust/Rain Ballad Guitar.graph",
+			"id": "12562198-202d-5a51-9d96-f8e4fe88df7d",
+			"version": 1,
+			"sha256": "94430553147cdbec6fb3698e5ac7819a5959a1710d86f2981d97c6dc8eca6847",
+			"size": 11000,
+			"kind": "patch",
+			"name": "Rain Ballad Guitar",
+			"category": "Pluck",
+			"tags": [
+				"Dirty",
+				"Poly",
+				"Velocity",
+				"Physical",
+				"Horror"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Fog and Rust/Rust Cathedral.graph",
+			"id": "8bb1ed29-191f-5b1d-bfc9-0e8993e8a763",
+			"version": 1,
+			"sha256": "670e379f58a9e7887e635d522933944aca864ddd7925789a467e72f50c8d2abb",
+			"size": 12737,
+			"kind": "patch",
+			"name": "Rust Cathedral",
+			"category": "Drone & Atmosphere",
+			"tags": [
+				"Dark",
+				"Evolving",
+				"Poly",
+				"Cinematic",
+				"Horror"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Fog and Rust/Rusted Chains.graph",
+			"id": "a7aadcb2-4a98-550b-af35-6bd9b585c5da",
+			"version": 1,
+			"sha256": "3f9d13825dd28063a1ad27a39d9927333626df6a66490d50fc55151ae6d0b533",
+			"size": 9786,
+			"kind": "patch",
+			"name": "Rusted Chains",
+			"category": "FX & Texture",
+			"tags": [
+				"Dirty",
+				"Evolving",
+				"Poly",
+				"Noise",
+				"Physical",
+				"Horror"
 			],
 			"author": "Ilario De Angelis",
 			"license": "CC-BY-4.0"
@@ -813,6 +1006,134 @@
 			"license": "CC-BY-4.0"
 		},
 		{
+			"path": "Patches/Rooftop Funk/Cut-Up Voice.graph",
+			"id": "8df0e9e0-ec0d-5cd9-8bcc-502ed3938ab7",
+			"version": 1,
+			"sha256": "18b714f40900f52bd888db6695dd970c9c8e1f070f8698b5e7b3b13b771eef41",
+			"size": 13340,
+			"kind": "patch",
+			"name": "Cut-Up Voice",
+			"category": "Vocal",
+			"tags": [
+				"Bright",
+				"Rhythmic",
+				"Poly",
+				"Funk"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Rooftop Funk/Grind Organ.graph",
+			"id": "5075161f-13e1-58f1-bbdf-6d29934228a4",
+			"version": 1,
+			"sha256": "d7a06f70bda0cb68c7e3b79fd386f055166d6b538d4415685fde84f4edfb7c61",
+			"size": 9213,
+			"kind": "patch",
+			"name": "Grind Organ",
+			"category": "Keys",
+			"tags": [
+				"Dirty",
+				"Poly",
+				"Retro",
+				"Funk"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Rooftop Funk/Horn Hit.graph",
+			"id": "ee01414f-c2fb-5047-ba3b-2a73513f3f6c",
+			"version": 1,
+			"sha256": "0f9bfe38025ac7815d0562695acefcac49d4a6d9b78424777564733a7508b34d",
+			"size": 12039,
+			"kind": "patch",
+			"name": "Horn Hit",
+			"category": "Brass & Wind",
+			"tags": [
+				"Bright",
+				"Poly",
+				"Velocity",
+				"Funk"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Rooftop Funk/Rooftop Stab.graph",
+			"id": "68ac199e-90a8-51dd-ba8d-8acda94e9b6d",
+			"version": 1,
+			"sha256": "158dca2413c0ad5389df78c04cd3cb4f1e53d1c6499332b5597df453c812bb0b",
+			"size": 10292,
+			"kind": "patch",
+			"name": "Rooftop Stab",
+			"category": "Pluck",
+			"tags": [
+				"Bright",
+				"Chord",
+				"Poly",
+				"Velocity",
+				"Funk"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Rooftop Funk/Rubber Band Bass.graph",
+			"id": "68f24382-75b8-588f-9602-f6d115e15018",
+			"version": 1,
+			"sha256": "8c61a29f0168a155397269fc62f9a91a59c4b3b66aea4b173c51233c3e2872c0",
+			"size": 10540,
+			"kind": "patch",
+			"name": "Rubber Band Bass",
+			"category": "Bass",
+			"tags": [
+				"Bright",
+				"Poly",
+				"Velocity",
+				"Funk"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Rooftop Funk/Scratch Hand.graph",
+			"id": "3618226b-abd2-5caa-82c9-92703aeadda6",
+			"version": 1,
+			"sha256": "85faf7ace7252e8d3dc516131e1b00e3ebd6641ea041351deabe7cbeb633d19c",
+			"size": 10643,
+			"kind": "patch",
+			"name": "Scratch Hand",
+			"category": "FX & Texture",
+			"tags": [
+				"Dirty",
+				"Rhythmic",
+				"Poly",
+				"Noise",
+				"Funk"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Rooftop Funk/Wah Clav.graph",
+			"id": "45946e3c-5c30-5ff7-b008-28ca8b07bd9a",
+			"version": 1,
+			"sha256": "b9182fe5ace7beb575a8388eaa98235c68e666f8b3ea79361c349a5252e6677b",
+			"size": 8803,
+			"kind": "patch",
+			"name": "Wah Clav",
+			"category": "Keys",
+			"tags": [
+				"Bright",
+				"Poly",
+				"Velocity",
+				"Funk"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
 			"path": "Patches/Tape & Dust/Dust Halo.graph",
 			"id": "309e892c-d080-59d0-8251-aaf33422ee81",
 			"version": 1,
@@ -992,6 +1313,32 @@
 			}
 		},
 		{
+			"id": "fog-and-rust",
+			"name": "Fog and Rust",
+			"description": "Keys for survival-horror scores: sirens in the fog, radio static, rusted drones, a heartbeat under the floor, struck pipes, dragged chains and a sad guitar.",
+			"folders": [
+				"Patches/Fog and Rust"
+			],
+			"art": {
+				"tile": {
+					"path": "packs/fog-and-rust/tile.png",
+					"sha256": "48eded61b16d866eedcf6088922e00af7369532fd60f2567cab65041d707bef9",
+					"size": 65006
+				},
+				"banner": {
+					"path": "packs/fog-and-rust/banner.png",
+					"sha256": "ea3e4ae82dcea7d14bdfff677edff8b8fa9de1bc1720ceed14f0567982dd0d54",
+					"size": 156276,
+					"focus": [
+						0.71875,
+						0.375
+					]
+				},
+				"accent": "#dbb155",
+				"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
+			}
+		},
+		{
 			"id": "grid-basics",
 			"name": "Grid Basics",
 			"description": "The smallest useful patches: one oscillator, one filter, one envelope.",
@@ -1118,6 +1465,32 @@
 					]
 				},
 				"accent": "#6fc082",
+				"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
+			}
+		},
+		{
+			"id": "rooftop-funk",
+			"name": "Rooftop Funk",
+			"description": "Keys for funk-breakbeat street music: elastic bass, cut-up voices, wah keys, horn hits, organ and turntable scratches.",
+			"folders": [
+				"Patches/Rooftop Funk"
+			],
+			"art": {
+				"tile": {
+					"path": "packs/rooftop-funk/tile.png",
+					"sha256": "c02ac46ae58721cbc013f27b49145c18968a2d11dc72b48e0b7eed79809fb78c",
+					"size": 71915
+				},
+				"banner": {
+					"path": "packs/rooftop-funk/banner.png",
+					"sha256": "503112ee609359e1fd1f0839b364825257d04aa77d15011612ffb3be69b77eb4",
+					"size": 150703,
+					"focus": [
+						0.71875,
+						0.40625
+					]
+				},
+				"accent": "#b5cf5a",
 				"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
 			}
 		},

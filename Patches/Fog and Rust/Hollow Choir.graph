@@ -1,0 +1,555 @@
+{
+	"version": 1,
+	"max_voices": 6,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"snapshots": {
+		"format": 1,
+		"list": [
+			{
+				"id": 1,
+				"name": "Oo",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Oscillator_Voice": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -4.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Second": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 5.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Noise_Breath": {
+						"color": 0.4
+					},
+					"Gain_Voice": {
+						"gain": 0.35
+					},
+					"Gain_Second": {
+						"gain": 0.35
+					},
+					"Gain_Breath": {
+						"gain": 0.06
+					},
+					"Filter_F1": {
+						"mode": 2,
+						"cutoff": 300.0,
+						"resonance": 6.0,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Filter_F2": {
+						"mode": 2,
+						"cutoff": 870.0,
+						"resonance": 8.0,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Filter_F3": {
+						"mode": 2,
+						"cutoff": 2240.0,
+						"resonance": 10.0,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_F3": {
+						"gain": 0.5
+					},
+					"ADSR_Amp": {
+						"attack_ms": 600.0,
+						"decay_ms": 10.0,
+						"sustain_lvl": 1.0,
+						"release_ms": 2500.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Chorus_Choir": {
+						"rate_hz": 0.3,
+						"depth_ms": 6.0,
+						"delay_ms": 18.0,
+						"mix": 0.45,
+						"feedback": 0.0
+					},
+					"Reverb_Hall": {
+						"type": 2,
+						"size": 0.85,
+						"decay": 0.8,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.45
+					},
+					"Gain_Trim": {
+						"gain": 0.208
+					},
+					"Output_Main": {
+						"volume": 1.0
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 2,
+				"name": "Ah",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Oscillator_Voice": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -4.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Second": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 5.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Noise_Breath": {
+						"color": 0.4
+					},
+					"Gain_Voice": {
+						"gain": 0.35
+					},
+					"Gain_Second": {
+						"gain": 0.35
+					},
+					"Gain_Breath": {
+						"gain": 0.06
+					},
+					"Filter_F1": {
+						"mode": 2,
+						"cutoff": 730.0,
+						"resonance": 6.0,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Filter_F2": {
+						"mode": 2,
+						"cutoff": 1090.0,
+						"resonance": 8.0,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Filter_F3": {
+						"mode": 2,
+						"cutoff": 2440.0,
+						"resonance": 10.0,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_F3": {
+						"gain": 0.5
+					},
+					"ADSR_Amp": {
+						"attack_ms": 600.0,
+						"decay_ms": 10.0,
+						"sustain_lvl": 1.0,
+						"release_ms": 2500.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Chorus_Choir": {
+						"rate_hz": 0.3,
+						"depth_ms": 6.0,
+						"delay_ms": 18.0,
+						"mix": 0.45,
+						"feedback": 0.0
+					},
+					"Reverb_Hall": {
+						"type": 2,
+						"size": 0.85,
+						"decay": 0.8,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.45
+					},
+					"Gain_Trim": {
+						"gain": 0.268
+					},
+					"Output_Main": {
+						"volume": 1.0
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			}
+		],
+		"excluded": [],
+		"last_id": 2,
+		"morph": {
+			"mode": "ab",
+			"a": 1,
+			"b": 2,
+			"position": 0.0,
+			"corners": [
+				1,
+				2,
+				0,
+				0
+			],
+			"x": 0.0,
+			"y": 0.0,
+			"driver": null
+		}
+	},
+	"preset": {
+		"format": 1,
+		"id": "662c9ab4-24f7-51a1-bec0-5745820987e5",
+		"kind": "patch",
+		"name": "Hollow Choir",
+		"author": "Ilario De Angelis",
+		"description": "A choir with nobody in it: a saw and a breath of noise through three resonant peaks at the formants of a vowel. Oo is closed and hollow; Ah opens the mouth. An approximation until a formant filter exists.",
+		"category": "Vocal",
+		"tags": [
+			"Dark",
+			"Soft",
+			"Poly",
+			"Cinematic",
+			"Horror"
+		],
+		"created": "2026-12-01T00:00:00Z",
+		"modified": "2026-12-01T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"MIDIIn_Keys": {
+			"type": "NodeMIDIIn",
+			"params": {
+				"bend_range": 2.0
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"Oscillator_Voice": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 0.0,
+				"detune": -4.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 432.0
+		},
+		"Oscillator_Second": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 0.0,
+				"detune": 5.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 816.0
+		},
+		"Noise_Breath": {
+			"type": "NodeNoise",
+			"params": {
+				"color": 0.4
+			},
+			"position_x": 528.0,
+			"position_y": 1200.0
+		},
+		"Gain_Voice": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.35
+			},
+			"position_x": 960.0,
+			"position_y": 432.0
+		},
+		"Gain_Second": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.35
+			},
+			"position_x": 960.0,
+			"position_y": 816.0
+		},
+		"Gain_Breath": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.06
+			},
+			"position_x": 960.0,
+			"position_y": 1200.0
+		},
+		"Filter_F1": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 2,
+				"cutoff": 300.0,
+				"resonance": 6.0,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 48.0
+		},
+		"Filter_F2": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 2,
+				"cutoff": 870.0,
+				"resonance": 8.0,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 432.0
+		},
+		"Filter_F3": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 2,
+				"cutoff": 2240.0,
+				"resonance": 10.0,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 816.0
+		},
+		"Gain_F3": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.5
+			},
+			"position_x": 1824.0,
+			"position_y": 816.0
+		},
+		"ADSR_Amp": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 600.0,
+				"decay_ms": 10.0,
+				"sustain_lvl": 1.0,
+				"release_ms": 2500.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 2256.0,
+			"position_y": 432.0
+		},
+		"Chorus_Choir": {
+			"type": "NodeChorus",
+			"params": {
+				"rate_hz": 0.3,
+				"depth_ms": 6.0,
+				"delay_ms": 18.0,
+				"mix": 0.45,
+				"feedback": 0.0
+			},
+			"position_x": 2688.0,
+			"position_y": 432.0
+		},
+		"Reverb_Hall": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 2,
+				"size": 0.85,
+				"decay": 0.8,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.45
+			},
+			"position_x": 3120.0,
+			"position_y": 432.0
+		},
+		"Gain_Trim": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.208
+			},
+			"position_x": 3552.0,
+			"position_y": 432.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 1.0
+			},
+			"position_x": 3984.0,
+			"position_y": 432.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Voice",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Second",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Amp",
+			"to_port": 1
+		},
+		{
+			"from_node": "Gain_Voice",
+			"from_port": 0,
+			"to_node": "Filter_F1",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Voice",
+			"from_port": 0,
+			"to_node": "Filter_F2",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Voice",
+			"from_port": 0,
+			"to_node": "Filter_F3",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Voice",
+			"from_port": 0,
+			"to_node": "Gain_Voice",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Second",
+			"from_port": 0,
+			"to_node": "Filter_F1",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Second",
+			"from_port": 0,
+			"to_node": "Filter_F2",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Second",
+			"from_port": 0,
+			"to_node": "Filter_F3",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Second",
+			"from_port": 0,
+			"to_node": "Gain_Second",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Breath",
+			"from_port": 0,
+			"to_node": "Filter_F1",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Breath",
+			"from_port": 0,
+			"to_node": "Filter_F2",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Breath",
+			"from_port": 0,
+			"to_node": "Filter_F3",
+			"to_port": 0
+		},
+		{
+			"from_node": "Noise_Breath",
+			"from_port": 0,
+			"to_node": "Gain_Breath",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_F1",
+			"from_port": 0,
+			"to_node": "ADSR_Amp",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_F2",
+			"from_port": 0,
+			"to_node": "ADSR_Amp",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_F3",
+			"from_port": 0,
+			"to_node": "Gain_F3",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_F3",
+			"from_port": 0,
+			"to_node": "ADSR_Amp",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Amp",
+			"from_port": 0,
+			"to_node": "Chorus_Choir",
+			"to_port": 0
+		},
+		{
+			"from_node": "Chorus_Choir",
+			"from_port": 0,
+			"to_node": "Reverb_Hall",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Hall",
+			"from_port": 0,
+			"to_node": "Gain_Trim",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Trim",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": []
+}

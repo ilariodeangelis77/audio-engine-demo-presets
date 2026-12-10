@@ -1,0 +1,563 @@
+{
+	"version": 1,
+	"max_voices": 6,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"snapshots": {
+		"format": 1,
+		"list": [
+			{
+				"id": 1,
+				"name": "Fog",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Oscillator_SawA": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -7.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_SawB": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 7.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Tri": {
+						"waveform": 3,
+						"transpose": 12.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Noise_Air": {
+						"color": 0.3
+					},
+					"Gain_SawA": {
+						"gain": 0.25
+					},
+					"Gain_SawB": {
+						"gain": 0.25
+					},
+					"Gain_Tri": {
+						"gain": 0.2
+					},
+					"Gain_Air": {
+						"gain": 0.05
+					},
+					"Filter_Tone": {
+						"mode": 0,
+						"cutoff": 1800.0,
+						"resonance": 0.8,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Filter_Notch": {
+						"mode": 3,
+						"cutoff": 900.0,
+						"resonance": 2.0,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 0.0
+					},
+					"LFO_Notch": {
+						"frequency": 0.12,
+						"waveform": 0,
+						"polarity": 0,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 1500.0,
+						"decay_ms": 10.0,
+						"sustain_lvl": 1.0,
+						"release_ms": 4000.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Reverb_World": {
+						"type": 2,
+						"size": 0.75,
+						"decay": 0.7,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.4
+					},
+					"Gain_Trim": {
+						"gain": 0.522
+					},
+					"Output_Main": {
+						"volume": 1.0
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 2,
+				"name": "Rust",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Oscillator_SawA": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -7.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_SawB": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 7.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Tri": {
+						"waveform": 3,
+						"transpose": 12.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Noise_Air": {
+						"color": 0.3
+					},
+					"Gain_SawA": {
+						"gain": 0.25
+					},
+					"Gain_SawB": {
+						"gain": 0.25
+					},
+					"Gain_Tri": {
+						"gain": 0.2
+					},
+					"Gain_Air": {
+						"gain": 0.12
+					},
+					"Filter_Tone": {
+						"mode": 0,
+						"cutoff": 1300.0,
+						"resonance": 0.8,
+						"slope": 1,
+						"drive": 0.7,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Filter_Notch": {
+						"mode": 3,
+						"cutoff": 900.0,
+						"resonance": 2.0,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"LFO_Notch": {
+						"frequency": 0.12,
+						"waveform": 0,
+						"polarity": 0,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 1500.0,
+						"decay_ms": 10.0,
+						"sustain_lvl": 1.0,
+						"release_ms": 4000.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Reverb_World": {
+						"type": 7,
+						"size": 0.75,
+						"decay": 0.7,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.55
+					},
+					"Gain_Trim": {
+						"gain": 0.791
+					},
+					"Output_Main": {
+						"volume": 1.0
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			}
+		],
+		"excluded": [],
+		"last_id": 2,
+		"morph": {
+			"mode": "ab",
+			"a": 1,
+			"b": 2,
+			"position": 0.0,
+			"corners": [
+				1,
+				2,
+				0,
+				0
+			],
+			"x": 0.0,
+			"y": 0.0,
+			"driver": null
+		}
+	},
+	"preset": {
+		"format": 1,
+		"id": "627418c8-9a91-51be-869b-3d4bcdf7eefc",
+		"kind": "patch",
+		"name": "Fog to Rust",
+		"author": "Ilario De Angelis",
+		"description": "One pad, two worlds. Fog is clean and airy in a hall; Rust drives it, sweeps a notch through it and drops it into a void. Blend A to B and the world rots; the reverb's room changes halfway.",
+		"category": "Pad",
+		"tags": [
+			"Dark",
+			"Evolving",
+			"Poly",
+			"Cinematic",
+			"Horror"
+		],
+		"created": "2026-12-01T00:00:00Z",
+		"modified": "2026-12-01T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"MIDIIn_Keys": {
+			"type": "NodeMIDIIn",
+			"params": {
+				"bend_range": 2.0
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"Oscillator_SawA": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 0.0,
+				"detune": -7.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 48.0
+		},
+		"Oscillator_SawB": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 0.0,
+				"detune": 7.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 432.0
+		},
+		"Oscillator_Tri": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 3,
+				"transpose": 12.0,
+				"detune": 0.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 816.0
+		},
+		"Noise_Air": {
+			"type": "NodeNoise",
+			"params": {
+				"color": 0.3
+			},
+			"position_x": 528.0,
+			"position_y": 1200.0
+		},
+		"Gain_SawA": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.25
+			},
+			"position_x": 960.0,
+			"position_y": 48.0
+		},
+		"Gain_SawB": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.25
+			},
+			"position_x": 960.0,
+			"position_y": 432.0
+		},
+		"Gain_Tri": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.2
+			},
+			"position_x": 960.0,
+			"position_y": 816.0
+		},
+		"Gain_Air": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.05
+			},
+			"position_x": 960.0,
+			"position_y": 1200.0
+		},
+		"Filter_Tone": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 0,
+				"cutoff": 1800.0,
+				"resonance": 0.8,
+				"slope": 1,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 432.0
+		},
+		"Filter_Notch": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 3,
+				"cutoff": 900.0,
+				"resonance": 2.0,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 0.0
+			},
+			"position_x": 1824.0,
+			"position_y": 432.0
+		},
+		"LFO_Notch": {
+			"type": "NodeLFO",
+			"params": {
+				"frequency": 0.12,
+				"waveform": 0,
+				"polarity": 0,
+				"range_mode": 0,
+				"mode": 0,
+				"rate_mode": 0,
+				"trigger_mode": 0,
+				"phase_offset": 0.0,
+				"output_scale": 1.0,
+				"sync_division_beats": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 1200.0
+		},
+		"ADSR_Amp": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1500.0,
+				"decay_ms": 10.0,
+				"sustain_lvl": 1.0,
+				"release_ms": 4000.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 2256.0,
+			"position_y": 432.0
+		},
+		"Reverb_World": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 2,
+				"size": 0.75,
+				"decay": 0.7,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.4
+			},
+			"position_x": 2688.0,
+			"position_y": 432.0
+		},
+		"Gain_Trim": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.522
+			},
+			"position_x": 3120.0,
+			"position_y": 432.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 1.0
+			},
+			"position_x": 3552.0,
+			"position_y": 432.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_SawA",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_SawB",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Tri",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Amp",
+			"to_port": 1
+		},
+		{
+			"from_node": "Oscillator_SawA",
+			"from_port": 0,
+			"to_node": "Gain_SawA",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_SawA",
+			"from_port": 0,
+			"to_node": "Filter_Tone",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_SawB",
+			"from_port": 0,
+			"to_node": "Gain_SawB",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_SawB",
+			"from_port": 0,
+			"to_node": "Filter_Tone",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Tri",
+			"from_port": 0,
+			"to_node": "Gain_Tri",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Tri",
+			"from_port": 0,
+			"to_node": "Filter_Tone",
+			"to_port": 0
+		},
+		{
+			"from_node": "Noise_Air",
+			"from_port": 0,
+			"to_node": "Gain_Air",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Air",
+			"from_port": 0,
+			"to_node": "Filter_Tone",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Tone",
+			"from_port": 0,
+			"to_node": "Filter_Notch",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Notch",
+			"from_port": 0,
+			"to_node": "ADSR_Amp",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Amp",
+			"from_port": 0,
+			"to_node": "Reverb_World",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_World",
+			"from_port": 0,
+			"to_node": "Gain_Trim",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Trim",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Notch",
+			"source_port": 0,
+			"target_node": "Filter_Notch",
+			"target_port": 1,
+			"depth": 600.0,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -600.0,
+			"max_value": 600.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "the notch sweeps",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}

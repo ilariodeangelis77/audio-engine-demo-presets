@@ -1,0 +1,457 @@
+{
+	"version": 1,
+	"max_voices": 8,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"snapshots": {
+		"format": 1,
+		"list": [
+			{
+				"id": 1,
+				"name": "Quack",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Oscillator_Pulse": {
+						"waveform": 1,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true,
+						"shape": 0.7
+					},
+					"Oscillator_Edge": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 4.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Gain_Pulse": {
+						"gain": 0.5
+					},
+					"Gain_Edge": {
+						"gain": 0.25
+					},
+					"ADSR_Wah": {
+						"attack_ms": 2.0,
+						"decay_ms": 260.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 80.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Filter_Wah": {
+						"mode": 2,
+						"cutoff": 450.0,
+						"resonance": 5.0,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 1.0,
+						"decay_ms": 520.0,
+						"sustain_lvl": 0.25,
+						"release_ms": 70.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.439
+					},
+					"Reverb_Spring": {
+						"type": 4,
+						"size": 0.3,
+						"decay": 0.3,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.12
+					},
+					"Output_Main": {
+						"volume": 1.0
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 2,
+				"name": "Muted",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Oscillator_Pulse": {
+						"waveform": 1,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true,
+						"shape": 0.7
+					},
+					"Oscillator_Edge": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 4.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Gain_Pulse": {
+						"gain": 0.5
+					},
+					"Gain_Edge": {
+						"gain": 0.25
+					},
+					"ADSR_Wah": {
+						"attack_ms": 2.0,
+						"decay_ms": 90.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 80.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Filter_Wah": {
+						"mode": 2,
+						"cutoff": 450.0,
+						"resonance": 2.5,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 1.0,
+						"decay_ms": 160.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 70.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 1.455
+					},
+					"Reverb_Spring": {
+						"type": 4,
+						"size": 0.3,
+						"decay": 0.3,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.12
+					},
+					"Output_Main": {
+						"volume": 1.0
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			}
+		],
+		"excluded": [],
+		"last_id": 2,
+		"morph": {
+			"mode": "ab",
+			"a": 1,
+			"b": 2,
+			"position": 0.0,
+			"corners": [
+				1,
+				2,
+				0,
+				0
+			],
+			"x": 0.0,
+			"y": 0.0,
+			"driver": null
+		}
+	},
+	"preset": {
+		"format": 1,
+		"id": "45946e3c-5c30-5ff7-b008-28ca8b07bd9a",
+		"kind": "patch",
+		"name": "Wah Clav",
+		"author": "Ilario De Angelis",
+		"description": "A narrow pulse, plucked like a clavinet, through a band pass that each key sweeps open and shut: a wah pedal stepped on every note. Quack sweeps wide and rings; Muted is short and choked.",
+		"category": "Keys",
+		"tags": [
+			"Bright",
+			"Poly",
+			"Velocity",
+			"Funk"
+		],
+		"created": "2026-12-01T00:00:00Z",
+		"modified": "2026-12-01T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"MIDIIn_Keys": {
+			"type": "NodeMIDIIn",
+			"params": {
+				"bend_range": 2.0
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"Oscillator_Pulse": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 1,
+				"transpose": 0.0,
+				"detune": 0.0,
+				"frequency": 440.0,
+				"retrig": true,
+				"shape": 0.7
+			},
+			"position_x": 528.0,
+			"position_y": 432.0
+		},
+		"Oscillator_Edge": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 0.0,
+				"detune": 4.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 816.0
+		},
+		"Gain_Pulse": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.5
+			},
+			"position_x": 960.0,
+			"position_y": 432.0
+		},
+		"Gain_Edge": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.25
+			},
+			"position_x": 960.0,
+			"position_y": 816.0
+		},
+		"ADSR_Wah": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 2.0,
+				"decay_ms": 260.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 80.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 960.0,
+			"position_y": 1200.0
+		},
+		"Filter_Wah": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 2,
+				"cutoff": 450.0,
+				"resonance": 5.0,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 432.0
+		},
+		"ADSR_Amp": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1.0,
+				"decay_ms": 520.0,
+				"sustain_lvl": 0.25,
+				"release_ms": 70.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 432.0
+		},
+		"Gain_Trim": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.439
+			},
+			"position_x": 2256.0,
+			"position_y": 432.0
+		},
+		"Reverb_Spring": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 4,
+				"size": 0.3,
+				"decay": 0.3,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.12
+			},
+			"position_x": 2688.0,
+			"position_y": 432.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 1.0
+			},
+			"position_x": 3120.0,
+			"position_y": 432.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Pulse",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Edge",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Wah",
+			"to_port": 1
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Amp",
+			"to_port": 1
+		},
+		{
+			"from_node": "Oscillator_Pulse",
+			"from_port": 0,
+			"to_node": "Gain_Pulse",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Pulse",
+			"from_port": 0,
+			"to_node": "Filter_Wah",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Edge",
+			"from_port": 0,
+			"to_node": "Gain_Edge",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Edge",
+			"from_port": 0,
+			"to_node": "Filter_Wah",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Wah",
+			"from_port": 0,
+			"to_node": "ADSR_Amp",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Amp",
+			"from_port": 0,
+			"to_node": "Gain_Trim",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Trim",
+			"from_port": 0,
+			"to_node": "Reverb_Spring",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Spring",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "ADSR_Wah",
+			"source_port": 1,
+			"target_node": "Filter_Wah",
+			"target_port": 1,
+			"depth": 2400.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 2400.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "wah",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 2,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "MIDIIn_Keys",
+			"source_port": 2,
+			"target_node": "Filter_Wah",
+			"target_port": 1,
+			"depth": 800.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 800.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#a9b36a",
+			"label": "velocity opens the wah",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}

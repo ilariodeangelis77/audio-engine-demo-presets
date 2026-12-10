@@ -1,0 +1,635 @@
+{
+	"version": 1,
+	"max_voices": 4,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"snapshots": {
+		"format": 1,
+		"list": [
+			{
+				"id": 1,
+				"name": "Static",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Noise_Static": {
+						"color": 0.6
+					},
+					"Oscillator_Tone": {
+						"waveform": 0,
+						"transpose": 0.0,
+						"detune": 30.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Filter_Low": {
+						"mode": 2,
+						"cutoff": 1800.0,
+						"resonance": 3.0,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Filter_High": {
+						"mode": 2,
+						"cutoff": 4200.0,
+						"resonance": 3.5,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Random_Low": {
+						"mode": 0,
+						"rate_hz": 7.0,
+						"rate_mode": 0,
+						"sync_division_beats": 1.0,
+						"trigger_mode": 0,
+						"polarity": 0,
+						"seed": 3,
+						"seed_mode": 0,
+						"output_scale": 1.0
+					},
+					"Random_High": {
+						"mode": 0,
+						"rate_hz": 13.0,
+						"rate_mode": 0,
+						"sync_division_beats": 1.0,
+						"trigger_mode": 0,
+						"polarity": 0,
+						"seed": 9,
+						"seed_mode": 0,
+						"output_scale": 1.0
+					},
+					"LFO_Bursts": {
+						"frequency": 9.0,
+						"waveform": 2,
+						"polarity": 1,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 1.0
+					},
+					"Gain_Bursts": {
+						"gain": 1.0
+					},
+					"Gain_Tone": {
+						"gain": 0.04
+					},
+					"Filter_Radio": {
+						"mode": 0,
+						"cutoff": 6000.0,
+						"resonance": 0.8,
+						"slope": 0,
+						"drive": 0.1,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 5.0,
+						"decay_ms": 10.0,
+						"sustain_lvl": 1.0,
+						"release_ms": 400.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Reverb_Room": {
+						"type": 1,
+						"size": 0.3,
+						"decay": 0.3,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.12
+					},
+					"Gain_Trim": {
+						"gain": 0.13
+					},
+					"Output_Main": {
+						"volume": 1.0
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 2,
+				"name": "Proximity",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Noise_Static": {
+						"color": 0.6
+					},
+					"Oscillator_Tone": {
+						"waveform": 0,
+						"transpose": 0.0,
+						"detune": 30.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Filter_Low": {
+						"mode": 2,
+						"cutoff": 1800.0,
+						"resonance": 3.0,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Filter_High": {
+						"mode": 2,
+						"cutoff": 4200.0,
+						"resonance": 3.5,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Random_Low": {
+						"mode": 0,
+						"rate_hz": 7.0,
+						"rate_mode": 0,
+						"sync_division_beats": 1.0,
+						"trigger_mode": 0,
+						"polarity": 0,
+						"seed": 3,
+						"seed_mode": 0,
+						"output_scale": 1.0
+					},
+					"Random_High": {
+						"mode": 0,
+						"rate_hz": 13.0,
+						"rate_mode": 0,
+						"sync_division_beats": 1.0,
+						"trigger_mode": 0,
+						"polarity": 0,
+						"seed": 9,
+						"seed_mode": 0,
+						"output_scale": 1.0
+					},
+					"LFO_Bursts": {
+						"frequency": 19.0,
+						"waveform": 2,
+						"polarity": 1,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 1.0
+					},
+					"Gain_Bursts": {
+						"gain": 1.0
+					},
+					"Gain_Tone": {
+						"gain": 0.25
+					},
+					"Filter_Radio": {
+						"mode": 0,
+						"cutoff": 6000.0,
+						"resonance": 0.8,
+						"slope": 0,
+						"drive": 0.7,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 5.0,
+						"decay_ms": 10.0,
+						"sustain_lvl": 1.0,
+						"release_ms": 400.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Reverb_Room": {
+						"type": 1,
+						"size": 0.3,
+						"decay": 0.3,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.12
+					},
+					"Gain_Trim": {
+						"gain": 0.144
+					},
+					"Output_Main": {
+						"volume": 1.0
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			}
+		],
+		"excluded": [],
+		"last_id": 2,
+		"morph": {
+			"mode": "ab",
+			"a": 1,
+			"b": 2,
+			"position": 0.0,
+			"corners": [
+				1,
+				2,
+				0,
+				0
+			],
+			"x": 0.0,
+			"y": 0.0,
+			"driver": null
+		}
+	},
+	"preset": {
+		"format": 1,
+		"id": "b73297d3-3911-5ddc-ac57-5786cb1c3238",
+		"kind": "patch",
+		"name": "Dead Channel",
+		"author": "Ilario De Angelis",
+		"description": "A radio between stations: noise through two band passes that jump about, cut into bursts, with a faint tone at the key's pitch underneath. Static stays far; Proximity crackles faster and louder and the tone comes through, as if something were near.",
+		"category": "FX & Texture",
+		"tags": [
+			"Dirty",
+			"Rhythmic",
+			"Poly",
+			"Noise",
+			"Horror"
+		],
+		"created": "2026-12-01T00:00:00Z",
+		"modified": "2026-12-01T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"MIDIIn_Keys": {
+			"type": "NodeMIDIIn",
+			"params": {
+				"bend_range": 2.0
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"Noise_Static": {
+			"type": "NodeNoise",
+			"params": {
+				"color": 0.6
+			},
+			"position_x": 528.0,
+			"position_y": 432.0
+		},
+		"Oscillator_Tone": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": 0.0,
+				"detune": 30.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 1200.0
+		},
+		"Filter_Low": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 2,
+				"cutoff": 1800.0,
+				"resonance": 3.0,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 960.0,
+			"position_y": 432.0
+		},
+		"Filter_High": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 2,
+				"cutoff": 4200.0,
+				"resonance": 3.5,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 960.0,
+			"position_y": 816.0
+		},
+		"Random_Low": {
+			"type": "NodeRandom",
+			"params": {
+				"mode": 0,
+				"rate_hz": 7.0,
+				"rate_mode": 0,
+				"sync_division_beats": 1.0,
+				"trigger_mode": 0,
+				"polarity": 0,
+				"seed": 3,
+				"seed_mode": 0,
+				"output_scale": 1.0
+			},
+			"position_x": 528.0,
+			"position_y": 1584.0
+		},
+		"Random_High": {
+			"type": "NodeRandom",
+			"params": {
+				"mode": 0,
+				"rate_hz": 13.0,
+				"rate_mode": 0,
+				"sync_division_beats": 1.0,
+				"trigger_mode": 0,
+				"polarity": 0,
+				"seed": 9,
+				"seed_mode": 0,
+				"output_scale": 1.0
+			},
+			"position_x": 960.0,
+			"position_y": 1584.0
+		},
+		"LFO_Bursts": {
+			"type": "NodeLFO",
+			"params": {
+				"frequency": 9.0,
+				"waveform": 2,
+				"polarity": 1,
+				"range_mode": 0,
+				"mode": 0,
+				"rate_mode": 0,
+				"trigger_mode": 0,
+				"phase_offset": 0.0,
+				"output_scale": 1.0,
+				"sync_division_beats": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 1584.0
+		},
+		"Gain_Bursts": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 432.0
+		},
+		"Gain_Tone": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.04
+			},
+			"position_x": 1392.0,
+			"position_y": 1200.0
+		},
+		"Filter_Radio": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 0,
+				"cutoff": 6000.0,
+				"resonance": 0.8,
+				"slope": 0,
+				"drive": 0.1,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 432.0
+		},
+		"ADSR_Amp": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 5.0,
+				"decay_ms": 10.0,
+				"sustain_lvl": 1.0,
+				"release_ms": 400.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 2256.0,
+			"position_y": 432.0
+		},
+		"Reverb_Room": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 1,
+				"size": 0.3,
+				"decay": 0.3,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.12
+			},
+			"position_x": 2688.0,
+			"position_y": 432.0
+		},
+		"Gain_Trim": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.13
+			},
+			"position_x": 3120.0,
+			"position_y": 432.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 1.0
+			},
+			"position_x": 3552.0,
+			"position_y": 432.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Tone",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Amp",
+			"to_port": 1
+		},
+		{
+			"from_node": "Noise_Static",
+			"from_port": 0,
+			"to_node": "Filter_Low",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Low",
+			"from_port": 0,
+			"to_node": "Gain_Bursts",
+			"to_port": 0
+		},
+		{
+			"from_node": "Noise_Static",
+			"from_port": 0,
+			"to_node": "Filter_High",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_High",
+			"from_port": 0,
+			"to_node": "Gain_Bursts",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Bursts",
+			"from_port": 0,
+			"to_node": "Filter_Radio",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Tone",
+			"from_port": 0,
+			"to_node": "Gain_Tone",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Tone",
+			"from_port": 0,
+			"to_node": "Filter_Radio",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Radio",
+			"from_port": 0,
+			"to_node": "ADSR_Amp",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Amp",
+			"from_port": 0,
+			"to_node": "Reverb_Room",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Room",
+			"from_port": 0,
+			"to_node": "Gain_Trim",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Trim",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "Random_Low",
+			"source_port": 0,
+			"target_node": "Filter_Low",
+			"target_port": 1,
+			"depth": 1400.0,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -1400.0,
+			"max_value": 1400.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "tuning: low band",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 2,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "Random_High",
+			"source_port": 0,
+			"target_node": "Filter_High",
+			"target_port": 1,
+			"depth": 2500.0,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -2500.0,
+			"max_value": 2500.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#a9b36a",
+			"label": "tuning: high band",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 3,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Bursts",
+			"source_port": 0,
+			"target_node": "Gain_Bursts",
+			"target_port": 1,
+			"depth": -0.95,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -0.95,
+			"max_value": 0.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#c18cff",
+			"label": "bursts",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}

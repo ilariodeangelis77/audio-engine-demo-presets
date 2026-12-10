@@ -61,6 +61,23 @@ Every preset is built from the engine's own modules: no samples, SoundFonts, MID
 | Banjo Head | patch | Pluck | Tight head, Loose head | A/B | Patches/Physical Models |
 | Vibraphone Tubes | patch | Bell & Mallet | Bar alone, With tubes | A/B | Patches/Physical Models |
 | Iron Garden | patch | Drone & Atmosphere | Workshop, Glasshouse, Monsoon, Foundry, Night | Field | Patches/Physical Models |
+| Rubber Band Bass | patch | Bass | Snap, Stretch | A/B | Patches/Rooftop Funk |
+| Cut-Up Voice | patch | Vocal | Chatter, Hum | A/B | Patches/Rooftop Funk |
+| Wah Clav | patch | Keys | Quack, Muted | A/B | Patches/Rooftop Funk |
+| Horn Hit | patch | Brass & Wind | Stab, Scoop | A/B | Patches/Rooftop Funk |
+| Scratch Hand | patch | FX & Texture | Baby, Chirp | A/B | Patches/Rooftop Funk |
+| Grind Organ | patch | Keys | Clean, Overdrive | A/B | Patches/Rooftop Funk |
+| Rooftop Stab | patch | Pluck | Dry, Echoes | A/B | Patches/Rooftop Funk |
+| Fog Siren | patch | FX & Texture | Near, Distance | A/B | Patches/Fog and Rust |
+| Dead Channel | patch | FX & Texture | Static, Proximity | A/B | Patches/Fog and Rust |
+| Rust Cathedral | patch | Drone & Atmosphere | Low hum, Grind | A/B | Patches/Fog and Rust |
+| Fog to Rust | patch | Pad | Fog, Rust | A/B | Patches/Fog and Rust |
+| Hollow Choir | patch | Vocal | Oo, Ah | A/B | Patches/Fog and Rust |
+| Heartbeat Under the Floor | patch | Drum & Percussion | Calm, Fear | A/B | Patches/Fog and Rust |
+| Pipe Hammer | patch | Drum & Percussion | Pipe, Boiler | A/B | Patches/Fog and Rust |
+| Rain Ballad Guitar | patch | Pluck | Clean, Overdriven | A/B | Patches/Fog and Rust |
+| Rusted Chains | patch | FX & Texture | Drag, Rattle | A/B | Patches/Fog and Rust |
+| Hammered Grief | patch | Keys | Soft, Struck | A/B | Patches/Fog and Rust |
 | Tape Wobble | snippet | FX & Texture | None |  | Snippets |
 | Rotor Cabinet | snippet | FX & Texture | None |  | Snippets |
 | Blackhole Tail | snippet | FX & Texture | None |  | Snippets |
@@ -106,9 +123,40 @@ Nylon and Spruce, Parlor to Dreadnought, Twelve-String Box, Banjo Head and Vibra
 | Vibraphone Tubes | Beam, Tube | Bar alone, With tubes |
 | Iron Garden | Marimba, Bell x2, String x3, Tine, Closed tube, Membrane x2, Plate x2, Comb x2 | Workshop, Glasshouse, Monsoon, Foundry, Night |
 
+## Rooftop Funk
+
+The patches in `Patches/Rooftop Funk` are keys for funk-breakbeat street music in the spirit of turn-of-the-century skate-game soundtracks: big beat and breakbeat under J-pop and hip-hop, elastic basslines, voices cut up until the words stop meaning anything, wah keys, horn hits, organ and turntables. The sounds are our own, built from oscillators, noise, filters, envelopes and LFOs: no samples, and nothing taken from any game or record. Every one is played on the keys, and each has two snapshots to blend on the A/B slider.
+
+| Patch | Category | Snapshots |
+| --- | --- | --- |
+| Rubber Band Bass | Bass | Snap, Stretch |
+| Cut-Up Voice | Vocal | Chatter, Hum |
+| Wah Clav | Keys | Quack, Muted |
+| Horn Hit | Brass & Wind | Stab, Scoop |
+| Scratch Hand | FX & Texture | Baby, Chirp |
+| Grind Organ | Keys | Clean, Overdrive |
+| Rooftop Stab | Pluck | Dry, Echoes |
+
+## Fog and Rust
+
+The patches in `Patches/Fog and Rust` are keys for survival-horror scores in the spirit of turn-of-the-century horror games: fog and air-raid sirens, radio static, rusted industrial drones, a heartbeat under the floor, a hollow choir, struck pipes, dragged chains, a sad overdriven guitar and a melancholy hammered string. The sounds are our own, built from oscillators, noise, filters and the Resonator: no samples, and nothing taken from any game or record. Every one is played on the keys, and each has two snapshots to blend on the A/B slider. Hammered Grief stands in for a piano and Rain Ballad Guitar for an amp capture until the engine can ship those; Hollow Choir approximates a formant filter. The ones that play the Resonator need an Audio Engine build from 2026-12-06 or later.
+
+| Patch | Category | Snapshots |
+| --- | --- | --- |
+| Fog Siren | FX & Texture | Near, Distance |
+| Dead Channel | FX & Texture | Static, Proximity |
+| Rust Cathedral | Drone & Atmosphere | Low hum, Grind |
+| Fog to Rust | Pad | Fog, Rust |
+| Hollow Choir | Vocal | Oo, Ah |
+| Heartbeat Under the Floor | Drum & Percussion | Calm, Fear |
+| Pipe Hammer | Drum & Percussion | Pipe, Boiler |
+| Rain Ballad Guitar | Pluck | Clean, Overdriven |
+| Rusted Chains | FX & Texture | Drag, Rattle |
+| Hammered Grief | Keys | Soft, Struck |
+
 ## Filter blends
 
-Where snapshots differ in Filter type (Low Pass, Band Pass, High Pass), blending them glides the filter through Band Pass instead of switching halfway. Glass Pad, Lodestone Drift, Tidal Field do this. Gravity Bass and Pendulum Keys use the Filter's Morph type, whose knob moves smoothly between low, band and high pass; the snapshots set the knob, and in Gravity Bass the wobble LFO sweeps it too. These need an Audio Engine build from 2026-12-02 or later: an older build plays the Morph type as Tilt.
+Where snapshots differ in Filter type (Low Pass, Band Pass, High Pass), blending them glides the filter through Band Pass instead of switching halfway. Glass Pad, Lodestone Drift, Tidal Field do this. Gravity Bass and Pendulum Keys and Rust Cathedral use the Filter's Morph type, whose knob moves smoothly between low, band and high pass; the snapshots set the knob, and in Gravity Bass the wobble LFO sweeps it too. These need an Audio Engine build from 2026-12-02 or later: an older build plays the Morph type as Tilt.
 
 ## Packs and art
 
@@ -125,6 +173,8 @@ Each folder of `Patches/` is a pack of its own in the browser, with its own art;
 | Tape & Dust | Patches/Tape & Dust | `#e5c07b` | 0.72, 0.50 | 58 KiB | 118 KiB |
 | Lodestone Studies | Patches/Lodestone Studies | `#3fb29c` | 0.72, 0.50 | 47 KiB | 120 KiB |
 | Physical Models | Patches/Physical Models | `#6fc082` | 0.72, 0.50 | 62 KiB | 141 KiB |
+| Rooftop Funk | Patches/Rooftop Funk | `#b5cf5a` | 0.72, 0.41 | 70 KiB | 147 KiB |
+| Fog and Rust | Patches/Fog and Rust | `#dbb155` | 0.72, 0.38 | 63 KiB | 153 KiB |
 
 ## Licence
 

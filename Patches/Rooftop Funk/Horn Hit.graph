@@ -1,0 +1,601 @@
+{
+	"version": 1,
+	"max_voices": 8,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"snapshots": {
+		"format": 1,
+		"list": [
+			{
+				"id": 1,
+				"name": "Stab",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Oscillator_Section": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true,
+						"unison_voices": 3,
+						"unison_detune": 14.0,
+						"unison_spread": 0.6
+					},
+					"Oscillator_Low": {
+						"waveform": 1,
+						"transpose": -12.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true,
+						"shape": 0.5
+					},
+					"Gain_Section": {
+						"gain": 0.4
+					},
+					"Gain_Low": {
+						"gain": 0.15
+					},
+					"ADSR_Scoop": {
+						"attack_ms": 0.5,
+						"decay_ms": 8.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 40.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"ADSR_Filter": {
+						"attack_ms": 6.0,
+						"decay_ms": 160.0,
+						"sustain_lvl": 0.25,
+						"release_ms": 150.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Filter_Brass": {
+						"mode": 0,
+						"cutoff": 700.0,
+						"resonance": 1.3,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 6.0,
+						"decay_ms": 240.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 90.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Chorus_Section": {
+						"rate_hz": 0.4,
+						"depth_ms": 3.0,
+						"delay_ms": 11.0,
+						"mix": 0.2,
+						"feedback": 0.0
+					},
+					"Reverb_Plate": {
+						"type": 3,
+						"size": 0.45,
+						"decay": 0.45,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.16
+					},
+					"Gain_Trim": {
+						"gain": 0.929
+					},
+					"Output_Main": {
+						"volume": 1.0
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 2,
+				"name": "Scoop",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Oscillator_Section": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true,
+						"unison_voices": 3,
+						"unison_detune": 14.0,
+						"unison_spread": 0.6
+					},
+					"Oscillator_Low": {
+						"waveform": 1,
+						"transpose": -12.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true,
+						"shape": 0.5
+					},
+					"Gain_Section": {
+						"gain": 0.4
+					},
+					"Gain_Low": {
+						"gain": 0.15
+					},
+					"ADSR_Scoop": {
+						"attack_ms": 0.5,
+						"decay_ms": 140.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 40.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"ADSR_Filter": {
+						"attack_ms": 6.0,
+						"decay_ms": 450.0,
+						"sustain_lvl": 0.25,
+						"release_ms": 150.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Filter_Brass": {
+						"mode": 0,
+						"cutoff": 700.0,
+						"resonance": 1.3,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 6.0,
+						"decay_ms": 400.0,
+						"sustain_lvl": 0.7,
+						"release_ms": 90.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Chorus_Section": {
+						"rate_hz": 0.4,
+						"depth_ms": 3.0,
+						"delay_ms": 11.0,
+						"mix": 0.2,
+						"feedback": 0.0
+					},
+					"Reverb_Plate": {
+						"type": 3,
+						"size": 0.45,
+						"decay": 0.45,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.16
+					},
+					"Gain_Trim": {
+						"gain": 0.322
+					},
+					"Output_Main": {
+						"volume": 1.0
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			}
+		],
+		"excluded": [],
+		"last_id": 2,
+		"morph": {
+			"mode": "ab",
+			"a": 1,
+			"b": 2,
+			"position": 0.0,
+			"corners": [
+				1,
+				2,
+				0,
+				0
+			],
+			"x": 0.0,
+			"y": 0.0,
+			"driver": null
+		}
+	},
+	"preset": {
+		"format": 1,
+		"id": "ee01414f-c2fb-5047-ba3b-2a73513f3f6c",
+		"kind": "patch",
+		"name": "Horn Hit",
+		"author": "Ilario De Angelis",
+		"description": "A horn section in one key: stacked saws that bark and stop. Stab is a short, hard hit; Scoop slides each note up from below and holds it.",
+		"category": "Brass & Wind",
+		"tags": [
+			"Bright",
+			"Poly",
+			"Velocity",
+			"Funk"
+		],
+		"created": "2026-12-01T00:00:00Z",
+		"modified": "2026-12-01T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"MIDIIn_Keys": {
+			"type": "NodeMIDIIn",
+			"params": {
+				"bend_range": 2.0
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"Oscillator_Section": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 0.0,
+				"detune": 0.0,
+				"frequency": 440.0,
+				"retrig": true,
+				"unison_voices": 3,
+				"unison_detune": 14.0,
+				"unison_spread": 0.6
+			},
+			"position_x": 528.0,
+			"position_y": 432.0
+		},
+		"Oscillator_Low": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 1,
+				"transpose": -12.0,
+				"detune": 0.0,
+				"frequency": 440.0,
+				"retrig": true,
+				"shape": 0.5
+			},
+			"position_x": 528.0,
+			"position_y": 816.0
+		},
+		"Gain_Section": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.4
+			},
+			"position_x": 960.0,
+			"position_y": 432.0
+		},
+		"Gain_Low": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.15
+			},
+			"position_x": 960.0,
+			"position_y": 816.0
+		},
+		"ADSR_Scoop": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 0.5,
+				"decay_ms": 8.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 40.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 528.0,
+			"position_y": 1200.0
+		},
+		"ADSR_Filter": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 6.0,
+				"decay_ms": 160.0,
+				"sustain_lvl": 0.25,
+				"release_ms": 150.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 960.0,
+			"position_y": 1200.0
+		},
+		"Filter_Brass": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 0,
+				"cutoff": 700.0,
+				"resonance": 1.3,
+				"slope": 1,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 432.0
+		},
+		"ADSR_Amp": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 6.0,
+				"decay_ms": 240.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 90.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 432.0
+		},
+		"Chorus_Section": {
+			"type": "NodeChorus",
+			"params": {
+				"rate_hz": 0.4,
+				"depth_ms": 3.0,
+				"delay_ms": 11.0,
+				"mix": 0.2,
+				"feedback": 0.0
+			},
+			"position_x": 2256.0,
+			"position_y": 432.0
+		},
+		"Reverb_Plate": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 3,
+				"size": 0.45,
+				"decay": 0.45,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.16
+			},
+			"position_x": 2688.0,
+			"position_y": 432.0
+		},
+		"Gain_Trim": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.929
+			},
+			"position_x": 3120.0,
+			"position_y": 432.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 1.0
+			},
+			"position_x": 3552.0,
+			"position_y": 432.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Section",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Low",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Scoop",
+			"to_port": 1
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Filter",
+			"to_port": 1
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Amp",
+			"to_port": 1
+		},
+		{
+			"from_node": "Oscillator_Section",
+			"from_port": 0,
+			"to_node": "Gain_Section",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Section",
+			"from_port": 0,
+			"to_node": "Filter_Brass",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Low",
+			"from_port": 0,
+			"to_node": "Gain_Low",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Low",
+			"from_port": 0,
+			"to_node": "Filter_Brass",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Brass",
+			"from_port": 0,
+			"to_node": "ADSR_Amp",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Amp",
+			"from_port": 0,
+			"to_node": "Chorus_Section",
+			"to_port": 0
+		},
+		{
+			"from_node": "Chorus_Section",
+			"from_port": 0,
+			"to_node": "Reverb_Plate",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Plate",
+			"from_port": 0,
+			"to_node": "Gain_Trim",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Trim",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "ADSR_Scoop",
+			"source_port": 1,
+			"target_node": "Oscillator_Section",
+			"target_port": 4,
+			"depth": -3.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -3.0,
+			"max_value": 0.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "scoop up",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 2,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "ADSR_Scoop",
+			"source_port": 1,
+			"target_node": "Oscillator_Low",
+			"target_port": 4,
+			"depth": -3.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -3.0,
+			"max_value": 0.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#a9b36a",
+			"label": "scoop up",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 3,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "ADSR_Filter",
+			"source_port": 1,
+			"target_node": "Filter_Brass",
+			"target_port": 1,
+			"depth": 3200.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 3200.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#c18cff",
+			"label": "bark",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 4,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "MIDIIn_Keys",
+			"source_port": 2,
+			"target_node": "Filter_Brass",
+			"target_port": 1,
+			"depth": 1500.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 1500.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#ff9a6a",
+			"label": "velocity opens the filter",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}

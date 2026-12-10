@@ -1,0 +1,538 @@
+{
+	"version": 1,
+	"max_voices": 8,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"snapshots": {
+		"format": 1,
+		"list": [
+			{
+				"id": 1,
+				"name": "Baby",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Oscillator_Record": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Noise_Hiss": {
+						"color": 0.3
+					},
+					"Gain_Record": {
+						"gain": 0.6
+					},
+					"Gain_Hiss": {
+						"gain": 0.12
+					},
+					"LFO_Hand": {
+						"frequency": 4.0,
+						"waveform": 1,
+						"polarity": 0,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 1.0
+					},
+					"Filter_Needle": {
+						"mode": 2,
+						"cutoff": 1200.0,
+						"resonance": 2.0,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"LFO_Fader": {
+						"frequency": 0.1,
+						"waveform": 2,
+						"polarity": 1,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 1.0
+					},
+					"Gain_Fader": {
+						"gain": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 2.0,
+						"decay_ms": 100.0,
+						"sustain_lvl": 0.9,
+						"release_ms": 60.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.244
+					},
+					"Reverb_Room": {
+						"type": 1,
+						"size": 0.3,
+						"decay": 0.3,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.1
+					},
+					"Output_Main": {
+						"volume": 1.0
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 2,
+				"name": "Chirp",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Oscillator_Record": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Noise_Hiss": {
+						"color": 0.3
+					},
+					"Gain_Record": {
+						"gain": 0.6
+					},
+					"Gain_Hiss": {
+						"gain": 0.12
+					},
+					"LFO_Hand": {
+						"frequency": 7.0,
+						"waveform": 1,
+						"polarity": 0,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 1.0
+					},
+					"Filter_Needle": {
+						"mode": 2,
+						"cutoff": 1200.0,
+						"resonance": 2.0,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"LFO_Fader": {
+						"frequency": 14.0,
+						"waveform": 2,
+						"polarity": 1,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 1.0
+					},
+					"Gain_Fader": {
+						"gain": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 2.0,
+						"decay_ms": 100.0,
+						"sustain_lvl": 0.9,
+						"release_ms": 60.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.425
+					},
+					"Reverb_Room": {
+						"type": 1,
+						"size": 0.3,
+						"decay": 0.3,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.1
+					},
+					"Output_Main": {
+						"volume": 1.0
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			}
+		],
+		"excluded": [],
+		"last_id": 2,
+		"morph": {
+			"mode": "ab",
+			"a": 1,
+			"b": 2,
+			"position": 0.0,
+			"corners": [
+				1,
+				2,
+				0,
+				0
+			],
+			"x": 0.0,
+			"y": 0.0,
+			"driver": null
+		}
+	},
+	"preset": {
+		"format": 1,
+		"id": "3618226b-abd2-5caa-82c9-92703aeadda6",
+		"kind": "patch",
+		"name": "Scratch Hand",
+		"author": "Ilario De Angelis",
+		"description": "A turntable-style scratch on every key: a buzzy tone and a little hiss dragged back and forth an octave either way, the filter following the hand. Baby drags smoothly; Chirp drags faster and the fader cuts it into chirps. Hold a key to keep scratching.",
+		"category": "FX & Texture",
+		"tags": [
+			"Dirty",
+			"Rhythmic",
+			"Poly",
+			"Noise",
+			"Funk"
+		],
+		"created": "2026-12-01T00:00:00Z",
+		"modified": "2026-12-01T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"MIDIIn_Keys": {
+			"type": "NodeMIDIIn",
+			"params": {
+				"bend_range": 2.0
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"Oscillator_Record": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 0.0,
+				"detune": 0.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 432.0
+		},
+		"Noise_Hiss": {
+			"type": "NodeNoise",
+			"params": {
+				"color": 0.3
+			},
+			"position_x": 528.0,
+			"position_y": 816.0
+		},
+		"Gain_Record": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.6
+			},
+			"position_x": 960.0,
+			"position_y": 432.0
+		},
+		"Gain_Hiss": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.12
+			},
+			"position_x": 960.0,
+			"position_y": 816.0
+		},
+		"LFO_Hand": {
+			"type": "NodeLFO",
+			"params": {
+				"frequency": 4.0,
+				"waveform": 1,
+				"polarity": 0,
+				"range_mode": 0,
+				"mode": 0,
+				"rate_mode": 0,
+				"trigger_mode": 0,
+				"phase_offset": 0.0,
+				"output_scale": 1.0,
+				"sync_division_beats": 1.0
+			},
+			"position_x": 960.0,
+			"position_y": 1200.0
+		},
+		"Filter_Needle": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 2,
+				"cutoff": 1200.0,
+				"resonance": 2.0,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 432.0
+		},
+		"LFO_Fader": {
+			"type": "NodeLFO",
+			"params": {
+				"frequency": 0.1,
+				"waveform": 2,
+				"polarity": 1,
+				"range_mode": 0,
+				"mode": 0,
+				"rate_mode": 0,
+				"trigger_mode": 0,
+				"phase_offset": 0.0,
+				"output_scale": 1.0,
+				"sync_division_beats": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 1200.0
+		},
+		"Gain_Fader": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 432.0
+		},
+		"ADSR_Amp": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 2.0,
+				"decay_ms": 100.0,
+				"sustain_lvl": 0.9,
+				"release_ms": 60.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 2256.0,
+			"position_y": 432.0
+		},
+		"Gain_Trim": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.244
+			},
+			"position_x": 2688.0,
+			"position_y": 432.0
+		},
+		"Reverb_Room": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 1,
+				"size": 0.3,
+				"decay": 0.3,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.1
+			},
+			"position_x": 3120.0,
+			"position_y": 432.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 1.0
+			},
+			"position_x": 3552.0,
+			"position_y": 432.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Record",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Amp",
+			"to_port": 1
+		},
+		{
+			"from_node": "Oscillator_Record",
+			"from_port": 0,
+			"to_node": "Gain_Record",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Record",
+			"from_port": 0,
+			"to_node": "Filter_Needle",
+			"to_port": 0
+		},
+		{
+			"from_node": "Noise_Hiss",
+			"from_port": 0,
+			"to_node": "Gain_Hiss",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Hiss",
+			"from_port": 0,
+			"to_node": "Filter_Needle",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Needle",
+			"from_port": 0,
+			"to_node": "Gain_Fader",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Fader",
+			"from_port": 0,
+			"to_node": "ADSR_Amp",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Amp",
+			"from_port": 0,
+			"to_node": "Gain_Trim",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Trim",
+			"from_port": 0,
+			"to_node": "Reverb_Room",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Room",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Hand",
+			"source_port": 0,
+			"target_node": "Oscillator_Record",
+			"target_port": 4,
+			"depth": 12.0,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -12.0,
+			"max_value": 12.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "the hand drags the record",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 2,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Hand",
+			"source_port": 0,
+			"target_node": "Filter_Needle",
+			"target_port": 1,
+			"depth": 900.0,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -900.0,
+			"max_value": 900.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#a9b36a",
+			"label": "the needle follows",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 3,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Fader",
+			"source_port": 0,
+			"target_node": "Gain_Fader",
+			"target_port": 1,
+			"depth": -1.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -1.0,
+			"max_value": 0.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#c18cff",
+			"label": "the fader cuts",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}
