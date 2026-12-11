@@ -6,7 +6,7 @@
 	"description": "The example library of the Audio Engine preset manager, made real: patches, snippets and module presets built only from the engine's own modules.",
 	"homepage": "https://github.com/ilariodeangelis77/audio-engine-demo-presets",
 	"license": "CC-BY-4.0",
-	"updated": "2026-12-10T21:46:55Z",
+	"updated": "2026-12-10T23:35:50Z",
 	"presets": [
 		{
 			"path": "Module Presets/Glacial Drift.graph",
@@ -242,9 +242,9 @@
 		{
 			"path": "Patches/Fog and Rust/Dead Channel.graph",
 			"id": "b73297d3-3911-5ddc-ac57-5786cb1c3238",
-			"version": 1,
-			"sha256": "33baf84640521d10c0cc14112cab0681d2687d974fc86d4626cd61f2664d8f61",
-			"size": 12472,
+			"version": 2,
+			"sha256": "a903918c9d473bed9ec98adebe0bb1b222bc66f4f68682d925d2c62563ec4bf8",
+			"size": 12458,
 			"kind": "patch",
 			"name": "Dead Channel",
 			"category": "FX & Texture",
@@ -299,8 +299,8 @@
 		{
 			"path": "Patches/Fog and Rust/Hammered Grief.graph",
 			"id": "e3a12d2f-a43f-5f9e-b2c7-a84425538b73",
-			"version": 1,
-			"sha256": "195f1478c78570eac24957c5a7b7943ecbab50ccc327036ae07f6c7a1b51063a",
+			"version": 2,
+			"sha256": "cb0509b556a5dbadbad08dec1e97da07e9397cfc5828bf415c27de06fd9fdcaa",
 			"size": 7248,
 			"kind": "patch",
 			"name": "Hammered Grief",
@@ -319,9 +319,9 @@
 		{
 			"path": "Patches/Fog and Rust/Heartbeat Under the Floor.graph",
 			"id": "0fcfd6e6-d745-5540-ab43-5f0a0cf7dc3e",
-			"version": 1,
-			"sha256": "5dd8f29784c2191374b4f514dc7341b7af1b627ac97a8593acc20e926629d768",
-			"size": 7812,
+			"version": 2,
+			"sha256": "4757a2669cdb6329c3164e7cb46d2c45703bd6ee4803877a72a571806ec30f83",
+			"size": 7813,
 			"kind": "patch",
 			"name": "Heartbeat Under the Floor",
 			"category": "Drum & Percussion",
@@ -356,11 +356,48 @@
 			"license": "CC-BY-4.0"
 		},
 		{
+			"path": "Patches/Fog and Rust/Hospital Hum.graph",
+			"id": "06c6d3ed-3965-5bbc-88c9-dd56c12c382d",
+			"version": 1,
+			"sha256": "e12d445bed60c3fe3a3d3169743cb670455a258fc4d6b9778d3221d41049d747",
+			"size": 15419,
+			"kind": "patch",
+			"name": "Hospital Hum",
+			"category": "Drone & Atmosphere",
+			"tags": [
+				"Dark",
+				"Noise",
+				"Poly",
+				"Horror"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Fog and Rust/Lonely Tines.graph",
+			"id": "d833b315-9a85-5ac3-9384-ceafe90cf8eb",
+			"version": 1,
+			"sha256": "b34e76223e058aa8e45ed17ebd02c4632726164ccbd22956ecdde9dd0bacea81",
+			"size": 9997,
+			"kind": "patch",
+			"name": "Lonely Tines",
+			"category": "Keys",
+			"tags": [
+				"Warm",
+				"Poly",
+				"Velocity",
+				"Physical",
+				"Horror"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
 			"path": "Patches/Fog and Rust/Pipe Hammer.graph",
 			"id": "12b28231-3fc2-5f9f-b6ae-91cc60b6abd9",
-			"version": 1,
-			"sha256": "b465b09d3a23f9491a32b1f4173728900bbec195cc86fb791e60d588f2fc0730",
-			"size": 7296,
+			"version": 2,
+			"sha256": "45febbee278fd5a39a4a33b8319f217a2dc2418309f470b3e32a745f91fb331e",
+			"size": 7295,
 			"kind": "patch",
 			"name": "Pipe Hammer",
 			"category": "Drum & Percussion",
@@ -394,10 +431,28 @@
 			"license": "CC-BY-4.0"
 		},
 		{
+			"path": "Patches/Fog and Rust/Reverse Memory.graph",
+			"id": "a817eef2-083b-5c2a-9233-efc8a0e6726c",
+			"version": 1,
+			"sha256": "f3faee63b9dcc6f9e0f8caaa4ab8c14443e726b8ce9cb2164ea5a3cb7e67b825",
+			"size": 9621,
+			"kind": "patch",
+			"name": "Reverse Memory",
+			"category": "Pad",
+			"tags": [
+				"Dark",
+				"Evolving",
+				"Poly",
+				"Horror"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
 			"path": "Patches/Fog and Rust/Rust Cathedral.graph",
 			"id": "8bb1ed29-191f-5b1d-bfc9-0e8993e8a763",
-			"version": 1,
-			"sha256": "670e379f58a9e7887e635d522933944aca864ddd7925789a467e72f50c8d2abb",
+			"version": 2,
+			"sha256": "1f5329a64b7c209a998089f3f480a6ef91b307b9e744e96eaf934aedbc74aa41",
 			"size": 12737,
 			"kind": "patch",
 			"name": "Rust Cathedral",
@@ -415,8 +470,8 @@
 		{
 			"path": "Patches/Fog and Rust/Rusted Chains.graph",
 			"id": "a7aadcb2-4a98-550b-af35-6bd9b585c5da",
-			"version": 1,
-			"sha256": "3f9d13825dd28063a1ad27a39d9927333626df6a66490d50fc55151ae6d0b533",
+			"version": 2,
+			"sha256": "3a88ae94cfddaad231cafda4e44e7bd16ed08e200bfbf50175d4fc7535f515e1",
 			"size": 9786,
 			"kind": "patch",
 			"name": "Rusted Chains",
@@ -1006,6 +1061,41 @@
 			"license": "CC-BY-4.0"
 		},
 		{
+			"path": "Patches/Rooftop Funk/Acid Line.graph",
+			"id": "264c8c02-19df-56d6-9753-b7f415cd087f",
+			"version": 1,
+			"sha256": "ab68ea459c0d683877c95f702c82b6e43f97637314aed55427bf02db10851b4c",
+			"size": 9506,
+			"kind": "patch",
+			"name": "Acid Line",
+			"category": "Bass",
+			"tags": [
+				"Aggressive",
+				"Poly",
+				"Velocity",
+				"Funk"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Rooftop Funk/Air Horn.graph",
+			"id": "1ed0711e-a57a-5dc8-bd9c-34a6c233039b",
+			"version": 1,
+			"sha256": "c2f9b5c78095f558617fea571ddb9650351b0ab137c5ed38d538033862246749",
+			"size": 16547,
+			"kind": "patch",
+			"name": "Air Horn",
+			"category": "FX & Texture",
+			"tags": [
+				"Aggressive",
+				"Poly",
+				"Funk"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
 			"path": "Patches/Rooftop Funk/Cut-Up Voice.graph",
 			"id": "8df0e9e0-ec0d-5cd9-8bcc-502ed3938ab7",
 			"version": 1,
@@ -1026,9 +1116,9 @@
 		{
 			"path": "Patches/Rooftop Funk/Grind Organ.graph",
 			"id": "5075161f-13e1-58f1-bbdf-6d29934228a4",
-			"version": 1,
-			"sha256": "d7a06f70bda0cb68c7e3b79fd386f055166d6b538d4415685fde84f4edfb7c61",
-			"size": 9213,
+			"version": 2,
+			"sha256": "080683d7631a648adcbb3b19ac5a9ed4434250d39815c1212c963173f10ca3db",
+			"size": 11164,
 			"kind": "patch",
 			"name": "Grind Organ",
 			"category": "Keys",
@@ -1044,8 +1134,8 @@
 		{
 			"path": "Patches/Rooftop Funk/Horn Hit.graph",
 			"id": "ee01414f-c2fb-5047-ba3b-2a73513f3f6c",
-			"version": 1,
-			"sha256": "0f9bfe38025ac7815d0562695acefcac49d4a6d9b78424777564733a7508b34d",
+			"version": 2,
+			"sha256": "8066d290cb16e35ca1ab01f24042369b0e32c2745d1f7baa169fdba64996e7f9",
 			"size": 12039,
 			"kind": "patch",
 			"name": "Horn Hit",
@@ -1062,9 +1152,9 @@
 		{
 			"path": "Patches/Rooftop Funk/Rooftop Stab.graph",
 			"id": "68ac199e-90a8-51dd-ba8d-8acda94e9b6d",
-			"version": 1,
-			"sha256": "158dca2413c0ad5389df78c04cd3cb4f1e53d1c6499332b5597df453c812bb0b",
-			"size": 10292,
+			"version": 2,
+			"sha256": "359851c4c6ab500dbfcffde13f2741b573471c6be7acdda4c8036936b98cbb0b",
+			"size": 10933,
 			"kind": "patch",
 			"name": "Rooftop Stab",
 			"category": "Pluck",
@@ -1081,9 +1171,9 @@
 		{
 			"path": "Patches/Rooftop Funk/Rubber Band Bass.graph",
 			"id": "68f24382-75b8-588f-9602-f6d115e15018",
-			"version": 1,
-			"sha256": "8c61a29f0168a155397269fc62f9a91a59c4b3b66aea4b173c51233c3e2872c0",
-			"size": 10540,
+			"version": 2,
+			"sha256": "1baab9d14651d9c39a1a4f6b4d53c5b7f9f5484a1ba3082a79684673e50f1161",
+			"size": 13564,
 			"kind": "patch",
 			"name": "Rubber Band Bass",
 			"category": "Bass",
@@ -1099,9 +1189,9 @@
 		{
 			"path": "Patches/Rooftop Funk/Scratch Hand.graph",
 			"id": "3618226b-abd2-5caa-82c9-92703aeadda6",
-			"version": 1,
-			"sha256": "85faf7ace7252e8d3dc516131e1b00e3ebd6641ea041351deabe7cbeb633d19c",
-			"size": 10643,
+			"version": 2,
+			"sha256": "fcea57343afb7c7fea9f662f452a415e75e727ed57c1ca82ba7bfb5711781255",
+			"size": 12427,
 			"kind": "patch",
 			"name": "Scratch Hand",
 			"category": "FX & Texture",
@@ -1109,7 +1199,6 @@
 				"Dirty",
 				"Rhythmic",
 				"Poly",
-				"Noise",
 				"Funk"
 			],
 			"author": "Ilario De Angelis",
@@ -1118,9 +1207,9 @@
 		{
 			"path": "Patches/Rooftop Funk/Wah Clav.graph",
 			"id": "45946e3c-5c30-5ff7-b008-28ca8b07bd9a",
-			"version": 1,
-			"sha256": "b9182fe5ace7beb575a8388eaa98235c68e666f8b3ea79361c349a5252e6677b",
-			"size": 8803,
+			"version": 2,
+			"sha256": "c9da0ceb3b0fba1eafbb8e0412f2bc614cee4656853d5bcc4bfcab2a211bf945",
+			"size": 9720,
 			"kind": "patch",
 			"name": "Wah Clav",
 			"category": "Keys",
@@ -1128,6 +1217,7 @@
 				"Bright",
 				"Poly",
 				"Velocity",
+				"Physical",
 				"Funk"
 			],
 			"author": "Ilario De Angelis",
@@ -1322,13 +1412,13 @@
 			"art": {
 				"tile": {
 					"path": "packs/fog-and-rust/tile.png",
-					"sha256": "48eded61b16d866eedcf6088922e00af7369532fd60f2567cab65041d707bef9",
-					"size": 65006
+					"sha256": "3df0d9166f63c122439d7cc9f629cf08f99612b8b43f24e4b54dfa0cb00b7535",
+					"size": 82648
 				},
 				"banner": {
 					"path": "packs/fog-and-rust/banner.png",
-					"sha256": "ea3e4ae82dcea7d14bdfff677edff8b8fa9de1bc1720ceed14f0567982dd0d54",
-					"size": 156276,
+					"sha256": "77c2fec99cd6b8397d051e6ac4d4d5f342de6ce41fd92d63cd0d9bb45812f9e2",
+					"size": 188642,
 					"focus": [
 						0.71875,
 						0.375
@@ -1478,13 +1568,13 @@
 			"art": {
 				"tile": {
 					"path": "packs/rooftop-funk/tile.png",
-					"sha256": "c02ac46ae58721cbc013f27b49145c18968a2d11dc72b48e0b7eed79809fb78c",
-					"size": 71915
+					"sha256": "0e95663f6a55b131005f38dc6b5ff6fd1267ae4106624805a5789d13f6488131",
+					"size": 53191
 				},
 				"banner": {
 					"path": "packs/rooftop-funk/banner.png",
-					"sha256": "503112ee609359e1fd1f0839b364825257d04aa77d15011612ffb3be69b77eb4",
-					"size": 150703,
+					"sha256": "0ac34fe27982b919460068b7fc9b4425ba4d55f06f0c86f1b3f7c0f314e97878",
+					"size": 107051,
 					"focus": [
 						0.71875,
 						0.40625

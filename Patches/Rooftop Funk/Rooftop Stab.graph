@@ -74,6 +74,13 @@
 						"feedback": 0.3,
 						"mix": 0.0
 					},
+					"Phaser_Sweep": {
+						"rate_hz": 0.2,
+						"center_hz": 900.0,
+						"depth": 0.7,
+						"feedback": 0.4,
+						"mix": 0.0
+					},
 					"Reverb_Plate": {
 						"type": 3,
 						"size": 0.45,
@@ -160,6 +167,13 @@
 						"feedback": 0.45,
 						"mix": 0.35
 					},
+					"Phaser_Sweep": {
+						"rate_hz": 0.2,
+						"center_hz": 900.0,
+						"depth": 0.7,
+						"feedback": 0.4,
+						"mix": 0.5
+					},
 					"Reverb_Plate": {
 						"type": 3,
 						"size": 0.45,
@@ -170,7 +184,7 @@
 						"mix": 0.22
 					},
 					"Gain_Trim": {
-						"gain": 0.818
+						"gain": 1.311
 					},
 					"Output_Main": {
 						"volume": 1.0
@@ -204,7 +218,7 @@
 		"kind": "patch",
 		"name": "Rooftop Stab",
 		"author": "Ilario De Angelis",
-		"description": "A house-piano-style chord stab from two detuned saws and a resonant low pass that snaps shut. Dry is tight; Echoes throws each chord across the rooftops.",
+		"description": "A house-piano-style chord stab from two detuned saws and a resonant low pass that snaps shut. Dry is tight; Echoes throws each chord across the rooftops through a slow phaser, as big beat does.",
 		"category": "Pluck",
 		"tags": [
 			"Bright",
@@ -337,6 +351,18 @@
 			"position_x": 2256.0,
 			"position_y": 432.0
 		},
+		"Phaser_Sweep": {
+			"type": "NodePhaser",
+			"params": {
+				"rate_hz": 0.2,
+				"center_hz": 900.0,
+				"depth": 0.7,
+				"feedback": 0.4,
+				"mix": 0.0
+			},
+			"position_x": 2688.0,
+			"position_y": 432.0
+		},
 		"Reverb_Plate": {
 			"type": "NodeReverb",
 			"params": {
@@ -348,7 +374,7 @@
 				"motion": 0.2,
 				"mix": 0.1
 			},
-			"position_x": 2688.0,
+			"position_x": 3120.0,
 			"position_y": 432.0
 		},
 		"Gain_Trim": {
@@ -356,7 +382,7 @@
 			"params": {
 				"gain": 0.46
 			},
-			"position_x": 3120.0,
+			"position_x": 3552.0,
 			"position_y": 432.0
 		},
 		"Output_Main": {
@@ -364,7 +390,7 @@
 			"params": {
 				"volume": 1.0
 			},
-			"position_x": 3552.0,
+			"position_x": 3984.0,
 			"position_y": 432.0
 		}
 	},
@@ -449,6 +475,12 @@
 		},
 		{
 			"from_node": "Delay_Echoes",
+			"from_port": 0,
+			"to_node": "Phaser_Sweep",
+			"to_port": 0
+		},
+		{
+			"from_node": "Phaser_Sweep",
 			"from_port": 0,
 			"to_node": "Reverb_Plate",
 			"to_port": 0

@@ -64,17 +64,16 @@
 						"seed_mode": 0,
 						"output_scale": 1.0
 					},
-					"LFO_Bursts": {
-						"frequency": 9.0,
-						"waveform": 2,
-						"polarity": 1,
-						"range_mode": 0,
+					"Random_Bursts": {
 						"mode": 0,
+						"rate_hz": 9.0,
 						"rate_mode": 0,
+						"sync_division_beats": 1.0,
 						"trigger_mode": 0,
-						"phase_offset": 0.0,
-						"output_scale": 1.0,
-						"sync_division_beats": 1.0
+						"polarity": 0,
+						"seed": 21,
+						"seed_mode": 0,
+						"output_scale": 1.0
 					},
 					"Gain_Bursts": {
 						"gain": 1.0
@@ -109,7 +108,7 @@
 						"mix": 0.12
 					},
 					"Gain_Trim": {
-						"gain": 0.13
+						"gain": 0.109
 					},
 					"Output_Main": {
 						"volume": 1.0
@@ -175,17 +174,16 @@
 						"seed_mode": 0,
 						"output_scale": 1.0
 					},
-					"LFO_Bursts": {
-						"frequency": 19.0,
-						"waveform": 2,
-						"polarity": 1,
-						"range_mode": 0,
+					"Random_Bursts": {
 						"mode": 0,
+						"rate_hz": 23.0,
 						"rate_mode": 0,
+						"sync_division_beats": 1.0,
 						"trigger_mode": 0,
-						"phase_offset": 0.0,
-						"output_scale": 1.0,
-						"sync_division_beats": 1.0
+						"polarity": 0,
+						"seed": 21,
+						"seed_mode": 0,
+						"output_scale": 1.0
 					},
 					"Gain_Bursts": {
 						"gain": 1.0
@@ -220,7 +218,7 @@
 						"mix": 0.12
 					},
 					"Gain_Trim": {
-						"gain": 0.144
+						"gain": 0.121
 					},
 					"Output_Main": {
 						"volume": 1.0
@@ -254,7 +252,7 @@
 		"kind": "patch",
 		"name": "Dead Channel",
 		"author": "Ilario De Angelis",
-		"description": "A radio between stations: noise through two band passes that jump about, cut into bursts, with a faint tone at the key's pitch underneath. Static stays far; Proximity crackles faster and louder and the tone comes through, as if something were near.",
+		"description": "A radio between stations: noise through two band passes that jump about, cut into bursts that never keep a steady rhythm (a random gate, not a clock), with a faint tone at the key's pitch underneath. Static stays far; Proximity crackles faster and louder and the tone comes through, as if something were near.",
 		"category": "FX & Texture",
 		"tags": [
 			"Dirty",
@@ -357,19 +355,18 @@
 			"position_x": 960.0,
 			"position_y": 1584.0
 		},
-		"LFO_Bursts": {
-			"type": "NodeLFO",
+		"Random_Bursts": {
+			"type": "NodeRandom",
 			"params": {
-				"frequency": 9.0,
-				"waveform": 2,
-				"polarity": 1,
-				"range_mode": 0,
 				"mode": 0,
+				"rate_hz": 9.0,
 				"rate_mode": 0,
+				"sync_division_beats": 1.0,
 				"trigger_mode": 0,
-				"phase_offset": 0.0,
-				"output_scale": 1.0,
-				"sync_division_beats": 1.0
+				"polarity": 0,
+				"seed": 21,
+				"seed_mode": 0,
+				"output_scale": 1.0
 			},
 			"position_x": 1392.0,
 			"position_y": 1584.0
@@ -434,7 +431,7 @@
 		"Gain_Trim": {
 			"type": "NodeGain",
 			"params": {
-				"gain": 0.13
+				"gain": 0.109
 			},
 			"position_x": 3120.0,
 			"position_y": 432.0
@@ -601,11 +598,11 @@
 			"id": 3,
 			"schema_version": 5,
 			"enabled": true,
-			"source_node": "LFO_Bursts",
+			"source_node": "Random_Bursts",
 			"source_port": 0,
 			"target_node": "Gain_Bursts",
 			"target_port": 1,
-			"depth": -0.95,
+			"depth": -1.0,
 			"is_bipolar": false,
 			"input_mode": "unipolar",
 			"source_output_scale": 1.0,
@@ -616,14 +613,14 @@
 			"remap_curve": [],
 			"remap_interpolation": "linear",
 			"clamp_enabled": true,
-			"min_value": -0.95,
+			"min_value": -1.0,
 			"max_value": 0.0,
 			"slew_ms": 0.0,
 			"has_scale_source": false,
 			"scale_node": "",
 			"scale_port": 0,
 			"ui_color": "#c18cff",
-			"label": "bursts",
+			"label": "uneven bursts",
 			"selected": false,
 			"voice_mode": "auto",
 			"source_voice_scope": "auto",

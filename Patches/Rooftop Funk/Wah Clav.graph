@@ -14,26 +14,50 @@
 					"MIDIIn_Keys": {
 						"bend_range": 2.0
 					},
-					"Oscillator_Pulse": {
-						"waveform": 1,
-						"transpose": 0.0,
-						"detune": 0.0,
-						"frequency": 440.0,
-						"retrig": true,
-						"shape": 0.7
-					},
-					"Oscillator_Edge": {
-						"waveform": 2,
-						"transpose": 0.0,
+					"Resonator_Clav": {
+						"body_type": 0,
+						"tune": 0.0,
+						"tune_mod_depth": 0.0,
+						"decay": 1.2,
+						"decay_mod_depth": 0.0,
+						"material": 0.4,
+						"material_mod_depth": 0.0,
+						"position": 0.06,
+						"position_mod_depth": 0.0,
+						"inharmonicity": 0.0,
+						"inharmonicity_mod_depth": 0.0,
+						"brightness": 0.4,
+						"listen": 0.95,
+						"listen_mod_depth": 0.0,
+						"width": 0.3,
+						"release": 0.06,
+						"modes": 32,
+						"plate_ratio": 1.5,
+						"stereo": 0,
+						"courses": 1,
 						"detune": 4.0,
-						"frequency": 440.0,
-						"retrig": true
-					},
-					"Gain_Pulse": {
-						"gain": 0.5
-					},
-					"Gain_Edge": {
-						"gain": 0.25
+						"tension": 0.0,
+						"rattle": 0.0,
+						"drive": 0.0,
+						"track": 0,
+						"frequency": 220.0,
+						"frequency_mod_depth": 0.0,
+						"level": 1.0,
+						"exciter_type": 0,
+						"hardness": 0.95,
+						"hardness_mod_depth": 0.0,
+						"color": 0.5,
+						"color_mod_depth": 0.0,
+						"noise": 0.1,
+						"length": 0.1,
+						"density": 50.0,
+						"density_mod_depth": 0.0,
+						"velocity_amount": 0.9,
+						"exciter_level": 1.0,
+						"bow_pressure": 0.5,
+						"bow_pressure_mod_depth": 0.0,
+						"bow_speed": 0.5,
+						"bow_speed_mod_depth": 0.0
 					},
 					"ADSR_Wah": {
 						"attack_ms": 2.0,
@@ -52,16 +76,8 @@
 						"gain": 0.0,
 						"mix": 1.0
 					},
-					"ADSR_Amp": {
-						"attack_ms": 1.0,
-						"decay_ms": 520.0,
-						"sustain_lvl": 0.25,
-						"release_ms": 70.0,
-						"amplitude": 1.0,
-						"output_scale": 1.0
-					},
 					"Gain_Trim": {
-						"gain": 0.439
+						"gain": 0.112
 					},
 					"Reverb_Spring": {
 						"type": 4,
@@ -86,26 +102,50 @@
 					"MIDIIn_Keys": {
 						"bend_range": 2.0
 					},
-					"Oscillator_Pulse": {
-						"waveform": 1,
-						"transpose": 0.0,
-						"detune": 0.0,
-						"frequency": 440.0,
-						"retrig": true,
-						"shape": 0.7
-					},
-					"Oscillator_Edge": {
-						"waveform": 2,
-						"transpose": 0.0,
+					"Resonator_Clav": {
+						"body_type": 0,
+						"tune": 0.0,
+						"tune_mod_depth": 0.0,
+						"decay": 0.25,
+						"decay_mod_depth": 0.0,
+						"material": 0.4,
+						"material_mod_depth": 0.0,
+						"position": 0.12,
+						"position_mod_depth": 0.0,
+						"inharmonicity": 0.0,
+						"inharmonicity_mod_depth": 0.0,
+						"brightness": 0.4,
+						"listen": 0.95,
+						"listen_mod_depth": 0.0,
+						"width": 0.3,
+						"release": 0.06,
+						"modes": 32,
+						"plate_ratio": 1.5,
+						"stereo": 0,
+						"courses": 1,
 						"detune": 4.0,
-						"frequency": 440.0,
-						"retrig": true
-					},
-					"Gain_Pulse": {
-						"gain": 0.5
-					},
-					"Gain_Edge": {
-						"gain": 0.25
+						"tension": 0.0,
+						"rattle": 0.0,
+						"drive": 0.0,
+						"track": 0,
+						"frequency": 220.0,
+						"frequency_mod_depth": 0.0,
+						"level": 1.0,
+						"exciter_type": 0,
+						"hardness": 0.95,
+						"hardness_mod_depth": 0.0,
+						"color": 0.5,
+						"color_mod_depth": 0.0,
+						"noise": 0.1,
+						"length": 0.1,
+						"density": 50.0,
+						"density_mod_depth": 0.0,
+						"velocity_amount": 0.9,
+						"exciter_level": 1.0,
+						"bow_pressure": 0.5,
+						"bow_pressure_mod_depth": 0.0,
+						"bow_speed": 0.5,
+						"bow_speed_mod_depth": 0.0
 					},
 					"ADSR_Wah": {
 						"attack_ms": 2.0,
@@ -124,16 +164,8 @@
 						"gain": 0.0,
 						"mix": 1.0
 					},
-					"ADSR_Amp": {
-						"attack_ms": 1.0,
-						"decay_ms": 160.0,
-						"sustain_lvl": 0.0,
-						"release_ms": 70.0,
-						"amplitude": 1.0,
-						"output_scale": 1.0
-					},
 					"Gain_Trim": {
-						"gain": 1.455
+						"gain": 0.185
 					},
 					"Reverb_Spring": {
 						"type": 4,
@@ -176,12 +208,13 @@
 		"kind": "patch",
 		"name": "Wah Clav",
 		"author": "Ilario De Angelis",
-		"description": "A narrow pulse, plucked like a clavinet, through a band pass that each key sweeps open and shut: a wah pedal stepped on every note. Quack sweeps wide and rings; Muted is short and choked.",
+		"description": "A clavinet through a wah: a short string struck hard near its end by a rubber tip (the Resonator), damped the moment the key comes up, through a band pass that each key sweeps open and shut. Quack sweeps wide and rings; Muted is choked by the damper, as a palm on the strings.",
 		"category": "Keys",
 		"tags": [
 			"Bright",
 			"Poly",
 			"Velocity",
+			"Physical",
 			"Funk"
 		],
 		"created": "2026-12-01T00:00:00Z",
@@ -198,45 +231,54 @@
 			"position_x": 96.0,
 			"position_y": 816.0
 		},
-		"Oscillator_Pulse": {
-			"type": "NodeOscillator",
+		"Resonator_Clav": {
+			"type": "NodeResonator",
 			"params": {
-				"waveform": 1,
-				"transpose": 0.0,
-				"detune": 0.0,
-				"frequency": 440.0,
-				"retrig": true,
-				"shape": 0.7
-			},
-			"position_x": 528.0,
-			"position_y": 432.0
-		},
-		"Oscillator_Edge": {
-			"type": "NodeOscillator",
-			"params": {
-				"waveform": 2,
-				"transpose": 0.0,
+				"body_type": 0,
+				"tune": 0.0,
+				"tune_mod_depth": 0.0,
+				"decay": 1.2,
+				"decay_mod_depth": 0.0,
+				"material": 0.4,
+				"material_mod_depth": 0.0,
+				"position": 0.06,
+				"position_mod_depth": 0.0,
+				"inharmonicity": 0.0,
+				"inharmonicity_mod_depth": 0.0,
+				"brightness": 0.4,
+				"listen": 0.95,
+				"listen_mod_depth": 0.0,
+				"width": 0.3,
+				"release": 0.06,
+				"modes": 32,
+				"plate_ratio": 1.5,
+				"stereo": 0,
+				"courses": 1,
 				"detune": 4.0,
-				"frequency": 440.0,
-				"retrig": true
+				"tension": 0.0,
+				"rattle": 0.0,
+				"drive": 0.0,
+				"track": 0,
+				"frequency": 220.0,
+				"frequency_mod_depth": 0.0,
+				"level": 1.0,
+				"exciter_type": 0,
+				"hardness": 0.95,
+				"hardness_mod_depth": 0.0,
+				"color": 0.5,
+				"color_mod_depth": 0.0,
+				"noise": 0.1,
+				"length": 0.1,
+				"density": 50.0,
+				"density_mod_depth": 0.0,
+				"velocity_amount": 0.9,
+				"exciter_level": 1.0,
+				"bow_pressure": 0.5,
+				"bow_pressure_mod_depth": 0.0,
+				"bow_speed": 0.5,
+				"bow_speed_mod_depth": 0.0
 			},
 			"position_x": 528.0,
-			"position_y": 816.0
-		},
-		"Gain_Pulse": {
-			"type": "NodeGain",
-			"params": {
-				"gain": 0.5
-			},
-			"position_x": 960.0,
-			"position_y": 432.0
-		},
-		"Gain_Edge": {
-			"type": "NodeGain",
-			"params": {
-				"gain": 0.25
-			},
-			"position_x": 960.0,
 			"position_y": 816.0
 		},
 		"ADSR_Wah": {
@@ -263,29 +305,16 @@
 				"gain": 0.0,
 				"mix": 1.0
 			},
-			"position_x": 1392.0,
-			"position_y": 432.0
-		},
-		"ADSR_Amp": {
-			"type": "NodeADSR",
-			"params": {
-				"attack_ms": 1.0,
-				"decay_ms": 520.0,
-				"sustain_lvl": 0.25,
-				"release_ms": 70.0,
-				"amplitude": 1.0,
-				"output_scale": 1.0
-			},
-			"position_x": 1824.0,
-			"position_y": 432.0
+			"position_x": 960.0,
+			"position_y": 816.0
 		},
 		"Gain_Trim": {
 			"type": "NodeGain",
 			"params": {
-				"gain": 0.439
+				"gain": 0.112
 			},
-			"position_x": 2256.0,
-			"position_y": 432.0
+			"position_x": 1392.0,
+			"position_y": 816.0
 		},
 		"Reverb_Spring": {
 			"type": "NodeReverb",
@@ -298,30 +327,36 @@
 				"motion": 0.2,
 				"mix": 0.12
 			},
-			"position_x": 2688.0,
-			"position_y": 432.0
+			"position_x": 1824.0,
+			"position_y": 816.0
 		},
 		"Output_Main": {
 			"type": "NodeOutput",
 			"params": {
 				"volume": 1.0
 			},
-			"position_x": 3120.0,
-			"position_y": 432.0
+			"position_x": 2256.0,
+			"position_y": 816.0
 		}
 	},
 	"connections": [
 		{
 			"from_node": "MIDIIn_Keys",
 			"from_port": 5,
-			"to_node": "Oscillator_Pulse",
-			"to_port": 0
+			"to_node": "Resonator_Clav",
+			"to_port": 2
 		},
 		{
 			"from_node": "MIDIIn_Keys",
 			"from_port": 5,
-			"to_node": "Oscillator_Edge",
-			"to_port": 0
+			"to_node": "Resonator_Clav",
+			"to_port": 5
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Resonator_Clav",
+			"to_port": 4
 		},
 		{
 			"from_node": "MIDIIn_Keys",
@@ -330,43 +365,13 @@
 			"to_port": 1
 		},
 		{
-			"from_node": "MIDIIn_Keys",
-			"from_port": 5,
-			"to_node": "ADSR_Amp",
-			"to_port": 1
-		},
-		{
-			"from_node": "Oscillator_Pulse",
-			"from_port": 0,
-			"to_node": "Gain_Pulse",
-			"to_port": 0
-		},
-		{
-			"from_node": "Gain_Pulse",
-			"from_port": 0,
-			"to_node": "Filter_Wah",
-			"to_port": 0
-		},
-		{
-			"from_node": "Oscillator_Edge",
-			"from_port": 0,
-			"to_node": "Gain_Edge",
-			"to_port": 0
-		},
-		{
-			"from_node": "Gain_Edge",
-			"from_port": 0,
+			"from_node": "Resonator_Clav",
+			"from_port": 1,
 			"to_node": "Filter_Wah",
 			"to_port": 0
 		},
 		{
 			"from_node": "Filter_Wah",
-			"from_port": 0,
-			"to_node": "ADSR_Amp",
-			"to_port": 0
-		},
-		{
-			"from_node": "ADSR_Amp",
 			"from_port": 0,
 			"to_node": "Gain_Trim",
 			"to_port": 0

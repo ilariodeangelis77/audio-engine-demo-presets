@@ -29,6 +29,9 @@
 						"frequency": 440.0,
 						"retrig": true
 					},
+					"Noise_Pop": {
+						"color": 0.8
+					},
 					"Gain_Square": {
 						"gain": 0.5
 					},
@@ -51,6 +54,26 @@
 						"amplitude": 1.0,
 						"output_scale": 1.0
 					},
+					"Filter_Pop": {
+						"mode": 1,
+						"cutoff": 2500.0,
+						"resonance": 1.2,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Pop": {
+						"attack_ms": 0.3,
+						"decay_ms": 18.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 8.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Pop": {
+						"gain": 0.35
+					},
 					"Filter_Squelch": {
 						"mode": 0,
 						"cutoff": 300.0,
@@ -69,7 +92,7 @@
 						"output_scale": 1.0
 					},
 					"Gain_Trim": {
-						"gain": 0.141
+						"gain": 0.139
 					},
 					"Output_Main": {
 						"volume": 1.0
@@ -100,6 +123,9 @@
 						"frequency": 440.0,
 						"retrig": true
 					},
+					"Noise_Pop": {
+						"color": 0.8
+					},
 					"Gain_Square": {
 						"gain": 0.5
 					},
@@ -122,6 +148,26 @@
 						"amplitude": 1.0,
 						"output_scale": 1.0
 					},
+					"Filter_Pop": {
+						"mode": 1,
+						"cutoff": 2500.0,
+						"resonance": 1.2,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Pop": {
+						"attack_ms": 0.3,
+						"decay_ms": 18.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 8.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Pop": {
+						"gain": 0.12
+					},
 					"Filter_Squelch": {
 						"mode": 0,
 						"cutoff": 300.0,
@@ -140,7 +186,7 @@
 						"output_scale": 1.0
 					},
 					"Gain_Trim": {
-						"gain": 0.077
+						"gain": 0.083
 					},
 					"Output_Main": {
 						"volume": 1.0
@@ -174,7 +220,7 @@
 		"kind": "patch",
 		"name": "Rubber Band Bass",
 		"author": "Ilario De Angelis",
-		"description": "An elastic funk bass: every note snaps down from above, as if the string were stretched and let go, through a squelchy low pass. Snap is short and tight; Stretch bends further and lets the filter talk.",
+		"description": "An elastic funk bass: every note snaps down from above, as if the string were stretched and let go, through a squelchy low pass, with a slapped pop on top that the velocity brings out. Snap is short and tight with a sharp pop; Stretch bends further and lets the filter talk.",
 		"category": "Bass",
 		"tags": [
 			"Bright",
@@ -221,6 +267,14 @@
 			"position_x": 528.0,
 			"position_y": 816.0
 		},
+		"Noise_Pop": {
+			"type": "NodeNoise",
+			"params": {
+				"color": 0.8
+			},
+			"position_x": 528.0,
+			"position_y": 1584.0
+		},
 		"Gain_Square": {
 			"type": "NodeGain",
 			"params": {
@@ -263,6 +317,41 @@
 			"position_x": 960.0,
 			"position_y": 1200.0
 		},
+		"Filter_Pop": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 1,
+				"cutoff": 2500.0,
+				"resonance": 1.2,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 960.0,
+			"position_y": 1584.0
+		},
+		"ADSR_Pop": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 0.3,
+				"decay_ms": 18.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 8.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 1584.0
+		},
+		"Gain_Pop": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.35
+			},
+			"position_x": 1824.0,
+			"position_y": 1584.0
+		},
 		"Filter_Squelch": {
 			"type": "NodeFilter",
 			"params": {
@@ -293,7 +382,7 @@
 		"Gain_Trim": {
 			"type": "NodeGain",
 			"params": {
-				"gain": 0.141
+				"gain": 0.139
 			},
 			"position_x": 2256.0,
 			"position_y": 432.0
@@ -330,6 +419,12 @@
 			"from_node": "MIDIIn_Keys",
 			"from_port": 5,
 			"to_node": "ADSR_Filter",
+			"to_port": 1
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Pop",
 			"to_port": 1
 		},
 		{
@@ -378,6 +473,30 @@
 			"from_node": "Gain_Trim",
 			"from_port": 0,
 			"to_node": "Output_Main",
+			"to_port": 0
+		},
+		{
+			"from_node": "Noise_Pop",
+			"from_port": 0,
+			"to_node": "Filter_Pop",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Pop",
+			"from_port": 0,
+			"to_node": "ADSR_Pop",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Pop",
+			"from_port": 0,
+			"to_node": "Gain_Pop",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Pop",
+			"from_port": 0,
+			"to_node": "Gain_Trim",
 			"to_port": 0
 		}
 	],
@@ -511,6 +630,40 @@
 			"scale_port": 0,
 			"ui_color": "#ff9a6a",
 			"label": "velocity opens the filter",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 5,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "MIDIIn_Keys",
+			"source_port": 2,
+			"target_node": "Gain_Pop",
+			"target_port": 1,
+			"depth": 0.5,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 0.5,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#6ad6b0",
+			"label": "velocity slaps",
 			"selected": false,
 			"voice_mode": "auto",
 			"source_voice_scope": "auto",

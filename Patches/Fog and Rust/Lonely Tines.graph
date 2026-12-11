@@ -1,0 +1,486 @@
+{
+	"version": 1,
+	"max_voices": 8,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"snapshots": {
+		"format": 1,
+		"list": [
+			{
+				"id": 1,
+				"name": "Night",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Resonator_Tine": {
+						"body_type": 5,
+						"tune": 0.0,
+						"tune_mod_depth": 0.0,
+						"decay": 3.5,
+						"decay_mod_depth": 0.0,
+						"material": 0.5,
+						"material_mod_depth": 0.0,
+						"position": 0.25,
+						"position_mod_depth": 0.0,
+						"inharmonicity": 0.0,
+						"inharmonicity_mod_depth": 0.0,
+						"brightness": 0.0,
+						"listen": 0.7,
+						"listen_mod_depth": 0.0,
+						"width": 0.3,
+						"release": 0.2,
+						"modes": 32,
+						"plate_ratio": 1.5,
+						"stereo": 0,
+						"courses": 1,
+						"detune": 4.0,
+						"tension": 0.04,
+						"rattle": 0.0,
+						"drive": 0.0,
+						"track": 0,
+						"frequency": 220.0,
+						"frequency_mod_depth": 0.0,
+						"level": 1.0,
+						"exciter_type": 0,
+						"hardness": 0.45,
+						"hardness_mod_depth": 0.0,
+						"color": 0.5,
+						"color_mod_depth": 0.0,
+						"noise": 0.02,
+						"length": 0.1,
+						"density": 50.0,
+						"density_mod_depth": 0.0,
+						"velocity_amount": 0.85,
+						"exciter_level": 1.0,
+						"bow_pressure": 0.5,
+						"bow_pressure_mod_depth": 0.0,
+						"bow_speed": 0.5,
+						"bow_speed_mod_depth": 0.0
+					},
+					"Filter_Dark": {
+						"mode": 0,
+						"cutoff": 2200.0,
+						"resonance": 0.8,
+						"slope": 0,
+						"drive": 0.15,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"LFO_Tremolo": {
+						"frequency": 3.5,
+						"waveform": 0,
+						"polarity": 1,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 1.0
+					},
+					"Gain_Tremolo": {
+						"gain": 1.0
+					},
+					"Chorus_Tape": {
+						"rate_hz": 0.35,
+						"depth_ms": 4.0,
+						"delay_ms": 12.0,
+						"mix": 0.35,
+						"feedback": 0.0
+					},
+					"Reverb_Room": {
+						"type": 1,
+						"size": 0.45,
+						"decay": 0.45,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.2
+					},
+					"Gain_Trim": {
+						"gain": 0.522
+					},
+					"Output_Main": {
+						"volume": 1.0
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 2,
+				"name": "Waking",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Resonator_Tine": {
+						"body_type": 5,
+						"tune": 0.0,
+						"tune_mod_depth": 0.0,
+						"decay": 3.5,
+						"decay_mod_depth": 0.0,
+						"material": 0.5,
+						"material_mod_depth": 0.0,
+						"position": 0.25,
+						"position_mod_depth": 0.0,
+						"inharmonicity": 0.0,
+						"inharmonicity_mod_depth": 0.0,
+						"brightness": 0.0,
+						"listen": 0.7,
+						"listen_mod_depth": 0.0,
+						"width": 0.3,
+						"release": 0.2,
+						"modes": 32,
+						"plate_ratio": 1.5,
+						"stereo": 0,
+						"courses": 1,
+						"detune": 4.0,
+						"tension": 0.04,
+						"rattle": 0.0,
+						"drive": 0.0,
+						"track": 0,
+						"frequency": 220.0,
+						"frequency_mod_depth": 0.0,
+						"level": 1.0,
+						"exciter_type": 0,
+						"hardness": 0.75,
+						"hardness_mod_depth": 0.0,
+						"color": 0.5,
+						"color_mod_depth": 0.0,
+						"noise": 0.02,
+						"length": 0.1,
+						"density": 50.0,
+						"density_mod_depth": 0.0,
+						"velocity_amount": 0.85,
+						"exciter_level": 1.0,
+						"bow_pressure": 0.5,
+						"bow_pressure_mod_depth": 0.0,
+						"bow_speed": 0.5,
+						"bow_speed_mod_depth": 0.0
+					},
+					"Filter_Dark": {
+						"mode": 0,
+						"cutoff": 4200.0,
+						"resonance": 0.8,
+						"slope": 0,
+						"drive": 0.45,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"LFO_Tremolo": {
+						"frequency": 6.5,
+						"waveform": 0,
+						"polarity": 1,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 1.0
+					},
+					"Gain_Tremolo": {
+						"gain": 1.0
+					},
+					"Chorus_Tape": {
+						"rate_hz": 0.35,
+						"depth_ms": 4.0,
+						"delay_ms": 12.0,
+						"mix": 0.35,
+						"feedback": 0.0
+					},
+					"Reverb_Room": {
+						"type": 1,
+						"size": 0.45,
+						"decay": 0.45,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.2
+					},
+					"Gain_Trim": {
+						"gain": 0.253
+					},
+					"Output_Main": {
+						"volume": 1.0
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			}
+		],
+		"excluded": [],
+		"last_id": 2,
+		"morph": {
+			"mode": "ab",
+			"a": 1,
+			"b": 2,
+			"position": 0.0,
+			"corners": [
+				1,
+				2,
+				0,
+				0
+			],
+			"x": 0.0,
+			"y": 0.0,
+			"driver": null
+		}
+	},
+	"preset": {
+		"format": 1,
+		"id": "d833b315-9a85-5ac3-9384-ceafe90cf8eb",
+		"kind": "patch",
+		"name": "Lonely Tines",
+		"author": "Ilario De Angelis",
+		"description": "The sad trip-hop side of the score: an electric piano (the Resonator's Tine struck by a soft mallet) with a slow tremolo, worn tape wobble and a dark low pass, in a small room late at night. Night is soft and slow; Waking strikes harder and the tremolo hurries.",
+		"category": "Keys",
+		"tags": [
+			"Warm",
+			"Poly",
+			"Velocity",
+			"Physical",
+			"Horror"
+		],
+		"created": "2026-12-01T00:00:00Z",
+		"modified": "2026-12-01T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"MIDIIn_Keys": {
+			"type": "NodeMIDIIn",
+			"params": {
+				"bend_range": 2.0
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"Resonator_Tine": {
+			"type": "NodeResonator",
+			"params": {
+				"body_type": 5,
+				"tune": 0.0,
+				"tune_mod_depth": 0.0,
+				"decay": 3.5,
+				"decay_mod_depth": 0.0,
+				"material": 0.5,
+				"material_mod_depth": 0.0,
+				"position": 0.25,
+				"position_mod_depth": 0.0,
+				"inharmonicity": 0.0,
+				"inharmonicity_mod_depth": 0.0,
+				"brightness": 0.0,
+				"listen": 0.7,
+				"listen_mod_depth": 0.0,
+				"width": 0.3,
+				"release": 0.2,
+				"modes": 32,
+				"plate_ratio": 1.5,
+				"stereo": 0,
+				"courses": 1,
+				"detune": 4.0,
+				"tension": 0.04,
+				"rattle": 0.0,
+				"drive": 0.0,
+				"track": 0,
+				"frequency": 220.0,
+				"frequency_mod_depth": 0.0,
+				"level": 1.0,
+				"exciter_type": 0,
+				"hardness": 0.45,
+				"hardness_mod_depth": 0.0,
+				"color": 0.5,
+				"color_mod_depth": 0.0,
+				"noise": 0.02,
+				"length": 0.1,
+				"density": 50.0,
+				"density_mod_depth": 0.0,
+				"velocity_amount": 0.85,
+				"exciter_level": 1.0,
+				"bow_pressure": 0.5,
+				"bow_pressure_mod_depth": 0.0,
+				"bow_speed": 0.5,
+				"bow_speed_mod_depth": 0.0
+			},
+			"position_x": 528.0,
+			"position_y": 816.0
+		},
+		"Filter_Dark": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 0,
+				"cutoff": 2200.0,
+				"resonance": 0.8,
+				"slope": 0,
+				"drive": 0.15,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 960.0,
+			"position_y": 816.0
+		},
+		"LFO_Tremolo": {
+			"type": "NodeLFO",
+			"params": {
+				"frequency": 3.5,
+				"waveform": 0,
+				"polarity": 1,
+				"range_mode": 0,
+				"mode": 0,
+				"rate_mode": 0,
+				"trigger_mode": 0,
+				"phase_offset": 0.0,
+				"output_scale": 1.0,
+				"sync_division_beats": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 1200.0
+		},
+		"Gain_Tremolo": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 816.0
+		},
+		"Chorus_Tape": {
+			"type": "NodeChorus",
+			"params": {
+				"rate_hz": 0.35,
+				"depth_ms": 4.0,
+				"delay_ms": 12.0,
+				"mix": 0.35,
+				"feedback": 0.0
+			},
+			"position_x": 1824.0,
+			"position_y": 816.0
+		},
+		"Reverb_Room": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 1,
+				"size": 0.45,
+				"decay": 0.45,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.2
+			},
+			"position_x": 2256.0,
+			"position_y": 816.0
+		},
+		"Gain_Trim": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.522
+			},
+			"position_x": 2688.0,
+			"position_y": 816.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 1.0
+			},
+			"position_x": 3120.0,
+			"position_y": 816.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Resonator_Tine",
+			"to_port": 2
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Resonator_Tine",
+			"to_port": 5
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Resonator_Tine",
+			"to_port": 4
+		},
+		{
+			"from_node": "Resonator_Tine",
+			"from_port": 1,
+			"to_node": "Filter_Dark",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Dark",
+			"from_port": 0,
+			"to_node": "Gain_Tremolo",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Tremolo",
+			"from_port": 0,
+			"to_node": "Chorus_Tape",
+			"to_port": 0
+		},
+		{
+			"from_node": "Chorus_Tape",
+			"from_port": 0,
+			"to_node": "Reverb_Room",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Room",
+			"from_port": 0,
+			"to_node": "Gain_Trim",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Trim",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Tremolo",
+			"source_port": 0,
+			"target_node": "Gain_Tremolo",
+			"target_port": 1,
+			"depth": -0.35,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -0.35,
+			"max_value": 0.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "tremolo",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}

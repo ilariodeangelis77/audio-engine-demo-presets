@@ -43,6 +43,13 @@
 						"retrig": true,
 						"shape": 0.5
 					},
+					"Oscillator_Click": {
+						"waveform": 0,
+						"transpose": 19.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
 					"Gain_Foot": {
 						"gain": 0.35
 					},
@@ -54,6 +61,17 @@
 					},
 					"Gain_Buzz": {
 						"gain": 0.06
+					},
+					"ADSR_Click": {
+						"attack_ms": 0.5,
+						"decay_ms": 250.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 30.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Click": {
+						"gain": 0.3
 					},
 					"Filter_Drive": {
 						"mode": 0,
@@ -89,7 +107,7 @@
 						"mix": 0.14
 					},
 					"Gain_Trim": {
-						"gain": 0.311
+						"gain": 0.304
 					},
 					"Output_Main": {
 						"volume": 1.0
@@ -134,6 +152,13 @@
 						"retrig": true,
 						"shape": 0.5
 					},
+					"Oscillator_Click": {
+						"waveform": 0,
+						"transpose": 19.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
 					"Gain_Foot": {
 						"gain": 0.35
 					},
@@ -145,6 +170,17 @@
 					},
 					"Gain_Buzz": {
 						"gain": 0.14
+					},
+					"ADSR_Click": {
+						"attack_ms": 0.5,
+						"decay_ms": 250.0,
+						"sustain_lvl": 0.0,
+						"release_ms": 30.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Click": {
+						"gain": 0.22
 					},
 					"Filter_Drive": {
 						"mode": 0,
@@ -214,7 +250,7 @@
 		"kind": "patch",
 		"name": "Grind Organ",
 		"author": "Ilario De Angelis",
-		"description": "A big-beat organ: three drawbars (the note, its octave and the twelfth above), a buzzy sub and a fast rotor. Clean is round; Overdrive pushes it into the filter's drive.",
+		"description": "A big-beat organ: three drawbars (the note, its octave and the twelfth above), a percussive click of the third harmonic on every key, a buzzy sub and a fast rotor. Clean is round; Overdrive pushes it into the filter's drive.",
 		"category": "Keys",
 		"tags": [
 			"Dirty",
@@ -285,6 +321,18 @@
 			"position_x": 528.0,
 			"position_y": 1200.0
 		},
+		"Oscillator_Click": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": 19.0,
+				"detune": 0.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 1584.0
+		},
 		"Gain_Foot": {
 			"type": "NodeGain",
 			"params": {
@@ -317,6 +365,27 @@
 			"position_x": 960.0,
 			"position_y": 1200.0
 		},
+		"ADSR_Click": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 0.5,
+				"decay_ms": 250.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 30.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 960.0,
+			"position_y": 1584.0
+		},
+		"Gain_Click": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.3
+			},
+			"position_x": 1392.0,
+			"position_y": 1584.0
+		},
 		"Filter_Drive": {
 			"type": "NodeFilter",
 			"params": {
@@ -328,7 +397,7 @@
 				"gain": 0.0,
 				"mix": 1.0
 			},
-			"position_x": 1392.0,
+			"position_x": 1824.0,
 			"position_y": 432.0
 		},
 		"ADSR_Amp": {
@@ -341,7 +410,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 1824.0,
+			"position_x": 2256.0,
 			"position_y": 432.0
 		},
 		"Chorus_Rotor": {
@@ -353,7 +422,7 @@
 				"mix": 0.45,
 				"feedback": 0.1
 			},
-			"position_x": 2256.0,
+			"position_x": 2688.0,
 			"position_y": 432.0
 		},
 		"Reverb_Room": {
@@ -367,15 +436,15 @@
 				"motion": 0.2,
 				"mix": 0.14
 			},
-			"position_x": 2688.0,
+			"position_x": 3120.0,
 			"position_y": 432.0
 		},
 		"Gain_Trim": {
 			"type": "NodeGain",
 			"params": {
-				"gain": 0.311
+				"gain": 0.304
 			},
-			"position_x": 3120.0,
+			"position_x": 3552.0,
 			"position_y": 432.0
 		},
 		"Output_Main": {
@@ -383,7 +452,7 @@
 			"params": {
 				"volume": 1.0
 			},
-			"position_x": 3552.0,
+			"position_x": 3984.0,
 			"position_y": 432.0
 		}
 	},
@@ -411,6 +480,18 @@
 			"from_port": 5,
 			"to_node": "Oscillator_Buzz",
 			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Click",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Click",
+			"to_port": 1
 		},
 		{
 			"from_node": "MIDIIn_Keys",
@@ -462,6 +543,24 @@
 		},
 		{
 			"from_node": "Gain_Buzz",
+			"from_port": 0,
+			"to_node": "Filter_Drive",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Click",
+			"from_port": 0,
+			"to_node": "ADSR_Click",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Click",
+			"from_port": 0,
+			"to_node": "Gain_Click",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Click",
 			"from_port": 0,
 			"to_node": "Filter_Drive",
 			"to_port": 0
