@@ -1,0 +1,472 @@
+{
+	"version": 1,
+	"max_voices": 8,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"snapshots": {
+		"format": 1,
+		"list": [
+			{
+				"id": 1,
+				"name": "Forward",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Resonator_Tines": {
+						"body_type": 5,
+						"tune": 0.0,
+						"tune_mod_depth": 0.0,
+						"decay": 2.2,
+						"decay_mod_depth": 0.0,
+						"material": 0.35,
+						"material_mod_depth": 0.0,
+						"position": 0.2,
+						"position_mod_depth": 0.0,
+						"inharmonicity": 0.0,
+						"inharmonicity_mod_depth": 0.0,
+						"brightness": 0.0,
+						"listen": 0.7,
+						"listen_mod_depth": 0.0,
+						"width": 0.4,
+						"release": 0.8,
+						"modes": 32,
+						"plate_ratio": 1.5,
+						"stereo": 0,
+						"courses": 1,
+						"detune": 4.0,
+						"tension": 0.03,
+						"rattle": 0.0,
+						"drive": 0.0,
+						"track": 0,
+						"frequency": 220.0,
+						"frequency_mod_depth": 0.0,
+						"level": 1.0,
+						"exciter_type": 1,
+						"hardness": 0.5,
+						"hardness_mod_depth": 0.0,
+						"color": 0.5,
+						"color_mod_depth": 0.0,
+						"noise": 0.05,
+						"length": 0.1,
+						"density": 50.0,
+						"density_mod_depth": 0.0,
+						"velocity_amount": 0.7,
+						"exciter_level": 1.0,
+						"bow_pressure": 0.5,
+						"bow_pressure_mod_depth": 0.0,
+						"bow_speed": 0.5,
+						"bow_speed_mod_depth": 0.0
+					},
+					"Filter_Box": {
+						"mode": 4,
+						"cutoff": 520.0,
+						"resonance": 1.0,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 3.0,
+						"mix": 1.0
+					},
+					"Gain_Dry": {
+						"gain": 1.0
+					},
+					"LiveBuffer_Rewind": {
+						"length": 3000.0,
+						"record": 1.0,
+						"feedback": 0.0,
+						"freeze": 0.0,
+						"monitor": 0.0
+					},
+					"ReverseBuffer_Back": {
+						"lookback": 700.0,
+						"window": 700.0,
+						"rate": 1.0,
+						"crossfade": 0.7,
+						"offset": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Ghost": {
+						"gain": 0.35
+					},
+					"Reverb_Hall": {
+						"type": 2,
+						"size": 0.7,
+						"decay": 0.65,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.25
+					},
+					"Gain_Trim": {
+						"gain": 0.179
+					},
+					"Output_Main": {
+						"volume": 1.0
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 2,
+				"name": "Rewind",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Resonator_Tines": {
+						"body_type": 5,
+						"tune": 0.0,
+						"tune_mod_depth": 0.0,
+						"decay": 2.2,
+						"decay_mod_depth": 0.0,
+						"material": 0.35,
+						"material_mod_depth": 0.0,
+						"position": 0.2,
+						"position_mod_depth": 0.0,
+						"inharmonicity": 0.0,
+						"inharmonicity_mod_depth": 0.0,
+						"brightness": 0.0,
+						"listen": 0.7,
+						"listen_mod_depth": 0.0,
+						"width": 0.4,
+						"release": 0.8,
+						"modes": 32,
+						"plate_ratio": 1.5,
+						"stereo": 0,
+						"courses": 1,
+						"detune": 4.0,
+						"tension": 0.03,
+						"rattle": 0.0,
+						"drive": 0.0,
+						"track": 0,
+						"frequency": 220.0,
+						"frequency_mod_depth": 0.0,
+						"level": 1.0,
+						"exciter_type": 1,
+						"hardness": 0.5,
+						"hardness_mod_depth": 0.0,
+						"color": 0.5,
+						"color_mod_depth": 0.0,
+						"noise": 0.05,
+						"length": 0.1,
+						"density": 50.0,
+						"density_mod_depth": 0.0,
+						"velocity_amount": 0.7,
+						"exciter_level": 1.0,
+						"bow_pressure": 0.5,
+						"bow_pressure_mod_depth": 0.0,
+						"bow_speed": 0.5,
+						"bow_speed_mod_depth": 0.0
+					},
+					"Filter_Box": {
+						"mode": 4,
+						"cutoff": 520.0,
+						"resonance": 1.0,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 3.0,
+						"mix": 1.0
+					},
+					"Gain_Dry": {
+						"gain": 0.25
+					},
+					"LiveBuffer_Rewind": {
+						"length": 3000.0,
+						"record": 1.0,
+						"feedback": 0.0,
+						"freeze": 0.0,
+						"monitor": 0.0
+					},
+					"ReverseBuffer_Back": {
+						"lookback": 700.0,
+						"window": 700.0,
+						"rate": 1.0,
+						"crossfade": 0.7,
+						"offset": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Ghost": {
+						"gain": 1.0
+					},
+					"Reverb_Hall": {
+						"type": 2,
+						"size": 0.7,
+						"decay": 0.65,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.4
+					},
+					"Gain_Trim": {
+						"gain": 0.351
+					},
+					"Output_Main": {
+						"volume": 1.0
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			}
+		],
+		"excluded": [],
+		"last_id": 2,
+		"morph": {
+			"mode": "ab",
+			"a": 1,
+			"b": 2,
+			"position": 0.0,
+			"corners": [
+				1,
+				2,
+				0,
+				0
+			],
+			"x": 0.0,
+			"y": 0.0,
+			"driver": null
+		}
+	},
+	"preset": {
+		"format": 1,
+		"id": "26b2de71-4e59-5414-abc3-9e95c71865ae",
+		"kind": "patch",
+		"name": "Kalimba Rewind",
+		"author": "Ilario De Angelis",
+		"description": "A kalimba's metal tines plucked by the thumbs (the Resonator's Tine body with the Pluck) over a small wooden box, recorded as it plays while a Reverse buffer reads the last moments back to front, so every note also swells up into itself: the reversed swell botanica leans on. Forward is the kalimba with a faint backwards ghost; Rewind lets the swells take over.",
+		"category": "Bell & Mallet",
+		"tags": [
+			"Warm",
+			"Evolving",
+			"Poly",
+			"Velocity",
+			"Physical",
+			"Petalcore"
+		],
+		"created": "2026-12-01T00:00:00Z",
+		"modified": "2026-12-01T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"MIDIIn_Keys": {
+			"type": "NodeMIDIIn",
+			"params": {
+				"bend_range": 2.0
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"Resonator_Tines": {
+			"type": "NodeResonator",
+			"params": {
+				"body_type": 5,
+				"tune": 0.0,
+				"tune_mod_depth": 0.0,
+				"decay": 2.2,
+				"decay_mod_depth": 0.0,
+				"material": 0.35,
+				"material_mod_depth": 0.0,
+				"position": 0.2,
+				"position_mod_depth": 0.0,
+				"inharmonicity": 0.0,
+				"inharmonicity_mod_depth": 0.0,
+				"brightness": 0.0,
+				"listen": 0.7,
+				"listen_mod_depth": 0.0,
+				"width": 0.4,
+				"release": 0.8,
+				"modes": 32,
+				"plate_ratio": 1.5,
+				"stereo": 0,
+				"courses": 1,
+				"detune": 4.0,
+				"tension": 0.03,
+				"rattle": 0.0,
+				"drive": 0.0,
+				"track": 0,
+				"frequency": 220.0,
+				"frequency_mod_depth": 0.0,
+				"level": 1.0,
+				"exciter_type": 1,
+				"hardness": 0.5,
+				"hardness_mod_depth": 0.0,
+				"color": 0.5,
+				"color_mod_depth": 0.0,
+				"noise": 0.05,
+				"length": 0.1,
+				"density": 50.0,
+				"density_mod_depth": 0.0,
+				"velocity_amount": 0.7,
+				"exciter_level": 1.0,
+				"bow_pressure": 0.5,
+				"bow_pressure_mod_depth": 0.0,
+				"bow_speed": 0.5,
+				"bow_speed_mod_depth": 0.0
+			},
+			"position_x": 528.0,
+			"position_y": 816.0
+		},
+		"Filter_Box": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 4,
+				"cutoff": 520.0,
+				"resonance": 1.0,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 3.0,
+				"mix": 1.0
+			},
+			"position_x": 960.0,
+			"position_y": 816.0
+		},
+		"Gain_Dry": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 816.0
+		},
+		"LiveBuffer_Rewind": {
+			"type": "NodeLiveBuffer",
+			"params": {
+				"length": 3000.0,
+				"record": 1.0,
+				"feedback": 0.0,
+				"freeze": 0.0,
+				"monitor": 0.0
+			},
+			"position_x": 1392.0,
+			"position_y": 1200.0
+		},
+		"ReverseBuffer_Back": {
+			"type": "NodeReverseBuffer",
+			"params": {
+				"lookback": 700.0,
+				"window": 700.0,
+				"rate": 1.0,
+				"crossfade": 0.7,
+				"offset": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 1200.0
+		},
+		"Gain_Ghost": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.35
+			},
+			"position_x": 2256.0,
+			"position_y": 1200.0
+		},
+		"Reverb_Hall": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 2,
+				"size": 0.7,
+				"decay": 0.65,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.25
+			},
+			"position_x": 2688.0,
+			"position_y": 816.0
+		},
+		"Gain_Trim": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.179
+			},
+			"position_x": 3120.0,
+			"position_y": 816.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 1.0
+			},
+			"position_x": 3552.0,
+			"position_y": 816.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Resonator_Tines",
+			"to_port": 2
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Resonator_Tines",
+			"to_port": 5
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Resonator_Tines",
+			"to_port": 4
+		},
+		{
+			"from_node": "Resonator_Tines",
+			"from_port": 1,
+			"to_node": "Filter_Box",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Box",
+			"from_port": 0,
+			"to_node": "Gain_Dry",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Dry",
+			"from_port": 0,
+			"to_node": "Reverb_Hall",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Hall",
+			"from_port": 0,
+			"to_node": "Gain_Trim",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Trim",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Box",
+			"from_port": 0,
+			"to_node": "LiveBuffer_Rewind",
+			"to_port": 0
+		},
+		{
+			"from_node": "LiveBuffer_Rewind",
+			"from_port": 0,
+			"to_node": "ReverseBuffer_Back",
+			"to_port": 0
+		},
+		{
+			"from_node": "ReverseBuffer_Back",
+			"from_port": 0,
+			"to_node": "Gain_Ghost",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Ghost",
+			"from_port": 0,
+			"to_node": "Reverb_Hall",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": []
+}

@@ -1,0 +1,865 @@
+{
+	"version": 1,
+	"max_voices": 6,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"snapshots": {
+		"format": 1,
+		"list": [
+			{
+				"id": 1,
+				"name": "Choir",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Oscillator_Voice": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -5.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Second": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 5.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Noise_Breath": {
+						"color": 0.4
+					},
+					"Gain_Voice": {
+						"gain": 0.35
+					},
+					"Gain_Second": {
+						"gain": 0.35
+					},
+					"Gain_Breath": {
+						"gain": 0.05
+					},
+					"LFO_Vibrato": {
+						"frequency": 5.5,
+						"waveform": 0,
+						"polarity": 0,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 1.0
+					},
+					"Filter_F1": {
+						"mode": 2,
+						"cutoff": 730.0,
+						"resonance": 6.0,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Filter_F2": {
+						"mode": 2,
+						"cutoff": 1090.0,
+						"resonance": 8.0,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Filter_F3": {
+						"mode": 2,
+						"cutoff": 2440.0,
+						"resonance": 10.0,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_F3": {
+						"gain": 0.5
+					},
+					"ADSR_Amp": {
+						"attack_ms": 300.0,
+						"decay_ms": 10.0,
+						"sustain_lvl": 1.0,
+						"release_ms": 1200.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"PhaseVocoder_Fairy": {
+						"pitch": 12.0,
+						"mix": 1.0,
+						"fft_size": 1024,
+						"quality": 2,
+						"phase_lock": false
+					},
+					"Gain_Smooth": {
+						"gain": 1.0
+					},
+					"LiveBuffer_Choir": {
+						"length": 2000.0,
+						"record": 1.0,
+						"feedback": 0.0,
+						"freeze": 0.0,
+						"monitor": 0.0
+					},
+					"SpliceEchoBuffer_Stutter": {
+						"delay": 125.0,
+						"splice": 70.0,
+						"feedback": 0.0,
+						"pitch": 0.0,
+						"direction": 0.0,
+						"spread": 0.8,
+						"mix": 0.0
+					},
+					"Random_Flip": {
+						"mode": 0,
+						"rate_hz": 8.0,
+						"rate_mode": 0,
+						"sync_division_beats": 1.0,
+						"trigger_mode": 0,
+						"polarity": 1,
+						"seed": 59,
+						"seed_mode": 0,
+						"output_scale": 1.0
+					},
+					"Chorus_Choir": {
+						"rate_hz": 0.3,
+						"depth_ms": 6.0,
+						"delay_ms": 18.0,
+						"mix": 0.4,
+						"feedback": 0.0
+					},
+					"Reverb_Hall": {
+						"type": 2,
+						"size": 0.85,
+						"decay": 0.8,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.4
+					},
+					"Gain_Trim": {
+						"gain": 0.228
+					},
+					"Output_Main": {
+						"volume": 1.0
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 2,
+				"name": "Stutter",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Oscillator_Voice": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": -5.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Second": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 5.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Noise_Breath": {
+						"color": 0.4
+					},
+					"Gain_Voice": {
+						"gain": 0.35
+					},
+					"Gain_Second": {
+						"gain": 0.35
+					},
+					"Gain_Breath": {
+						"gain": 0.05
+					},
+					"LFO_Vibrato": {
+						"frequency": 5.5,
+						"waveform": 0,
+						"polarity": 0,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 1.0
+					},
+					"Filter_F1": {
+						"mode": 2,
+						"cutoff": 730.0,
+						"resonance": 6.0,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Filter_F2": {
+						"mode": 2,
+						"cutoff": 1090.0,
+						"resonance": 8.0,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Filter_F3": {
+						"mode": 2,
+						"cutoff": 2440.0,
+						"resonance": 10.0,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_F3": {
+						"gain": 0.5
+					},
+					"ADSR_Amp": {
+						"attack_ms": 300.0,
+						"decay_ms": 10.0,
+						"sustain_lvl": 1.0,
+						"release_ms": 1200.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"PhaseVocoder_Fairy": {
+						"pitch": 12.0,
+						"mix": 1.0,
+						"fft_size": 1024,
+						"quality": 2,
+						"phase_lock": false
+					},
+					"Gain_Smooth": {
+						"gain": 0.2
+					},
+					"LiveBuffer_Choir": {
+						"length": 2000.0,
+						"record": 1.0,
+						"feedback": 0.0,
+						"freeze": 0.0,
+						"monitor": 0.0
+					},
+					"SpliceEchoBuffer_Stutter": {
+						"delay": 125.0,
+						"splice": 70.0,
+						"feedback": 0.0,
+						"pitch": 0.0,
+						"direction": 0.0,
+						"spread": 0.8,
+						"mix": 1.0
+					},
+					"Random_Flip": {
+						"mode": 0,
+						"rate_hz": 8.0,
+						"rate_mode": 0,
+						"sync_division_beats": 1.0,
+						"trigger_mode": 0,
+						"polarity": 1,
+						"seed": 59,
+						"seed_mode": 0,
+						"output_scale": 1.0
+					},
+					"Chorus_Choir": {
+						"rate_hz": 0.3,
+						"depth_ms": 6.0,
+						"delay_ms": 18.0,
+						"mix": 0.4,
+						"feedback": 0.0
+					},
+					"Reverb_Hall": {
+						"type": 2,
+						"size": 0.85,
+						"decay": 0.8,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.3
+					},
+					"Gain_Trim": {
+						"gain": 0.682
+					},
+					"Output_Main": {
+						"volume": 1.0
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			}
+		],
+		"excluded": [],
+		"last_id": 2,
+		"morph": {
+			"mode": "ab",
+			"a": 1,
+			"b": 2,
+			"position": 0.0,
+			"corners": [
+				1,
+				2,
+				0,
+				0
+			],
+			"x": 0.0,
+			"y": 0.0,
+			"driver": null
+		}
+	},
+	"preset": {
+		"format": 1,
+		"id": "511e4983-15c2-5e9b-b24e-10d386893330",
+		"kind": "patch",
+		"name": "Fairy Choir",
+		"author": "Ilario De Angelis",
+		"description": "A choir of very small voices: a sung \"ah\" (two saws and a breath through three vowel formants) lifted an octave by the Phase Vocoder, so the formants rise with it and the voices turn small and bright, the pitched-up vocal of botanica and hyperpop. Choir sings smoothly; Stutter chops it into glitched splices that jump back and forth.",
+		"category": "Vocal",
+		"tags": [
+			"Bright",
+			"Soft",
+			"Evolving",
+			"Poly",
+			"Petalcore"
+		],
+		"created": "2026-12-01T00:00:00Z",
+		"modified": "2026-12-01T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"MIDIIn_Keys": {
+			"type": "NodeMIDIIn",
+			"params": {
+				"bend_range": 2.0
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"Oscillator_Voice": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 0.0,
+				"detune": -5.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 48.0
+		},
+		"Oscillator_Second": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 0.0,
+				"detune": 5.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 432.0
+		},
+		"Noise_Breath": {
+			"type": "NodeNoise",
+			"params": {
+				"color": 0.4
+			},
+			"position_x": 528.0,
+			"position_y": 816.0
+		},
+		"Gain_Voice": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.35
+			},
+			"position_x": 960.0,
+			"position_y": 48.0
+		},
+		"Gain_Second": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.35
+			},
+			"position_x": 960.0,
+			"position_y": 432.0
+		},
+		"Gain_Breath": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.05
+			},
+			"position_x": 960.0,
+			"position_y": 816.0
+		},
+		"LFO_Vibrato": {
+			"type": "NodeLFO",
+			"params": {
+				"frequency": 5.5,
+				"waveform": 0,
+				"polarity": 0,
+				"range_mode": 0,
+				"mode": 0,
+				"rate_mode": 0,
+				"trigger_mode": 0,
+				"phase_offset": 0.0,
+				"output_scale": 1.0,
+				"sync_division_beats": 1.0
+			},
+			"position_x": 528.0,
+			"position_y": 1584.0
+		},
+		"Filter_F1": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 2,
+				"cutoff": 730.0,
+				"resonance": 6.0,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 48.0
+		},
+		"Filter_F2": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 2,
+				"cutoff": 1090.0,
+				"resonance": 8.0,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 432.0
+		},
+		"Filter_F3": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 2,
+				"cutoff": 2440.0,
+				"resonance": 10.0,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 816.0
+		},
+		"Gain_F3": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.5
+			},
+			"position_x": 1824.0,
+			"position_y": 816.0
+		},
+		"ADSR_Amp": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 300.0,
+				"decay_ms": 10.0,
+				"sustain_lvl": 1.0,
+				"release_ms": 1200.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 2256.0,
+			"position_y": 432.0
+		},
+		"PhaseVocoder_Fairy": {
+			"type": "NodePhaseVocoder",
+			"params": {
+				"pitch": 12.0,
+				"mix": 1.0,
+				"fft_size": 1024,
+				"quality": 2,
+				"phase_lock": false
+			},
+			"position_x": 2688.0,
+			"position_y": 432.0
+		},
+		"Gain_Smooth": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 1.0
+			},
+			"position_x": 3120.0,
+			"position_y": 432.0
+		},
+		"LiveBuffer_Choir": {
+			"type": "NodeLiveBuffer",
+			"params": {
+				"length": 2000.0,
+				"record": 1.0,
+				"feedback": 0.0,
+				"freeze": 0.0,
+				"monitor": 0.0
+			},
+			"position_x": 3120.0,
+			"position_y": 816.0
+		},
+		"SpliceEchoBuffer_Stutter": {
+			"type": "NodeSpliceEchoBuffer",
+			"params": {
+				"delay": 125.0,
+				"splice": 70.0,
+				"feedback": 0.0,
+				"pitch": 0.0,
+				"direction": 0.0,
+				"spread": 0.8,
+				"mix": 0.0
+			},
+			"position_x": 3552.0,
+			"position_y": 816.0
+		},
+		"Random_Flip": {
+			"type": "NodeRandom",
+			"params": {
+				"mode": 0,
+				"rate_hz": 8.0,
+				"rate_mode": 0,
+				"sync_division_beats": 1.0,
+				"trigger_mode": 0,
+				"polarity": 1,
+				"seed": 59,
+				"seed_mode": 0,
+				"output_scale": 1.0
+			},
+			"position_x": 3552.0,
+			"position_y": 1584.0
+		},
+		"Chorus_Choir": {
+			"type": "NodeChorus",
+			"params": {
+				"rate_hz": 0.3,
+				"depth_ms": 6.0,
+				"delay_ms": 18.0,
+				"mix": 0.4,
+				"feedback": 0.0
+			},
+			"position_x": 3984.0,
+			"position_y": 432.0
+		},
+		"Reverb_Hall": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 2,
+				"size": 0.85,
+				"decay": 0.8,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.4
+			},
+			"position_x": 4416.0,
+			"position_y": 432.0
+		},
+		"Gain_Trim": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.228
+			},
+			"position_x": 4848.0,
+			"position_y": 432.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 1.0
+			},
+			"position_x": 5280.0,
+			"position_y": 432.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Voice",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Second",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Amp",
+			"to_port": 1
+		},
+		{
+			"from_node": "Oscillator_Voice",
+			"from_port": 0,
+			"to_node": "Gain_Voice",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Voice",
+			"from_port": 0,
+			"to_node": "Filter_F1",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Voice",
+			"from_port": 0,
+			"to_node": "Filter_F2",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Voice",
+			"from_port": 0,
+			"to_node": "Filter_F3",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Second",
+			"from_port": 0,
+			"to_node": "Gain_Second",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Second",
+			"from_port": 0,
+			"to_node": "Filter_F1",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Second",
+			"from_port": 0,
+			"to_node": "Filter_F2",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Second",
+			"from_port": 0,
+			"to_node": "Filter_F3",
+			"to_port": 0
+		},
+		{
+			"from_node": "Noise_Breath",
+			"from_port": 0,
+			"to_node": "Gain_Breath",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Breath",
+			"from_port": 0,
+			"to_node": "Filter_F1",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Breath",
+			"from_port": 0,
+			"to_node": "Filter_F2",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Breath",
+			"from_port": 0,
+			"to_node": "Filter_F3",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_F1",
+			"from_port": 0,
+			"to_node": "ADSR_Amp",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_F2",
+			"from_port": 0,
+			"to_node": "ADSR_Amp",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_F3",
+			"from_port": 0,
+			"to_node": "Gain_F3",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_F3",
+			"from_port": 0,
+			"to_node": "ADSR_Amp",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Amp",
+			"from_port": 0,
+			"to_node": "PhaseVocoder_Fairy",
+			"to_port": 0
+		},
+		{
+			"from_node": "PhaseVocoder_Fairy",
+			"from_port": 0,
+			"to_node": "Gain_Smooth",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Smooth",
+			"from_port": 0,
+			"to_node": "Chorus_Choir",
+			"to_port": 0
+		},
+		{
+			"from_node": "Chorus_Choir",
+			"from_port": 0,
+			"to_node": "Reverb_Hall",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Hall",
+			"from_port": 0,
+			"to_node": "Gain_Trim",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Trim",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		},
+		{
+			"from_node": "PhaseVocoder_Fairy",
+			"from_port": 0,
+			"to_node": "LiveBuffer_Choir",
+			"to_port": 0
+		},
+		{
+			"from_node": "LiveBuffer_Choir",
+			"from_port": 0,
+			"to_node": "SpliceEchoBuffer_Stutter",
+			"to_port": 0
+		},
+		{
+			"from_node": "SpliceEchoBuffer_Stutter",
+			"from_port": 0,
+			"to_node": "Chorus_Choir",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Vibrato",
+			"source_port": 0,
+			"target_node": "Oscillator_Voice",
+			"target_port": 4,
+			"depth": 0.15,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -0.15,
+			"max_value": 0.15,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "vibrato",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 2,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Vibrato",
+			"source_port": 0,
+			"target_node": "Oscillator_Second",
+			"target_port": 4,
+			"depth": 0.15,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -0.15,
+			"max_value": 0.15,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#a9b36a",
+			"label": "vibrato",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 3,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "Random_Flip",
+			"source_port": 0,
+			"target_node": "SpliceEchoBuffer_Stutter",
+			"target_port": 5,
+			"depth": 1.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 1.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#c18cff",
+			"label": "some splices backwards",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}

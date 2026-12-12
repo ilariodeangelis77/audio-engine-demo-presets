@@ -6,7 +6,7 @@
 	"description": "The example library of the Audio Engine preset manager, made real: patches, snippets and module presets built only from the engine's own modules.",
 	"homepage": "https://github.com/ilariodeangelis77/audio-engine-demo-presets",
 	"license": "CC-BY-4.0",
-	"updated": "2026-12-10T23:35:50Z",
+	"updated": "2026-12-12T01:40:59Z",
 	"presets": [
 		{
 			"path": "Module Presets/Glacial Drift.graph",
@@ -779,6 +779,227 @@
 			"license": "CC-BY-4.0"
 		},
 		{
+			"path": "Patches/Petalcore/Dewdrops.graph",
+			"id": "8f748b04-9b8c-573d-9595-66f732333f0a",
+			"version": 1,
+			"sha256": "43c977193cc1221508c036f0c48bb6c750355c9a1e8cceaf7696df7e187b8807",
+			"size": 10633,
+			"kind": "patch",
+			"name": "Dewdrops",
+			"category": "FX & Texture",
+			"tags": [
+				"Soft",
+				"Evolving",
+				"Poly",
+				"Ambient",
+				"Physical",
+				"Petalcore"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Petalcore/Dusk Meadow.graph",
+			"id": "4bd10511-3488-56f3-aaa9-ad9de539ae6d",
+			"version": 1,
+			"sha256": "d630c1f6152ab1fc311c82e7258abd12c7cf7472c7cdf9894bbf510f1a28e4b2",
+			"size": 17928,
+			"kind": "patch",
+			"name": "Dusk Meadow",
+			"category": "FX & Texture",
+			"tags": [
+				"Soft",
+				"Rhythmic",
+				"Poly",
+				"Ambient",
+				"Noise",
+				"Petalcore"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Petalcore/Fairy Choir.graph",
+			"id": "511e4983-15c2-5e9b-b24e-10d386893330",
+			"version": 1,
+			"sha256": "b3a6aa79b53d794a2a501ec2fdbdcf2b3dff06da99137637a68f396035cd7b8d",
+			"size": 16777,
+			"kind": "patch",
+			"name": "Fairy Choir",
+			"category": "Vocal",
+			"tags": [
+				"Bright",
+				"Soft",
+				"Evolving",
+				"Poly",
+				"Petalcore"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Petalcore/Felt Petal Piano.graph",
+			"id": "721ff0bf-c246-58f8-8ffc-e7686cfc91bf",
+			"version": 1,
+			"sha256": "683141a827562555551803caaed93dd4ed9cf1c1517ef87325ac9be2d322003f",
+			"size": 10404,
+			"kind": "patch",
+			"name": "Felt Petal Piano",
+			"category": "Keys",
+			"tags": [
+				"Warm",
+				"Soft",
+				"Poly",
+				"Velocity",
+				"Granular",
+				"Physical",
+				"Petalcore"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Petalcore/Glasshouse Guitar.graph",
+			"id": "d55c620d-ca4a-5635-b202-99888b5db7ce",
+			"version": 1,
+			"sha256": "06799f96df36d1331c550a57728f6c3dccf641e11b3ee70dcfe49f00d4492a8c",
+			"size": 14650,
+			"kind": "patch",
+			"name": "Glasshouse Guitar",
+			"category": "Pluck",
+			"tags": [
+				"Warm",
+				"Bright",
+				"Poly",
+				"Velocity",
+				"Physical",
+				"Petalcore"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Petalcore/Glitter Pluck.graph",
+			"id": "caf37377-2428-56e3-819b-419c453d0415",
+			"version": 1,
+			"sha256": "873fc45ed345d8170cdd491cddfebd3e24f25ecbf2da8b2aa6e9b2f2a5bad206",
+			"size": 10608,
+			"kind": "patch",
+			"name": "Glitter Pluck",
+			"category": "Pluck",
+			"tags": [
+				"Bright",
+				"Rhythmic",
+				"Poly",
+				"Velocity",
+				"Petalcore"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Petalcore/Kalimba Rewind.graph",
+			"id": "26b2de71-4e59-5414-abc3-9e95c71865ae",
+			"version": 1,
+			"sha256": "f023f6bf2bbb31da6784579bda26af2c6540fca2e5d94af5bbce9e5707786118",
+			"size": 9564,
+			"kind": "patch",
+			"name": "Kalimba Rewind",
+			"category": "Bell & Mallet",
+			"tags": [
+				"Warm",
+				"Evolving",
+				"Poly",
+				"Velocity",
+				"Physical",
+				"Petalcore"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Petalcore/Moss Strings.graph",
+			"id": "e44dbfe9-2839-5eca-b76f-5a179746acbf",
+			"version": 1,
+			"sha256": "1c619aaeb72496aa065eb5b34e49011b54bc8a7fa2b9d8e37be813191a29c180",
+			"size": 10699,
+			"kind": "patch",
+			"name": "Moss Strings",
+			"category": "Strings",
+			"tags": [
+				"Warm",
+				"Soft",
+				"Evolving",
+				"Poly",
+				"Granular",
+				"Physical",
+				"Petalcore"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Petalcore/Pollen Cloud.graph",
+			"id": "0937aae2-d22b-5a57-8543-d12687b48918",
+			"version": 1,
+			"sha256": "29595120553b3fb87f11153b10bd9a4ba08b6fae843e9e2b55415bc85d378e87",
+			"size": 13717,
+			"kind": "patch",
+			"name": "Pollen Cloud",
+			"category": "Pad",
+			"tags": [
+				"Warm",
+				"Wide",
+				"Evolving",
+				"Poly",
+				"Granular",
+				"Petalcore"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Petalcore/Seedling 808.graph",
+			"id": "baa478de-31a1-5a08-aa1e-80cc48ebc84e",
+			"version": 1,
+			"sha256": "6926cd7b489586dc979a839462a867f4c7c357f16003975eb516a1a9e8b0c3f3",
+			"size": 8638,
+			"kind": "patch",
+			"name": "Seedling 808",
+			"category": "Bass",
+			"tags": [
+				"Warm",
+				"Soft",
+				"Poly",
+				"Velocity",
+				"Modern",
+				"Petalcore"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Petalcore/Sus2 Bloom.graph",
+			"id": "65936ecb-cd70-550c-9f2d-25c59a6c8e87",
+			"version": 1,
+			"sha256": "2bda4ea63c9f0aa188dabeb3eaf824e622d698498717fba0122366ceeb0fdb56",
+			"size": 12519,
+			"kind": "patch",
+			"name": "Sus2 Bloom",
+			"category": "Pad",
+			"tags": [
+				"Bright",
+				"Wide",
+				"Chord",
+				"Poly",
+				"Tempo-synced",
+				"Modern",
+				"Petalcore"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
 			"path": "Patches/Physical Models/Banjo Head.graph",
 			"id": "e88316a8-1efb-5c95-9cbe-514850910404",
 			"version": 2,
@@ -1523,6 +1744,32 @@
 					"path": "packs/night-shift-pads/banner.png",
 					"sha256": "7fd676794de8ea5730f66c11887cffecb804a8a80300e453b109304a35a44e1c",
 					"size": 69655,
+					"focus": [
+						0.71875,
+						0.40625
+					]
+				},
+				"accent": "#e07a8f",
+				"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
+			}
+		},
+		{
+			"id": "petalcore",
+			"name": "Petalcore",
+			"description": "Keys for botanica, also called petalcore: a felt piano, a nylon guitar, strings, a kalimba and small voices broken into grains and reversed, with dripping water, crickets and birds.",
+			"folders": [
+				"Patches/Petalcore"
+			],
+			"art": {
+				"tile": {
+					"path": "packs/petalcore/tile.png",
+					"sha256": "aa02e99cbbbeb84ec30e7e4d369254f5164cdfb0ef97751ce5b257db0ce7efa2",
+					"size": 49228
+				},
+				"banner": {
+					"path": "packs/petalcore/banner.png",
+					"sha256": "f8d046872520949c4d17b938e99431983f380acb12d27e97f6a75f61fe372796",
+					"size": 93200,
 					"focus": [
 						0.71875,
 						0.40625

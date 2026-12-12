@@ -83,6 +83,17 @@ Every preset is built from the engine's own modules: no samples, SoundFonts, MID
 | Rusted Chains | patch | FX & Texture | Drag, Rattle | A/B | Patches/Fog and Rust |
 | Hammered Grief | patch | Keys | Soft, Struck | A/B | Patches/Fog and Rust |
 | Lonely Tines | patch | Keys | Night, Waking | A/B | Patches/Fog and Rust |
+| Felt Petal Piano | patch | Keys | Felt, Petals | A/B | Patches/Petalcore |
+| Glasshouse Guitar | patch | Pluck | Nylon, Shimmer | A/B | Patches/Petalcore |
+| Kalimba Rewind | patch | Bell & Mallet | Forward, Rewind | A/B | Patches/Petalcore |
+| Moss Strings | patch | Strings | Bowed, Frayed | A/B | Patches/Petalcore |
+| Fairy Choir | patch | Vocal | Choir, Stutter | A/B | Patches/Petalcore |
+| Pollen Cloud | patch | Pad | Drift, Swarm | A/B | Patches/Petalcore |
+| Sus2 Bloom | patch | Pad | Haze, Euphoria | A/B | Patches/Petalcore |
+| Glitter Pluck | patch | Pluck | Blossom, Glitch | A/B | Patches/Petalcore |
+| Dewdrops | patch | FX & Texture | Dew, Brook | A/B | Patches/Petalcore |
+| Dusk Meadow | patch | FX & Texture | Crickets, Songbirds | A/B | Patches/Petalcore |
+| Seedling 808 | patch | Bass | Soft, Bloom | A/B | Patches/Petalcore |
 | Tape Wobble | snippet | FX & Texture | None |  | Snippets |
 | Rotor Cabinet | snippet | FX & Texture | None |  | Snippets |
 | Blackhole Tail | snippet | FX & Texture | None |  | Snippets |
@@ -164,6 +175,24 @@ The patches in `Patches/Fog and Rust` are keys for survival-horror scores in the
 | Hammered Grief | Keys | Soft, Struck |
 | Lonely Tines | Keys | Night, Waking |
 
+## Petalcore
+
+The patches in `Patches/Petalcore` are keys for botanica, also called petalcore: the microgenre that grew on SoundCloud from about 2022, where nostalgic acoustic sounds (a felt piano, a nylon guitar, a small string section, a kalimba, pitched-up voices) run through glitchy granular buffers and spectral processing, with reversed swells and the sounds of nature (dripping water, crickets, birds) left in, and a euphoric pop side of bright supersaw chords and soft 808s. The sounds are our own: the acoustic instruments are modelled on the Resonator, the glitches come from the engine's Live, Granular, Splice Echo, Reverse and Universal buffers and the spectral pitch from its Phase Vocoder. No samples, and nothing taken from any record. Every one is played on the keys, and each has two snapshots to blend on the A/B slider. Sus2 Bloom plays a whole chord from one key and pumps on the song's beat; Dusk Meadow sings two octaves above the keys, so play it high. The ones that play the Resonator need an Audio Engine build from 2026-12-06 or later.
+
+| Patch | Category | Snapshots |
+| --- | --- | --- |
+| Felt Petal Piano | Keys | Felt, Petals |
+| Glasshouse Guitar | Pluck | Nylon, Shimmer |
+| Kalimba Rewind | Bell & Mallet | Forward, Rewind |
+| Moss Strings | Strings | Bowed, Frayed |
+| Fairy Choir | Vocal | Choir, Stutter |
+| Pollen Cloud | Pad | Drift, Swarm |
+| Sus2 Bloom | Pad | Haze, Euphoria |
+| Glitter Pluck | Pluck | Blossom, Glitch |
+| Dewdrops | FX & Texture | Dew, Brook |
+| Dusk Meadow | FX & Texture | Crickets, Songbirds |
+| Seedling 808 | Bass | Soft, Bloom |
+
 ## Filter blends
 
 Where snapshots differ in Filter type (Low Pass, Band Pass, High Pass), blending them glides the filter through Band Pass instead of switching halfway. Glass Pad, Lodestone Drift, Tidal Field do this. Gravity Bass and Pendulum Keys and Rust Cathedral use the Filter's Morph type, whose knob moves smoothly between low, band and high pass; the snapshots set the knob, and in Gravity Bass the wobble LFO sweeps it too. These need an Audio Engine build from 2026-12-02 or later: an older build plays the Morph type as Tilt.
@@ -185,6 +214,7 @@ Each folder of `Patches/` is a pack of its own in the browser, with its own art;
 | Physical Models | Patches/Physical Models | `#6fc082` | 0.72, 0.50 | 62 KiB | 141 KiB |
 | Rooftop Funk | Patches/Rooftop Funk | `#b5cf5a` | 0.72, 0.41 | 52 KiB | 105 KiB |
 | Fog and Rust | Patches/Fog and Rust | `#dbb155` | 0.72, 0.38 | 81 KiB | 184 KiB |
+| Petalcore | Patches/Petalcore | `#e07a8f` | 0.72, 0.41 | 48 KiB | 91 KiB |
 
 ## Licence
 

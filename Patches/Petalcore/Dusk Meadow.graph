@@ -1,0 +1,870 @@
+{
+	"version": 1,
+	"max_voices": 6,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"snapshots": {
+		"format": 1,
+		"list": [
+			{
+				"id": 1,
+				"name": "Crickets",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Oscillator_Song": {
+						"waveform": 0,
+						"transpose": 24.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Overtone": {
+						"waveform": 0,
+						"transpose": 36.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Gain_Song": {
+						"gain": 0.5
+					},
+					"Gain_Overtone": {
+						"gain": 0.0
+					},
+					"Gain_Trill": {
+						"gain": 1.0
+					},
+					"Gain_Chirps": {
+						"gain": 1.0
+					},
+					"LFO_Trill": {
+						"frequency": 45.0,
+						"waveform": 0,
+						"polarity": 1,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 1.0
+					},
+					"LFO_Chirps": {
+						"frequency": 3.2,
+						"waveform": 2,
+						"polarity": 1,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 1.0
+					},
+					"LFO_Whistle": {
+						"frequency": 6.0,
+						"waveform": 4,
+						"polarity": 1,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 0.0,
+						"sync_division_beats": 1.0
+					},
+					"Random_Flutter": {
+						"mode": 0,
+						"rate_hz": 7.0,
+						"rate_mode": 0,
+						"sync_division_beats": 1.0,
+						"trigger_mode": 0,
+						"polarity": 0,
+						"seed": 67,
+						"seed_mode": 0,
+						"output_scale": 0.0
+					},
+					"Noise_Leaves": {
+						"color": 0.2
+					},
+					"Filter_Leaves": {
+						"mode": 2,
+						"cutoff": 3000.0,
+						"resonance": 0.8,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Random_Breeze": {
+						"mode": 1,
+						"rate_hz": 0.4,
+						"rate_mode": 0,
+						"sync_division_beats": 1.0,
+						"trigger_mode": 0,
+						"polarity": 1,
+						"seed": 71,
+						"seed_mode": 0,
+						"output_scale": 1.0
+					},
+					"Gain_Leaves": {
+						"gain": 0.05
+					},
+					"ADSR_Amp": {
+						"attack_ms": 300.0,
+						"decay_ms": 10.0,
+						"sustain_lvl": 1.0,
+						"release_ms": 600.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Reverb_Meadow": {
+						"type": 5,
+						"size": 0.7,
+						"decay": 0.6,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.35
+					},
+					"Gain_Trim": {
+						"gain": 0.447
+					},
+					"Output_Main": {
+						"volume": 1.0
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 2,
+				"name": "Songbirds",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Oscillator_Song": {
+						"waveform": 0,
+						"transpose": 24.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Oscillator_Overtone": {
+						"waveform": 0,
+						"transpose": 36.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Gain_Song": {
+						"gain": 0.5
+					},
+					"Gain_Overtone": {
+						"gain": 0.08
+					},
+					"Gain_Trill": {
+						"gain": 1.0
+					},
+					"Gain_Chirps": {
+						"gain": 1.0
+					},
+					"LFO_Trill": {
+						"frequency": 45.0,
+						"waveform": 0,
+						"polarity": 1,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 0.0,
+						"sync_division_beats": 1.0
+					},
+					"LFO_Chirps": {
+						"frequency": 6.0,
+						"waveform": 2,
+						"polarity": 1,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 1.0
+					},
+					"LFO_Whistle": {
+						"frequency": 6.0,
+						"waveform": 4,
+						"polarity": 1,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 1.0
+					},
+					"Random_Flutter": {
+						"mode": 0,
+						"rate_hz": 7.0,
+						"rate_mode": 0,
+						"sync_division_beats": 1.0,
+						"trigger_mode": 0,
+						"polarity": 0,
+						"seed": 67,
+						"seed_mode": 0,
+						"output_scale": 1.0
+					},
+					"Noise_Leaves": {
+						"color": 0.2
+					},
+					"Filter_Leaves": {
+						"mode": 2,
+						"cutoff": 3000.0,
+						"resonance": 0.8,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Random_Breeze": {
+						"mode": 1,
+						"rate_hz": 0.4,
+						"rate_mode": 0,
+						"sync_division_beats": 1.0,
+						"trigger_mode": 0,
+						"polarity": 1,
+						"seed": 71,
+						"seed_mode": 0,
+						"output_scale": 1.0
+					},
+					"Gain_Leaves": {
+						"gain": 0.05
+					},
+					"ADSR_Amp": {
+						"attack_ms": 300.0,
+						"decay_ms": 10.0,
+						"sustain_lvl": 1.0,
+						"release_ms": 600.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Reverb_Meadow": {
+						"type": 5,
+						"size": 0.7,
+						"decay": 0.6,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.35
+					},
+					"Gain_Trim": {
+						"gain": 0.309
+					},
+					"Output_Main": {
+						"volume": 1.0
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			}
+		],
+		"excluded": [],
+		"last_id": 2,
+		"morph": {
+			"mode": "ab",
+			"a": 1,
+			"b": 2,
+			"position": 0.0,
+			"corners": [
+				1,
+				2,
+				0,
+				0
+			],
+			"x": 0.0,
+			"y": 0.0,
+			"driver": null
+		}
+	},
+	"preset": {
+		"format": 1,
+		"id": "4bd10511-3488-56f3-aaa9-ad9de539ae6d",
+		"kind": "patch",
+		"name": "Dusk Meadow",
+		"author": "Ilario De Angelis",
+		"description": "A meadow at dusk on the keys, the field recording botanica leaves in: each note is a small creature singing two octaves above it (play high), over leaves rustling. Crickets trill: a pure tone chopped into fast pulses that come in chirps. Songbirds turns the same tones into quick falling whistles that flutter in pitch.",
+		"category": "FX & Texture",
+		"tags": [
+			"Soft",
+			"Rhythmic",
+			"Poly",
+			"Ambient",
+			"Noise",
+			"Petalcore"
+		],
+		"created": "2026-12-01T00:00:00Z",
+		"modified": "2026-12-01T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"MIDIIn_Keys": {
+			"type": "NodeMIDIIn",
+			"params": {
+				"bend_range": 2.0
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"Oscillator_Song": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": 24.0,
+				"detune": 0.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 432.0
+		},
+		"Oscillator_Overtone": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": 36.0,
+				"detune": 0.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 816.0
+		},
+		"Gain_Song": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.5
+			},
+			"position_x": 960.0,
+			"position_y": 432.0
+		},
+		"Gain_Overtone": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.0
+			},
+			"position_x": 960.0,
+			"position_y": 816.0
+		},
+		"Gain_Trill": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 432.0
+		},
+		"Gain_Chirps": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 432.0
+		},
+		"LFO_Trill": {
+			"type": "NodeLFO",
+			"params": {
+				"frequency": 45.0,
+				"waveform": 0,
+				"polarity": 1,
+				"range_mode": 0,
+				"mode": 0,
+				"rate_mode": 0,
+				"trigger_mode": 0,
+				"phase_offset": 0.0,
+				"output_scale": 1.0,
+				"sync_division_beats": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 1200.0
+		},
+		"LFO_Chirps": {
+			"type": "NodeLFO",
+			"params": {
+				"frequency": 3.2,
+				"waveform": 2,
+				"polarity": 1,
+				"range_mode": 0,
+				"mode": 0,
+				"rate_mode": 0,
+				"trigger_mode": 0,
+				"phase_offset": 0.0,
+				"output_scale": 1.0,
+				"sync_division_beats": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 1200.0
+		},
+		"LFO_Whistle": {
+			"type": "NodeLFO",
+			"params": {
+				"frequency": 6.0,
+				"waveform": 4,
+				"polarity": 1,
+				"range_mode": 0,
+				"mode": 0,
+				"rate_mode": 0,
+				"trigger_mode": 0,
+				"phase_offset": 0.0,
+				"output_scale": 0.0,
+				"sync_division_beats": 1.0
+			},
+			"position_x": 528.0,
+			"position_y": 1584.0
+		},
+		"Random_Flutter": {
+			"type": "NodeRandom",
+			"params": {
+				"mode": 0,
+				"rate_hz": 7.0,
+				"rate_mode": 0,
+				"sync_division_beats": 1.0,
+				"trigger_mode": 0,
+				"polarity": 0,
+				"seed": 67,
+				"seed_mode": 0,
+				"output_scale": 0.0
+			},
+			"position_x": 960.0,
+			"position_y": 1584.0
+		},
+		"Noise_Leaves": {
+			"type": "NodeNoise",
+			"params": {
+				"color": 0.2
+			},
+			"position_x": 528.0,
+			"position_y": 1968.0
+		},
+		"Filter_Leaves": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 2,
+				"cutoff": 3000.0,
+				"resonance": 0.8,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 960.0,
+			"position_y": 1968.0
+		},
+		"Random_Breeze": {
+			"type": "NodeRandom",
+			"params": {
+				"mode": 1,
+				"rate_hz": 0.4,
+				"rate_mode": 0,
+				"sync_division_beats": 1.0,
+				"trigger_mode": 0,
+				"polarity": 1,
+				"seed": 71,
+				"seed_mode": 0,
+				"output_scale": 1.0
+			},
+			"position_x": 960.0,
+			"position_y": 2352.0
+		},
+		"Gain_Leaves": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.05
+			},
+			"position_x": 1392.0,
+			"position_y": 1968.0
+		},
+		"ADSR_Amp": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 300.0,
+				"decay_ms": 10.0,
+				"sustain_lvl": 1.0,
+				"release_ms": 600.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 2256.0,
+			"position_y": 432.0
+		},
+		"Reverb_Meadow": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 5,
+				"size": 0.7,
+				"decay": 0.6,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.35
+			},
+			"position_x": 2688.0,
+			"position_y": 432.0
+		},
+		"Gain_Trim": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.447
+			},
+			"position_x": 3120.0,
+			"position_y": 432.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 1.0
+			},
+			"position_x": 3552.0,
+			"position_y": 432.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Song",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Overtone",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Amp",
+			"to_port": 1
+		},
+		{
+			"from_node": "Oscillator_Song",
+			"from_port": 0,
+			"to_node": "Gain_Song",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Song",
+			"from_port": 0,
+			"to_node": "Gain_Trill",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Trill",
+			"from_port": 0,
+			"to_node": "Gain_Chirps",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Chirps",
+			"from_port": 0,
+			"to_node": "ADSR_Amp",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Overtone",
+			"from_port": 0,
+			"to_node": "Gain_Overtone",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Overtone",
+			"from_port": 0,
+			"to_node": "Gain_Trill",
+			"to_port": 0
+		},
+		{
+			"from_node": "Noise_Leaves",
+			"from_port": 0,
+			"to_node": "Filter_Leaves",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Leaves",
+			"from_port": 0,
+			"to_node": "Gain_Leaves",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Leaves",
+			"from_port": 0,
+			"to_node": "ADSR_Amp",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Amp",
+			"from_port": 0,
+			"to_node": "Reverb_Meadow",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Meadow",
+			"from_port": 0,
+			"to_node": "Gain_Trim",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Trim",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Trill",
+			"source_port": 0,
+			"target_node": "Gain_Trill",
+			"target_port": 1,
+			"depth": -1.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -1.0,
+			"max_value": 0.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "cricket trill",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 2,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Chirps",
+			"source_port": 0,
+			"target_node": "Gain_Chirps",
+			"target_port": 1,
+			"depth": -1.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -1.0,
+			"max_value": 0.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#a9b36a",
+			"label": "chirps",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 3,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Whistle",
+			"source_port": 0,
+			"target_node": "Oscillator_Song",
+			"target_port": 4,
+			"depth": 7.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 7.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#c18cff",
+			"label": "falling whistle",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 4,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "Random_Flutter",
+			"source_port": 0,
+			"target_node": "Oscillator_Song",
+			"target_port": 4,
+			"depth": 3.0,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -3.0,
+			"max_value": 3.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#ff9a6a",
+			"label": "flutter",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 5,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Whistle",
+			"source_port": 0,
+			"target_node": "Oscillator_Overtone",
+			"target_port": 4,
+			"depth": 7.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 7.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#6ad6b0",
+			"label": "falling whistle",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 6,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "Random_Flutter",
+			"source_port": 0,
+			"target_node": "Oscillator_Overtone",
+			"target_port": 4,
+			"depth": 3.0,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -3.0,
+			"max_value": 3.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#e0c050",
+			"label": "flutter",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 7,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "Random_Breeze",
+			"source_port": 0,
+			"target_node": "Gain_Leaves",
+			"target_port": 1,
+			"depth": 0.08,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 0.08,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "breeze",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}

@@ -1,0 +1,650 @@
+{
+	"version": 1,
+	"max_voices": 6,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"snapshots": {
+		"format": 1,
+		"list": [
+			{
+				"id": 1,
+				"name": "Haze",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Oscillator_Root": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true,
+						"unison_voices": 5,
+						"unison_detune": 18.0,
+						"unison_spread": 0.7
+					},
+					"Oscillator_Fifth": {
+						"waveform": 2,
+						"transpose": 7.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true,
+						"unison_voices": 3,
+						"unison_detune": 14.0,
+						"unison_spread": 0.7
+					},
+					"Oscillator_Ninth": {
+						"waveform": 2,
+						"transpose": 14.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true,
+						"unison_voices": 3,
+						"unison_detune": 14.0,
+						"unison_spread": 0.7
+					},
+					"Oscillator_Sub": {
+						"waveform": 0,
+						"transpose": -12.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Gain_Root": {
+						"gain": 0.22
+					},
+					"Gain_Fifth": {
+						"gain": 0.16
+					},
+					"Gain_Ninth": {
+						"gain": 0.13
+					},
+					"Gain_Sub": {
+						"gain": 0.25
+					},
+					"Filter_Haze": {
+						"mode": 0,
+						"cutoff": 1200.0,
+						"resonance": 0.9,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 450.0,
+						"decay_ms": 600.0,
+						"sustain_lvl": 0.9,
+						"release_ms": 1600.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Pump": {
+						"gain": 1.0
+					},
+					"LFO_Pump": {
+						"frequency": 2.0,
+						"waveform": 4,
+						"polarity": 1,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 1,
+						"trigger_mode": 2,
+						"phase_offset": 0.0,
+						"output_scale": 0.0,
+						"sync_division_beats": 1.0
+					},
+					"Chorus_Wide": {
+						"rate_hz": 0.3,
+						"depth_ms": 4.0,
+						"delay_ms": 14.0,
+						"mix": 0.25,
+						"feedback": 0.0
+					},
+					"Stereo_Width": {
+						"mid_gain": 0.0,
+						"side_gain": 0.0,
+						"pan": 0.0
+					},
+					"Reverb_Hall": {
+						"type": 2,
+						"size": 0.8,
+						"decay": 0.7,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.3
+					},
+					"Gain_Trim": {
+						"gain": 0.769
+					},
+					"Output_Main": {
+						"volume": 1.0
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 2,
+				"name": "Euphoria",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Oscillator_Root": {
+						"waveform": 2,
+						"transpose": 0.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true,
+						"unison_voices": 5,
+						"unison_detune": 18.0,
+						"unison_spread": 0.7
+					},
+					"Oscillator_Fifth": {
+						"waveform": 2,
+						"transpose": 7.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true,
+						"unison_voices": 3,
+						"unison_detune": 14.0,
+						"unison_spread": 0.7
+					},
+					"Oscillator_Ninth": {
+						"waveform": 2,
+						"transpose": 14.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true,
+						"unison_voices": 3,
+						"unison_detune": 14.0,
+						"unison_spread": 0.7
+					},
+					"Oscillator_Sub": {
+						"waveform": 0,
+						"transpose": -12.0,
+						"detune": 0.0,
+						"frequency": 440.0,
+						"retrig": true
+					},
+					"Gain_Root": {
+						"gain": 0.22
+					},
+					"Gain_Fifth": {
+						"gain": 0.16
+					},
+					"Gain_Ninth": {
+						"gain": 0.13
+					},
+					"Gain_Sub": {
+						"gain": 0.25
+					},
+					"Filter_Haze": {
+						"mode": 0,
+						"cutoff": 5200.0,
+						"resonance": 1.2,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 450.0,
+						"decay_ms": 600.0,
+						"sustain_lvl": 0.9,
+						"release_ms": 1600.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Pump": {
+						"gain": 1.0
+					},
+					"LFO_Pump": {
+						"frequency": 2.0,
+						"waveform": 4,
+						"polarity": 1,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 1,
+						"trigger_mode": 2,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 1.0
+					},
+					"Chorus_Wide": {
+						"rate_hz": 0.3,
+						"depth_ms": 4.0,
+						"delay_ms": 14.0,
+						"mix": 0.25,
+						"feedback": 0.0
+					},
+					"Stereo_Width": {
+						"mid_gain": 0.0,
+						"side_gain": 4.0,
+						"pan": 0.0
+					},
+					"Reverb_Hall": {
+						"type": 2,
+						"size": 0.8,
+						"decay": 0.7,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.3
+					},
+					"Gain_Trim": {
+						"gain": 0.794
+					},
+					"Output_Main": {
+						"volume": 1.0
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			}
+		],
+		"excluded": [],
+		"last_id": 2,
+		"morph": {
+			"mode": "ab",
+			"a": 1,
+			"b": 2,
+			"position": 0.0,
+			"corners": [
+				1,
+				2,
+				0,
+				0
+			],
+			"x": 0.0,
+			"y": 0.0,
+			"driver": null
+		}
+	},
+	"preset": {
+		"format": 1,
+		"id": "65936ecb-cd70-550c-9f2d-25c59a6c8e87",
+		"kind": "patch",
+		"name": "Sus2 Bloom",
+		"author": "Ilario De Angelis",
+		"description": "One finger, one bright chord: every key plays its root, fifth and ninth (a sus2 that fits any note of a scale) on detuned supersaws over a sine an octave down, the euphoric side of botanica that leans into pop. Haze is soft and dark; Euphoria opens the filter, widens it and pumps it on the beat like a sidechain.",
+		"category": "Pad",
+		"tags": [
+			"Bright",
+			"Wide",
+			"Chord",
+			"Poly",
+			"Tempo-synced",
+			"Modern",
+			"Petalcore"
+		],
+		"created": "2026-12-01T00:00:00Z",
+		"modified": "2026-12-01T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"MIDIIn_Keys": {
+			"type": "NodeMIDIIn",
+			"params": {
+				"bend_range": 2.0
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"Oscillator_Root": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 0.0,
+				"detune": 0.0,
+				"frequency": 440.0,
+				"retrig": true,
+				"unison_voices": 5,
+				"unison_detune": 18.0,
+				"unison_spread": 0.7
+			},
+			"position_x": 528.0,
+			"position_y": 48.0
+		},
+		"Oscillator_Fifth": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 7.0,
+				"detune": 0.0,
+				"frequency": 440.0,
+				"retrig": true,
+				"unison_voices": 3,
+				"unison_detune": 14.0,
+				"unison_spread": 0.7
+			},
+			"position_x": 528.0,
+			"position_y": 432.0
+		},
+		"Oscillator_Ninth": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 14.0,
+				"detune": 0.0,
+				"frequency": 440.0,
+				"retrig": true,
+				"unison_voices": 3,
+				"unison_detune": 14.0,
+				"unison_spread": 0.7
+			},
+			"position_x": 528.0,
+			"position_y": 816.0
+		},
+		"Oscillator_Sub": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": -12.0,
+				"detune": 0.0,
+				"frequency": 440.0,
+				"retrig": true
+			},
+			"position_x": 528.0,
+			"position_y": 1200.0
+		},
+		"Gain_Root": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.22
+			},
+			"position_x": 960.0,
+			"position_y": 48.0
+		},
+		"Gain_Fifth": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.16
+			},
+			"position_x": 960.0,
+			"position_y": 432.0
+		},
+		"Gain_Ninth": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.13
+			},
+			"position_x": 960.0,
+			"position_y": 816.0
+		},
+		"Gain_Sub": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.25
+			},
+			"position_x": 960.0,
+			"position_y": 1200.0
+		},
+		"Filter_Haze": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 0,
+				"cutoff": 1200.0,
+				"resonance": 0.9,
+				"slope": 1,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 432.0
+		},
+		"ADSR_Amp": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 450.0,
+				"decay_ms": 600.0,
+				"sustain_lvl": 0.9,
+				"release_ms": 1600.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 432.0
+		},
+		"Gain_Pump": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 1.0
+			},
+			"position_x": 2256.0,
+			"position_y": 432.0
+		},
+		"LFO_Pump": {
+			"type": "NodeLFO",
+			"params": {
+				"frequency": 2.0,
+				"waveform": 4,
+				"polarity": 1,
+				"range_mode": 0,
+				"mode": 0,
+				"rate_mode": 1,
+				"trigger_mode": 2,
+				"phase_offset": 0.0,
+				"output_scale": 0.0,
+				"sync_division_beats": 1.0
+			},
+			"position_x": 2256.0,
+			"position_y": 1200.0
+		},
+		"Chorus_Wide": {
+			"type": "NodeChorus",
+			"params": {
+				"rate_hz": 0.3,
+				"depth_ms": 4.0,
+				"delay_ms": 14.0,
+				"mix": 0.25,
+				"feedback": 0.0
+			},
+			"position_x": 2688.0,
+			"position_y": 432.0
+		},
+		"Stereo_Width": {
+			"type": "NodeStereo",
+			"params": {
+				"mid_gain": 0.0,
+				"side_gain": 0.0,
+				"pan": 0.0
+			},
+			"position_x": 3120.0,
+			"position_y": 432.0
+		},
+		"Reverb_Hall": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 2,
+				"size": 0.8,
+				"decay": 0.7,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.3
+			},
+			"position_x": 3552.0,
+			"position_y": 432.0
+		},
+		"Gain_Trim": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.769
+			},
+			"position_x": 3984.0,
+			"position_y": 432.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 1.0
+			},
+			"position_x": 4416.0,
+			"position_y": 432.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Root",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Fifth",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Ninth",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Oscillator_Sub",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Amp",
+			"to_port": 1
+		},
+		{
+			"from_node": "Oscillator_Root",
+			"from_port": 0,
+			"to_node": "Gain_Root",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Root",
+			"from_port": 0,
+			"to_node": "Filter_Haze",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Fifth",
+			"from_port": 0,
+			"to_node": "Gain_Fifth",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Fifth",
+			"from_port": 0,
+			"to_node": "Filter_Haze",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Ninth",
+			"from_port": 0,
+			"to_node": "Gain_Ninth",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Ninth",
+			"from_port": 0,
+			"to_node": "Filter_Haze",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Sub",
+			"from_port": 0,
+			"to_node": "Gain_Sub",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Sub",
+			"from_port": 0,
+			"to_node": "Filter_Haze",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Haze",
+			"from_port": 0,
+			"to_node": "ADSR_Amp",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Amp",
+			"from_port": 0,
+			"to_node": "Gain_Pump",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Pump",
+			"from_port": 0,
+			"to_node": "Chorus_Wide",
+			"to_port": 0
+		},
+		{
+			"from_node": "Chorus_Wide",
+			"from_port": 0,
+			"to_node": "Stereo_Width",
+			"to_port": 0
+		},
+		{
+			"from_node": "Stereo_Width",
+			"from_port": 0,
+			"to_node": "Reverb_Hall",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Hall",
+			"from_port": 0,
+			"to_node": "Gain_Trim",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Trim",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Pump",
+			"source_port": 0,
+			"target_node": "Gain_Pump",
+			"target_port": 1,
+			"depth": -0.7,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -0.7,
+			"max_value": 0.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "pumps on the beat",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}
