@@ -97,7 +97,23 @@
 						"mix": 0.28
 					},
 					"Output_Main": {
-						"volume": 0.5
+						"volume": 1.0
+					},
+					"ADSR_MandolinEase": {
+						"attack_ms": 1.0,
+						"decay_ms": 1.0,
+						"sustain_lvl": 1.0,
+						"release_ms": 10000.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Math_KeyHeight": {
+						"operator": 3,
+						"scale": 0.01,
+						"value": 10.0
+					},
+					"Gain_Trim": {
+						"gain": 0.342
 					}
 				},
 				"macro_values": {},
@@ -193,7 +209,23 @@
 						"mix": 0.16
 					},
 					"Output_Main": {
-						"volume": 0.5
+						"volume": 1.0
+					},
+					"ADSR_MandolinEase": {
+						"attack_ms": 1.0,
+						"decay_ms": 1.0,
+						"sustain_lvl": 1.0,
+						"release_ms": 10000.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Math_KeyHeight": {
+						"operator": 3,
+						"scale": 0.01,
+						"value": 10.0
+					},
+					"Gain_Trim": {
+						"gain": 0.539
 					}
 				},
 				"macro_values": {},
@@ -342,7 +374,7 @@
 				"gain": 4.0,
 				"mix": 1.0
 			},
-			"position_x": 1392.0,
+			"position_x": 1824.0,
 			"position_y": 816.0
 		},
 		"Reverb_Hall": {
@@ -356,15 +388,46 @@
 				"motion": 0.2,
 				"mix": 0.28
 			},
-			"position_x": 1824.0,
+			"position_x": 2256.0,
 			"position_y": 816.0
 		},
 		"Output_Main": {
 			"type": "NodeOutput",
 			"params": {
-				"volume": 0.5
+				"volume": 1.0
 			},
-			"position_x": 2256.0,
+			"position_x": 3120.0,
+			"position_y": 816.0
+		},
+		"ADSR_MandolinEase": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1.0,
+				"decay_ms": 1.0,
+				"sustain_lvl": 1.0,
+				"release_ms": 10000.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 816.0
+		},
+		"Math_KeyHeight": {
+			"type": "NodeMath",
+			"params": {
+				"operator": 3,
+				"scale": 0.01,
+				"value": 10.0
+			},
+			"position_x": 528.0,
+			"position_y": 2064.0
+		},
+		"Gain_Trim": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.342
+			},
+			"position_x": 2688.0,
 			"position_y": 816.0
 		}
 	},
@@ -412,8 +475,8 @@
 			"to_port": 3
 		},
 		{
-			"from_node": "Resonator_Mandolin",
-			"from_port": 1,
+			"from_node": "ADSR_MandolinEase",
+			"from_port": 0,
 			"to_node": "Filter_Body",
 			"to_port": 0
 		},
@@ -426,9 +489,68 @@
 		{
 			"from_node": "Reverb_Hall",
 			"from_port": 0,
+			"to_node": "Gain_Trim",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_MandolinEase",
+			"to_port": 1
+		},
+		{
+			"from_node": "Resonator_Mandolin",
+			"from_port": 1,
+			"to_node": "ADSR_MandolinEase",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Math_KeyHeight",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Trim",
+			"from_port": 0,
 			"to_node": "Output_Main",
 			"to_port": 0
 		}
 	],
-	"modulation_routes": []
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "Math_KeyHeight",
+			"source_port": 0,
+			"target_node": "ADSR_MandolinEase",
+			"target_port": 6,
+			"depth": -0.05,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -0.5,
+			"max_value": 0.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "level by key",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
 }

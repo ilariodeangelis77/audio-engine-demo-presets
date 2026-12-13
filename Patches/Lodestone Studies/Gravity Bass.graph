@@ -73,7 +73,10 @@
 						"sync_division_beats": 1.0
 					},
 					"Output_Main": {
-						"volume": 0.85
+						"volume": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.401
 					}
 				},
 				"macro_values": {},
@@ -145,7 +148,10 @@
 						"sync_division_beats": 1.0
 					},
 					"Output_Main": {
-						"volume": 0.85
+						"volume": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.154
 					}
 				},
 				"macro_values": {},
@@ -217,7 +223,10 @@
 						"sync_division_beats": 1.0
 					},
 					"Output_Main": {
-						"volume": 0.85
+						"volume": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.155
 					}
 				},
 				"macro_values": {},
@@ -289,7 +298,10 @@
 						"sync_division_beats": 1.0
 					},
 					"Output_Main": {
-						"volume": 0.85
+						"volume": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.157
 					}
 				},
 				"macro_values": {},
@@ -502,7 +514,15 @@
 		"Output_Main": {
 			"type": "NodeOutput",
 			"params": {
-				"volume": 0.85
+				"volume": 1.0
+			},
+			"position_x": 2688.0,
+			"position_y": 48.0
+		},
+		"Gain_Trim": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.401
 			},
 			"position_x": 2256.0,
 			"position_y": 48.0
@@ -565,6 +585,12 @@
 		},
 		{
 			"from_node": "ADSR_Amp",
+			"from_port": 0,
+			"to_node": "Gain_Trim",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Trim",
 			"from_port": 0,
 			"to_node": "Output_Main",
 			"to_port": 0

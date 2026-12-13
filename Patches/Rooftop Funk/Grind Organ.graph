@@ -107,10 +107,19 @@
 						"mix": 0.14
 					},
 					"Gain_Trim": {
-						"gain": 0.304
+						"gain": 0.299
 					},
 					"Output_Main": {
 						"volume": 1.0
+					},
+					"Filter_Offset": {
+						"mode": 1,
+						"cutoff": 20.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
 					}
 				},
 				"macro_values": {},
@@ -216,10 +225,19 @@
 						"mix": 0.14
 					},
 					"Gain_Trim": {
-						"gain": 0.337
+						"gain": 0.32
 					},
 					"Output_Main": {
 						"volume": 1.0
+					},
+					"Filter_Offset": {
+						"mode": 1,
+						"cutoff": 20.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
 					}
 				},
 				"macro_values": {},
@@ -410,7 +428,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 2256.0,
+			"position_x": 2688.0,
 			"position_y": 432.0
 		},
 		"Chorus_Rotor": {
@@ -422,7 +440,7 @@
 				"mix": 0.45,
 				"feedback": 0.1
 			},
-			"position_x": 2688.0,
+			"position_x": 3120.0,
 			"position_y": 432.0
 		},
 		"Reverb_Room": {
@@ -436,15 +454,15 @@
 				"motion": 0.2,
 				"mix": 0.14
 			},
-			"position_x": 3120.0,
+			"position_x": 3552.0,
 			"position_y": 432.0
 		},
 		"Gain_Trim": {
 			"type": "NodeGain",
 			"params": {
-				"gain": 0.304
+				"gain": 0.299
 			},
-			"position_x": 3552.0,
+			"position_x": 3984.0,
 			"position_y": 432.0
 		},
 		"Output_Main": {
@@ -452,7 +470,21 @@
 			"params": {
 				"volume": 1.0
 			},
-			"position_x": 3984.0,
+			"position_x": 4416.0,
+			"position_y": 432.0
+		},
+		"Filter_Offset": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 1,
+				"cutoff": 20.0,
+				"resonance": 0.707,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 2256.0,
 			"position_y": 432.0
 		}
 	},
@@ -566,7 +598,7 @@
 			"to_port": 0
 		},
 		{
-			"from_node": "Filter_Drive",
+			"from_node": "Filter_Offset",
 			"from_port": 0,
 			"to_node": "ADSR_Amp",
 			"to_port": 0
@@ -593,6 +625,12 @@
 			"from_node": "Gain_Trim",
 			"from_port": 0,
 			"to_node": "Output_Main",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Drive",
+			"from_port": 0,
+			"to_node": "Filter_Offset",
 			"to_port": 0
 		}
 	],

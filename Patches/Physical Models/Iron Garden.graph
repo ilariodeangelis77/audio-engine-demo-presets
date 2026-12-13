@@ -961,6 +961,15 @@
 					},
 					"Output_Main": {
 						"volume": 0.3
+					},
+					"Filter_Offset": {
+						"mode": 1,
+						"cutoff": 20.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
 					}
 				},
 				"macro_values": {},
@@ -1920,6 +1929,15 @@
 					},
 					"Output_Main": {
 						"volume": 0.3
+					},
+					"Filter_Offset": {
+						"mode": 1,
+						"cutoff": 20.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
 					}
 				},
 				"macro_values": {},
@@ -2879,6 +2897,15 @@
 					},
 					"Output_Main": {
 						"volume": 0.3
+					},
+					"Filter_Offset": {
+						"mode": 1,
+						"cutoff": 20.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
 					}
 				},
 				"macro_values": {},
@@ -3838,6 +3865,15 @@
 					},
 					"Output_Main": {
 						"volume": 0.3
+					},
+					"Filter_Offset": {
+						"mode": 1,
+						"cutoff": 20.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
 					}
 				},
 				"macro_values": {},
@@ -4797,6 +4833,15 @@
 					},
 					"Output_Main": {
 						"volume": 0.3
+					},
+					"Filter_Offset": {
+						"mode": 1,
+						"cutoff": 20.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
 					}
 				},
 				"macro_values": {},
@@ -6140,6 +6185,20 @@
 			"params": {
 				"volume": 0.3
 			},
+			"position_x": 5280.0,
+			"position_y": 3888.0
+		},
+		"Filter_Offset": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 1,
+				"cutoff": 20.0,
+				"resonance": 0.707,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
 			"position_x": 4848.0,
 			"position_y": 3888.0
 		}
@@ -6644,9 +6703,15 @@
 			"to_port": 0
 		},
 		{
-			"from_node": "Reverb_Garden",
+			"from_node": "Filter_Offset",
 			"from_port": 0,
 			"to_node": "Output_Main",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Garden",
+			"from_port": 0,
+			"to_node": "Filter_Offset",
 			"to_port": 0
 		}
 	],

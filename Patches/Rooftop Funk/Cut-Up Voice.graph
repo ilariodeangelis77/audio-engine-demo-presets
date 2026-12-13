@@ -115,7 +115,7 @@
 						"mix": 0.15
 					},
 					"Gain_Trim": {
-						"gain": 0.284
+						"gain": 0.225
 					},
 					"Output_Main": {
 						"volume": 1.0
@@ -201,7 +201,7 @@
 						"rate_mode": 0,
 						"trigger_mode": 0,
 						"phase_offset": 0.0,
-						"output_scale": 1.0,
+						"output_scale": 0.6,
 						"sync_division_beats": 1.0
 					},
 					"Gain_Syllables": {
@@ -232,7 +232,7 @@
 						"mix": 0.15
 					},
 					"Gain_Trim": {
-						"gain": 0.19
+						"gain": 0.157
 					},
 					"Output_Main": {
 						"volume": 1.0
@@ -456,7 +456,7 @@
 		"Gain_Trim": {
 			"type": "NodeGain",
 			"params": {
-				"gain": 0.284
+				"gain": 0.225
 			},
 			"position_x": 3552.0,
 			"position_y": 432.0

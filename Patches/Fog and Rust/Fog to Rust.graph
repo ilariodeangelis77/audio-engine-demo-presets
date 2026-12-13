@@ -102,6 +102,15 @@
 					},
 					"Output_Main": {
 						"volume": 1.0
+					},
+					"Filter_Offset": {
+						"mode": 1,
+						"cutoff": 20.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
 					}
 				},
 				"macro_values": {},
@@ -202,6 +211,15 @@
 					},
 					"Output_Main": {
 						"volume": 1.0
+					},
+					"Filter_Offset": {
+						"mode": 1,
+						"cutoff": 20.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
 					}
 				},
 				"macro_values": {},
@@ -386,7 +404,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 2256.0,
+			"position_x": 2688.0,
 			"position_y": 432.0
 		},
 		"Reverb_World": {
@@ -400,7 +418,7 @@
 				"motion": 0.2,
 				"mix": 0.4
 			},
-			"position_x": 2688.0,
+			"position_x": 3120.0,
 			"position_y": 432.0
 		},
 		"Gain_Trim": {
@@ -408,7 +426,7 @@
 			"params": {
 				"gain": 0.522
 			},
-			"position_x": 3120.0,
+			"position_x": 3552.0,
 			"position_y": 432.0
 		},
 		"Output_Main": {
@@ -416,7 +434,21 @@
 			"params": {
 				"volume": 1.0
 			},
-			"position_x": 3552.0,
+			"position_x": 3984.0,
+			"position_y": 432.0
+		},
+		"Filter_Offset": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 1,
+				"cutoff": 20.0,
+				"resonance": 0.707,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 2256.0,
 			"position_y": 432.0
 		}
 	},
@@ -500,7 +532,7 @@
 			"to_port": 0
 		},
 		{
-			"from_node": "Filter_Notch",
+			"from_node": "Filter_Offset",
 			"from_port": 0,
 			"to_node": "ADSR_Amp",
 			"to_port": 0
@@ -521,6 +553,12 @@
 			"from_node": "Gain_Trim",
 			"from_port": 0,
 			"to_node": "Output_Main",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Notch",
+			"from_port": 0,
+			"to_node": "Filter_Offset",
 			"to_port": 0
 		}
 	],

@@ -97,7 +97,20 @@
 						"mix": 1.0
 					},
 					"Output_Main": {
-						"volume": 0.8
+						"volume": 0.296
+					},
+					"ADSR_KeyDown": {
+						"attack_ms": 1.0,
+						"decay_ms": 1.0,
+						"sustain_lvl": 1.0,
+						"release_ms": 1.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"SampleHold_Velocity": {
+						"mode": 0,
+						"polarity": 0,
+						"seed": 1
 					}
 				},
 				"macro_values": {},
@@ -193,7 +206,20 @@
 						"mix": 1.0
 					},
 					"Output_Main": {
-						"volume": 0.8
+						"volume": 0.296
+					},
+					"ADSR_KeyDown": {
+						"attack_ms": 1.0,
+						"decay_ms": 1.0,
+						"sustain_lvl": 1.0,
+						"release_ms": 1.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"SampleHold_Velocity": {
+						"mode": 0,
+						"polarity": 0,
+						"seed": 1
 					}
 				},
 				"macro_values": {},
@@ -396,10 +422,33 @@
 		"Output_Main": {
 			"type": "NodeOutput",
 			"params": {
-				"volume": 0.8
+				"volume": 0.296
 			},
 			"position_x": 3120.0,
 			"position_y": 432.0
+		},
+		"ADSR_KeyDown": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1.0,
+				"decay_ms": 1.0,
+				"sustain_lvl": 1.0,
+				"release_ms": 1.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 960.0,
+			"position_y": 1200.0
+		},
+		"SampleHold_Velocity": {
+			"type": "NodeSampleHold",
+			"params": {
+				"mode": 0,
+				"polarity": 0,
+				"seed": 1
+			},
+			"position_x": 1392.0,
+			"position_y": 1200.0
 		}
 	},
 	"connections": [
@@ -504,6 +553,24 @@
 			"from_port": 0,
 			"to_node": "Output_Main",
 			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_KeyDown",
+			"to_port": 1
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 2,
+			"to_node": "SampleHold_Velocity",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_KeyDown",
+			"from_port": 0,
+			"to_node": "SampleHold_Velocity",
+			"to_port": 1
 		}
 	],
 	"modulation_routes": [
@@ -545,8 +612,8 @@
 			"id": 2,
 			"schema_version": 5,
 			"enabled": true,
-			"source_node": "MIDIIn_Keys",
-			"source_port": 2,
+			"source_node": "SampleHold_Velocity",
+			"source_port": 0,
 			"target_node": "ADSR_Amp",
 			"target_port": 6,
 			"depth": 0.5,

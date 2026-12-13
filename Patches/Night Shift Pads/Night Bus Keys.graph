@@ -81,7 +81,7 @@
 						"mix": 0.2
 					},
 					"Output_Main": {
-						"volume": 0.8
+						"volume": 1.0
 					},
 					"LFO_Tremolo": {
 						"frequency": 5.2,
@@ -106,6 +106,18 @@
 						"phase_offset": 0.0,
 						"output_scale": 1.0,
 						"sync_division_beats": 1.0
+					},
+					"Filter_Offset": {
+						"mode": 1,
+						"cutoff": 20.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.518
 					}
 				},
 				"macro_values": {},
@@ -185,7 +197,7 @@
 						"mix": 0.2
 					},
 					"Output_Main": {
-						"volume": 0.8
+						"volume": 1.0
 					},
 					"LFO_Tremolo": {
 						"frequency": 5.2,
@@ -210,6 +222,18 @@
 						"phase_offset": 0.0,
 						"output_scale": 1.0,
 						"sync_division_beats": 1.0
+					},
+					"Filter_Offset": {
+						"mode": 1,
+						"cutoff": 20.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.503
 					}
 				},
 				"macro_values": {},
@@ -346,7 +370,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 1824.0,
+			"position_x": 2256.0,
 			"position_y": 432.0
 		},
 		"Gain_Tremolo": {
@@ -354,7 +378,7 @@
 			"params": {
 				"gain": 0.85
 			},
-			"position_x": 2256.0,
+			"position_x": 2688.0,
 			"position_y": 432.0
 		},
 		"Chorus_Worn": {
@@ -366,7 +390,7 @@
 				"mix": 0.2,
 				"feedback": 0.0
 			},
-			"position_x": 2688.0,
+			"position_x": 3120.0,
 			"position_y": 432.0
 		},
 		"Reverb_Room": {
@@ -380,15 +404,15 @@
 				"motion": 0.2,
 				"mix": 0.2
 			},
-			"position_x": 3120.0,
+			"position_x": 3552.0,
 			"position_y": 432.0
 		},
 		"Output_Main": {
 			"type": "NodeOutput",
 			"params": {
-				"volume": 0.8
+				"volume": 1.0
 			},
-			"position_x": 3552.0,
+			"position_x": 4416.0,
 			"position_y": 432.0
 		},
 		"LFO_Tremolo": {
@@ -405,7 +429,7 @@
 				"output_scale": 1.0,
 				"sync_division_beats": 1.0
 			},
-			"position_x": 1824.0,
+			"position_x": 2256.0,
 			"position_y": 1200.0
 		},
 		"LFO_Wobble": {
@@ -424,6 +448,28 @@
 			},
 			"position_x": 960.0,
 			"position_y": 1200.0
+		},
+		"Filter_Offset": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 1,
+				"cutoff": 20.0,
+				"resonance": 0.707,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 432.0
+		},
+		"Gain_Trim": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.518
+			},
+			"position_x": 3984.0,
+			"position_y": 432.0
 		}
 	},
 	"connections": [
@@ -488,7 +534,7 @@
 			"to_port": 0
 		},
 		{
-			"from_node": "Filter_Reed",
+			"from_node": "Filter_Offset",
 			"from_port": 0,
 			"to_node": "ADSR_Amp",
 			"to_port": 0
@@ -513,6 +559,18 @@
 		},
 		{
 			"from_node": "Reverb_Room",
+			"from_port": 0,
+			"to_node": "Gain_Trim",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Reed",
+			"from_port": 0,
+			"to_node": "Filter_Offset",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Trim",
 			"from_port": 0,
 			"to_node": "Output_Main",
 			"to_port": 0

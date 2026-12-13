@@ -69,7 +69,18 @@
 						"mix": 0.12
 					},
 					"Output_Main": {
-						"volume": 0.5
+						"volume": 1.0
+					},
+					"ADSR_StringsEase": {
+						"attack_ms": 1.0,
+						"decay_ms": 1.0,
+						"sustain_lvl": 1.0,
+						"release_ms": 10000.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.298
 					}
 				},
 				"macro_values": {},
@@ -137,7 +148,18 @@
 						"mix": 0.35
 					},
 					"Output_Main": {
-						"volume": 0.5
+						"volume": 1.0
+					},
+					"ADSR_StringsEase": {
+						"attack_ms": 1.0,
+						"decay_ms": 1.0,
+						"sustain_lvl": 1.0,
+						"release_ms": 10000.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.464
 					}
 				},
 				"macro_values": {},
@@ -252,15 +274,36 @@
 				"motion": 0.2,
 				"mix": 0.12
 			},
-			"position_x": 960.0,
+			"position_x": 1392.0,
 			"position_y": 816.0
 		},
 		"Output_Main": {
 			"type": "NodeOutput",
 			"params": {
-				"volume": 0.5
+				"volume": 1.0
 			},
-			"position_x": 1392.0,
+			"position_x": 2256.0,
+			"position_y": 816.0
+		},
+		"ADSR_StringsEase": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1.0,
+				"decay_ms": 1.0,
+				"sustain_lvl": 1.0,
+				"release_ms": 10000.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 960.0,
+			"position_y": 816.0
+		},
+		"Gain_Trim": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.298
+			},
+			"position_x": 1824.0,
 			"position_y": 816.0
 		}
 	},
@@ -284,13 +327,31 @@
 			"to_port": 4
 		},
 		{
-			"from_node": "Resonator_Strings",
-			"from_port": 1,
+			"from_node": "ADSR_StringsEase",
+			"from_port": 0,
 			"to_node": "Reverb_Hall",
 			"to_port": 0
 		},
 		{
 			"from_node": "Reverb_Hall",
+			"from_port": 0,
+			"to_node": "Gain_Trim",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_StringsEase",
+			"to_port": 1
+		},
+		{
+			"from_node": "Resonator_Strings",
+			"from_port": 1,
+			"to_node": "ADSR_StringsEase",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Trim",
 			"from_port": 0,
 			"to_node": "Output_Main",
 			"to_port": 0

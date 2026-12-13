@@ -231,7 +231,15 @@
 		"Output_Main": {
 			"type": "NodeOutput",
 			"params": {
-				"volume": 0.8
+				"volume": 1.0
+			},
+			"position_x": 4848.0,
+			"position_y": 432.0
+		},
+		"Gain_Trim": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 1.74
 			},
 			"position_x": 4416.0,
 			"position_y": 432.0
@@ -342,6 +350,12 @@
 		},
 		{
 			"from_node": "Stereo_Nebula",
+			"from_port": 0,
+			"to_node": "Gain_Trim",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Trim",
 			"from_port": 0,
 			"to_node": "Output_Main",
 			"to_port": 0

@@ -73,6 +73,19 @@
 					},
 					"Output_Main": {
 						"volume": 1.0
+					},
+					"Math_KeyHeight": {
+						"operator": 3,
+						"scale": 0.01,
+						"value": 10.0
+					},
+					"ADSR_BarEase": {
+						"attack_ms": 3.0,
+						"decay_ms": 1.0,
+						"sustain_lvl": 1.0,
+						"release_ms": 10000.0,
+						"amplitude": 0.15,
+						"output_scale": 1.0
 					}
 				},
 				"macro_values": {},
@@ -140,10 +153,23 @@
 						"mix": 0.3
 					},
 					"Gain_Trim": {
-						"gain": 2.0
+						"gain": 1.37
 					},
 					"Output_Main": {
 						"volume": 1.0
+					},
+					"Math_KeyHeight": {
+						"operator": 3,
+						"scale": 0.01,
+						"value": 10.0
+					},
+					"ADSR_BarEase": {
+						"attack_ms": 3.0,
+						"decay_ms": 1.0,
+						"sustain_lvl": 1.0,
+						"release_ms": 10000.0,
+						"amplitude": 0.15,
+						"output_scale": 1.0
 					}
 				},
 				"macro_values": {},
@@ -258,7 +284,7 @@
 				"motion": 0.2,
 				"mix": 0.18
 			},
-			"position_x": 960.0,
+			"position_x": 1392.0,
 			"position_y": 816.0
 		},
 		"Gain_Trim": {
@@ -266,7 +292,7 @@
 			"params": {
 				"gain": 2.0
 			},
-			"position_x": 1392.0,
+			"position_x": 1824.0,
 			"position_y": 816.0
 		},
 		"Output_Main": {
@@ -274,7 +300,30 @@
 			"params": {
 				"volume": 1.0
 			},
-			"position_x": 1824.0,
+			"position_x": 2256.0,
+			"position_y": 816.0
+		},
+		"Math_KeyHeight": {
+			"type": "NodeMath",
+			"params": {
+				"operator": 3,
+				"scale": 0.01,
+				"value": 10.0
+			},
+			"position_x": 528.0,
+			"position_y": 1584.0
+		},
+		"ADSR_BarEase": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 3.0,
+				"decay_ms": 1.0,
+				"sustain_lvl": 1.0,
+				"release_ms": 10000.0,
+				"amplitude": 0.15,
+				"output_scale": 1.0
+			},
+			"position_x": 960.0,
 			"position_y": 816.0
 		}
 	},
@@ -298,8 +347,8 @@
 			"to_port": 4
 		},
 		{
-			"from_node": "Resonator_Bar",
-			"from_port": 1,
+			"from_node": "ADSR_BarEase",
+			"from_port": 0,
 			"to_node": "Reverb_Hall",
 			"to_port": 0
 		},
@@ -314,7 +363,94 @@
 			"from_port": 0,
 			"to_node": "Output_Main",
 			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Math_KeyHeight",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_BarEase",
+			"to_port": 1
+		},
+		{
+			"from_node": "Resonator_Bar",
+			"from_port": 1,
+			"to_node": "ADSR_BarEase",
+			"to_port": 0
 		}
 	],
-	"modulation_routes": []
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "Math_KeyHeight",
+			"source_port": 0,
+			"target_node": "Resonator_Bar",
+			"target_port": 12,
+			"depth": 0.034999999999999996,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 0.35,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "harder up high",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 2,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "Math_KeyHeight",
+			"source_port": 0,
+			"target_node": "ADSR_BarEase",
+			"target_port": 6,
+			"depth": 0.5666666666666667,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 0.85,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#a9b36a",
+			"label": "level by key",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
 }

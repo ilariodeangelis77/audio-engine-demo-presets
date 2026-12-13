@@ -48,7 +48,7 @@
 						"decay_ms": 280.0,
 						"sustain_lvl": 0.0,
 						"release_ms": 220.0,
-						"amplitude": 1.0,
+						"amplitude": 0.4,
 						"output_scale": 1.0
 					},
 					"Gain_Dry": {
@@ -94,10 +94,23 @@
 						"mix": 0.2
 					},
 					"Gain_Trim": {
-						"gain": 1.118
+						"gain": 0.893
 					},
 					"Output_Main": {
 						"volume": 1.0
+					},
+					"ADSR_KeyDown": {
+						"attack_ms": 1.0,
+						"decay_ms": 1.0,
+						"sustain_lvl": 1.0,
+						"release_ms": 1.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"SampleHold_Velocity": {
+						"mode": 0,
+						"polarity": 0,
+						"seed": 1
 					}
 				},
 				"macro_values": {},
@@ -144,7 +157,7 @@
 						"decay_ms": 280.0,
 						"sustain_lvl": 0.0,
 						"release_ms": 220.0,
-						"amplitude": 1.0,
+						"amplitude": 0.4,
 						"output_scale": 1.0
 					},
 					"Gain_Dry": {
@@ -190,10 +203,23 @@
 						"mix": 0.2
 					},
 					"Gain_Trim": {
-						"gain": 0.974
+						"gain": 0.799
 					},
 					"Output_Main": {
 						"volume": 1.0
+					},
+					"ADSR_KeyDown": {
+						"attack_ms": 1.0,
+						"decay_ms": 1.0,
+						"sustain_lvl": 1.0,
+						"release_ms": 1.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"SampleHold_Velocity": {
+						"mode": 0,
+						"polarity": 0,
+						"seed": 1
 					}
 				},
 				"macro_values": {},
@@ -308,7 +334,7 @@
 				"decay_ms": 280.0,
 				"sustain_lvl": 0.0,
 				"release_ms": 220.0,
-				"amplitude": 1.0,
+				"amplitude": 0.4,
 				"output_scale": 1.0
 			},
 			"position_x": 1824.0,
@@ -389,7 +415,7 @@
 		"Gain_Trim": {
 			"type": "NodeGain",
 			"params": {
-				"gain": 1.118
+				"gain": 0.893
 			},
 			"position_x": 3552.0,
 			"position_y": 432.0
@@ -401,6 +427,29 @@
 			},
 			"position_x": 3984.0,
 			"position_y": 432.0
+		},
+		"ADSR_KeyDown": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1.0,
+				"decay_ms": 1.0,
+				"sustain_lvl": 1.0,
+				"release_ms": 1.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 1200.0
+		},
+		"SampleHold_Velocity": {
+			"type": "NodeSampleHold",
+			"params": {
+				"mode": 0,
+				"polarity": 0,
+				"seed": 1
+			},
+			"position_x": 1824.0,
+			"position_y": 1200.0
 		}
 	},
 	"connections": [
@@ -511,6 +560,24 @@
 			"from_port": 0,
 			"to_node": "Reverb_Plate",
 			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_KeyDown",
+			"to_port": 1
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 2,
+			"to_node": "SampleHold_Velocity",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_KeyDown",
+			"from_port": 0,
+			"to_node": "SampleHold_Velocity",
+			"to_port": 1
 		}
 	],
 	"modulation_routes": [
@@ -541,6 +608,40 @@
 			"scale_port": 0,
 			"ui_color": "#73c8ff",
 			"label": "velocity brightens",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 2,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "SampleHold_Velocity",
+			"source_port": 0,
+			"target_node": "ADSR_Pluck",
+			"target_port": 6,
+			"depth": 0.6,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 0.6,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#a9b36a",
+			"label": "velocity",
 			"selected": false,
 			"voice_mode": "auto",
 			"source_voice_scope": "auto",

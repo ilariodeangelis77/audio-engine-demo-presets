@@ -87,7 +87,23 @@
 						"mix": 0.22
 					},
 					"Output_Main": {
-						"volume": 0.5
+						"volume": 1.0
+					},
+					"ADSR_CombEase": {
+						"attack_ms": 1.0,
+						"decay_ms": 1.0,
+						"sustain_lvl": 1.0,
+						"release_ms": 10000.0,
+						"amplitude": 0.3,
+						"output_scale": 1.0
+					},
+					"Math_KeyHeight": {
+						"operator": 3,
+						"scale": 0.01,
+						"value": 10.0
+					},
+					"Gain_Trim": {
+						"gain": 1.17
 					}
 				},
 				"macro_values": {},
@@ -173,7 +189,23 @@
 						"mix": 0.5
 					},
 					"Output_Main": {
-						"volume": 0.5
+						"volume": 1.0
+					},
+					"ADSR_CombEase": {
+						"attack_ms": 1.0,
+						"decay_ms": 1.0,
+						"sustain_lvl": 1.0,
+						"release_ms": 10000.0,
+						"amplitude": 0.3,
+						"output_scale": 1.0
+					},
+					"Math_KeyHeight": {
+						"operator": 3,
+						"scale": 0.01,
+						"value": 10.0
+					},
+					"Gain_Trim": {
+						"gain": 1.15
 					}
 				},
 				"macro_values": {},
@@ -302,7 +334,7 @@
 				"mix": 0.3,
 				"feedback": 0.0
 			},
-			"position_x": 960.0,
+			"position_x": 1392.0,
 			"position_y": 816.0
 		},
 		"Reverb_Room": {
@@ -316,15 +348,46 @@
 				"motion": 0.2,
 				"mix": 0.22
 			},
-			"position_x": 1392.0,
+			"position_x": 1824.0,
 			"position_y": 816.0
 		},
 		"Output_Main": {
 			"type": "NodeOutput",
 			"params": {
-				"volume": 0.5
+				"volume": 1.0
 			},
-			"position_x": 1824.0,
+			"position_x": 2688.0,
+			"position_y": 816.0
+		},
+		"ADSR_CombEase": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1.0,
+				"decay_ms": 1.0,
+				"sustain_lvl": 1.0,
+				"release_ms": 10000.0,
+				"amplitude": 0.3,
+				"output_scale": 1.0
+			},
+			"position_x": 960.0,
+			"position_y": 816.0
+		},
+		"Math_KeyHeight": {
+			"type": "NodeMath",
+			"params": {
+				"operator": 3,
+				"scale": 0.01,
+				"value": 10.0
+			},
+			"position_x": 528.0,
+			"position_y": 2064.0
+		},
+		"Gain_Trim": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 1.17
+			},
+			"position_x": 2256.0,
 			"position_y": 816.0
 		}
 	},
@@ -348,8 +411,8 @@
 			"to_port": 4
 		},
 		{
-			"from_node": "Resonator_Comb",
-			"from_port": 1,
+			"from_node": "ADSR_CombEase",
+			"from_port": 0,
 			"to_node": "Chorus_Worn",
 			"to_port": 0
 		},
@@ -361,6 +424,30 @@
 		},
 		{
 			"from_node": "Reverb_Room",
+			"from_port": 0,
+			"to_node": "Gain_Trim",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_CombEase",
+			"to_port": 1
+		},
+		{
+			"from_node": "Resonator_Comb",
+			"from_port": 1,
+			"to_node": "ADSR_CombEase",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Math_KeyHeight",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Trim",
 			"from_port": 0,
 			"to_node": "Output_Main",
 			"to_port": 0
@@ -394,6 +481,40 @@
 			"scale_port": 0,
 			"ui_color": "#73c8ff",
 			"label": "warble",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 2,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "Math_KeyHeight",
+			"source_port": 0,
+			"target_node": "ADSR_CombEase",
+			"target_port": 6,
+			"depth": 0.06999999999999999,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 0.7,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#a9b36a",
+			"label": "level by key",
 			"selected": false,
 			"voice_mode": "auto",
 			"source_voice_scope": "auto",

@@ -92,7 +92,7 @@
 						"mix": 0.4
 					},
 					"Gain_Trim": {
-						"gain": 0.809
+						"gain": 0.813
 					},
 					"Output_Main": {
 						"volume": 1.0
@@ -186,7 +186,7 @@
 						"mix": 0.3
 					},
 					"Gain_Trim": {
-						"gain": 0.628
+						"gain": 0.57
 					},
 					"Output_Main": {
 						"volume": 1.0
@@ -387,7 +387,7 @@
 		"Gain_Trim": {
 			"type": "NodeGain",
 			"params": {
-				"gain": 0.809
+				"gain": 0.813
 			},
 			"position_x": 3984.0,
 			"position_y": 432.0

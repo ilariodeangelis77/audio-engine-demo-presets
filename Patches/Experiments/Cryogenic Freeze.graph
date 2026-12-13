@@ -96,7 +96,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 1824.0,
+			"position_x": 2256.0,
 			"position_y": 48.0
 		},
 		"Gain_Dry": {
@@ -104,7 +104,7 @@
 			"params": {
 				"gain": 0.6
 			},
-			"position_x": 2256.0,
+			"position_x": 2688.0,
 			"position_y": 48.0
 		},
 		"LiveBuffer_Freeze": {
@@ -116,7 +116,7 @@
 				"freeze": 0.0,
 				"monitor": 0.0
 			},
-			"position_x": 2256.0,
+			"position_x": 2688.0,
 			"position_y": 816.0
 		},
 		"GranularBuffer_Cloud": {
@@ -133,7 +133,7 @@
 				"reverse": 0.0,
 				"mix": 1.0
 			},
-			"position_x": 2688.0,
+			"position_x": 3120.0,
 			"position_y": 816.0
 		},
 		"Gain_Cloud": {
@@ -141,7 +141,7 @@
 			"params": {
 				"gain": 0.7
 			},
-			"position_x": 3120.0,
+			"position_x": 3552.0,
 			"position_y": 816.0
 		},
 		"Reverb_Hall": {
@@ -155,15 +155,37 @@
 				"motion": 0.2,
 				"mix": 0.4
 			},
-			"position_x": 3552.0,
+			"position_x": 3984.0,
 			"position_y": 432.0
 		},
 		"Output_Main": {
 			"type": "NodeOutput",
 			"params": {
-				"volume": 0.8
+				"volume": 1.0
 			},
-			"position_x": 3984.0,
+			"position_x": 4848.0,
+			"position_y": 432.0
+		},
+		"Filter_Offset": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 1,
+				"cutoff": 20.0,
+				"resonance": 0.707,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 48.0
+		},
+		"Gain_Trim": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 2.0
+			},
+			"position_x": 4416.0,
 			"position_y": 432.0
 		}
 	},
@@ -211,7 +233,7 @@
 			"to_port": 0
 		},
 		{
-			"from_node": "Filter_Pluck",
+			"from_node": "Filter_Offset",
 			"from_port": 0,
 			"to_node": "ADSR_Pluck",
 			"to_port": 0
@@ -231,7 +253,7 @@
 		{
 			"from_node": "Reverb_Hall",
 			"from_port": 0,
-			"to_node": "Output_Main",
+			"to_node": "Gain_Trim",
 			"to_port": 0
 		},
 		{
@@ -256,6 +278,18 @@
 			"from_node": "Gain_Cloud",
 			"from_port": 0,
 			"to_node": "Reverb_Hall",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Pluck",
+			"from_port": 0,
+			"to_node": "Filter_Offset",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Trim",
+			"from_port": 0,
+			"to_node": "Output_Main",
 			"to_port": 0
 		}
 	],

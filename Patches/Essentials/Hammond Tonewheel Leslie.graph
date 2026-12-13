@@ -130,7 +130,7 @@
 						"mix": 0.15
 					},
 					"Output_Main": {
-						"volume": 0.8
+						"volume": 1.0
 					},
 					"LFO_Rotor": {
 						"frequency": 0.8,
@@ -143,6 +143,9 @@
 						"phase_offset": 0.0,
 						"output_scale": 1.0,
 						"sync_division_beats": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.37
 					}
 				},
 				"macro_values": {},
@@ -271,7 +274,7 @@
 						"mix": 0.15
 					},
 					"Output_Main": {
-						"volume": 0.8
+						"volume": 1.0
 					},
 					"LFO_Rotor": {
 						"frequency": 6.7,
@@ -284,6 +287,9 @@
 						"phase_offset": 0.0,
 						"output_scale": 1.0,
 						"sync_division_beats": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.38
 					}
 				},
 				"macro_values": {},
@@ -559,9 +565,9 @@
 		"Output_Main": {
 			"type": "NodeOutput",
 			"params": {
-				"volume": 0.8
+				"volume": 1.0
 			},
-			"position_x": 3984.0,
+			"position_x": 4416.0,
 			"position_y": 816.0
 		},
 		"LFO_Rotor": {
@@ -580,6 +586,14 @@
 			},
 			"position_x": 2256.0,
 			"position_y": 1584.0
+		},
+		"Gain_Trim": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.37
+			},
+			"position_x": 3984.0,
+			"position_y": 816.0
 		}
 	},
 	"connections": [
@@ -753,6 +767,12 @@
 		},
 		{
 			"from_node": "Reverb_Spring",
+			"from_port": 0,
+			"to_node": "Gain_Trim",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Trim",
 			"from_port": 0,
 			"to_node": "Output_Main",
 			"to_port": 0

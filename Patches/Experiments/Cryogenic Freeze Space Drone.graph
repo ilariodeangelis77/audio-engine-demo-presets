@@ -32,13 +32,13 @@
 						"color": -0.5
 					},
 					"Gain_Ice": {
-						"gain": 0.3
+						"gain": 0.6
 					},
 					"Gain_Deep": {
-						"gain": 0.3
+						"gain": 0.6
 					},
 					"Gain_Frost": {
-						"gain": 0.08
+						"gain": 0.16
 					},
 					"Filter_Crystal": {
 						"mode": 2,
@@ -107,7 +107,10 @@
 						"mix": 0.5
 					},
 					"Output_Main": {
-						"volume": 0.8
+						"volume": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 1.82
 					}
 				},
 				"macro_values": {},
@@ -138,13 +141,13 @@
 						"color": -0.5
 					},
 					"Gain_Ice": {
-						"gain": 0.3
+						"gain": 0.6
 					},
 					"Gain_Deep": {
-						"gain": 0.3
+						"gain": 0.6
 					},
 					"Gain_Frost": {
-						"gain": 0.08
+						"gain": 0.16
 					},
 					"Filter_Crystal": {
 						"mode": 2,
@@ -213,7 +216,10 @@
 						"mix": 0.5
 					},
 					"Output_Main": {
-						"volume": 0.8
+						"volume": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 1.39
 					}
 				},
 				"macro_values": {},
@@ -302,7 +308,7 @@
 		"Gain_Ice": {
 			"type": "NodeGain",
 			"params": {
-				"gain": 0.3
+				"gain": 0.6
 			},
 			"position_x": 960.0,
 			"position_y": 48.0
@@ -310,7 +316,7 @@
 		"Gain_Deep": {
 			"type": "NodeGain",
 			"params": {
-				"gain": 0.3
+				"gain": 0.6
 			},
 			"position_x": 960.0,
 			"position_y": 432.0
@@ -318,7 +324,7 @@
 		"Gain_Frost": {
 			"type": "NodeGain",
 			"params": {
-				"gain": 0.08
+				"gain": 0.16
 			},
 			"position_x": 960.0,
 			"position_y": 816.0
@@ -432,7 +438,15 @@
 		"Output_Main": {
 			"type": "NodeOutput",
 			"params": {
-				"volume": 0.8
+				"volume": 1.0
+			},
+			"position_x": 3984.0,
+			"position_y": 432.0
+		},
+		"Gain_Trim": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 1.82
 			},
 			"position_x": 3552.0,
 			"position_y": 432.0
@@ -526,7 +540,7 @@
 		{
 			"from_node": "Reverb_Void",
 			"from_port": 0,
-			"to_node": "Output_Main",
+			"to_node": "Gain_Trim",
 			"to_port": 0
 		},
 		{
@@ -539,6 +553,12 @@
 			"from_node": "Gain_Dry",
 			"from_port": 0,
 			"to_node": "Reverb_Void",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Trim",
+			"from_port": 0,
+			"to_node": "Output_Main",
 			"to_port": 0
 		}
 	],

@@ -124,10 +124,19 @@
 						"mix": 0.35
 					},
 					"Gain_Trim": {
-						"gain": 1.073
+						"gain": 1.07
 					},
 					"Output_Main": {
 						"volume": 1.0
+					},
+					"Filter_Offset": {
+						"mode": 1,
+						"cutoff": 20.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
 					}
 				},
 				"macro_values": {},
@@ -250,10 +259,19 @@
 						"mix": 0.35
 					},
 					"Gain_Trim": {
-						"gain": 1.234
+						"gain": 1.28
 					},
 					"Output_Main": {
 						"volume": 1.0
+					},
+					"Filter_Offset": {
+						"mode": 1,
+						"cutoff": 20.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
 					}
 				},
 				"macro_values": {},
@@ -495,7 +513,7 @@
 		"Gain_Trim": {
 			"type": "NodeGain",
 			"params": {
-				"gain": 1.073
+				"gain": 1.07
 			},
 			"position_x": 3984.0,
 			"position_y": 432.0
@@ -504,6 +522,20 @@
 			"type": "NodeOutput",
 			"params": {
 				"volume": 1.0
+			},
+			"position_x": 4848.0,
+			"position_y": 432.0
+		},
+		"Filter_Offset": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 1,
+				"cutoff": 20.0,
+				"resonance": 0.707,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
 			},
 			"position_x": 4416.0,
 			"position_y": 432.0
@@ -601,7 +633,7 @@
 			"to_port": 0
 		},
 		{
-			"from_node": "Gain_Trim",
+			"from_node": "Filter_Offset",
 			"from_port": 0,
 			"to_node": "Output_Main",
 			"to_port": 0
@@ -634,6 +666,12 @@
 			"from_node": "GranularBuffer_High",
 			"from_port": 0,
 			"to_node": "Chorus_Air",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Trim",
+			"from_port": 0,
+			"to_node": "Filter_Offset",
 			"to_port": 0
 		}
 	],

@@ -88,7 +88,19 @@
 						"mix": 0.4
 					},
 					"Output_Main": {
-						"volume": 0.8
+						"volume": 1.0
+					},
+					"Filter_Offset": {
+						"mode": 1,
+						"cutoff": 20.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.546
 					}
 				},
 				"macro_values": {},
@@ -175,7 +187,19 @@
 						"mix": 0.35
 					},
 					"Output_Main": {
-						"volume": 0.8
+						"volume": 1.0
+					},
+					"Filter_Offset": {
+						"mode": 1,
+						"cutoff": 20.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.624
 					}
 				},
 				"macro_values": {},
@@ -262,7 +286,19 @@
 						"mix": 0.5
 					},
 					"Output_Main": {
-						"volume": 0.8
+						"volume": 1.0
+					},
+					"Filter_Offset": {
+						"mode": 1,
+						"cutoff": 20.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.484
 					}
 				},
 				"macro_values": {},
@@ -349,7 +385,19 @@
 						"mix": 0.45
 					},
 					"Output_Main": {
-						"volume": 0.8
+						"volume": 1.0
+					},
+					"Filter_Offset": {
+						"mode": 1,
+						"cutoff": 20.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.582
 					}
 				},
 				"macro_values": {},
@@ -436,7 +484,19 @@
 						"mix": 0.6
 					},
 					"Output_Main": {
-						"volume": 0.8
+						"volume": 1.0
+					},
+					"Filter_Offset": {
+						"mode": 1,
+						"cutoff": 20.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.613
 					}
 				},
 				"macro_values": {},
@@ -651,7 +711,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 1824.0,
+			"position_x": 2256.0,
 			"position_y": 432.0
 		},
 		"LFO_Swell": {
@@ -682,15 +742,37 @@
 				"motion": 0.2,
 				"mix": 0.4
 			},
-			"position_x": 2256.0,
+			"position_x": 2688.0,
 			"position_y": 432.0
 		},
 		"Output_Main": {
 			"type": "NodeOutput",
 			"params": {
-				"volume": 0.8
+				"volume": 1.0
 			},
-			"position_x": 2688.0,
+			"position_x": 3552.0,
+			"position_y": 432.0
+		},
+		"Filter_Offset": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 1,
+				"cutoff": 20.0,
+				"resonance": 0.707,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 816.0
+		},
+		"Gain_Trim": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.546
+			},
+			"position_x": 3120.0,
 			"position_y": 432.0
 		}
 	},
@@ -756,7 +838,7 @@
 			"to_port": 0
 		},
 		{
-			"from_node": "Filter_Sea",
+			"from_node": "Filter_Offset",
 			"from_port": 0,
 			"to_node": "ADSR_Amp",
 			"to_port": 0
@@ -769,6 +851,18 @@
 		},
 		{
 			"from_node": "Reverb_Shore",
+			"from_port": 0,
+			"to_node": "Gain_Trim",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Sea",
+			"from_port": 0,
+			"to_node": "Filter_Offset",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Trim",
 			"from_port": 0,
 			"to_node": "Output_Main",
 			"to_port": 0

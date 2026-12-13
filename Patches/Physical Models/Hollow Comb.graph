@@ -94,7 +94,15 @@
 						"mix": 0.28
 					},
 					"Output_Main": {
-						"volume": 0.35
+						"volume": 1.0
+					},
+					"Stereo_Balance": {
+						"mid_gain": 0.0,
+						"side_gain": 0.0,
+						"pan": 0.5
+					},
+					"Gain_Trim": {
+						"gain": 0.681
 					}
 				},
 				"macro_values": {},
@@ -187,7 +195,15 @@
 						"mix": 0.28
 					},
 					"Output_Main": {
-						"volume": 0.35
+						"volume": 1.0
+					},
+					"Stereo_Balance": {
+						"mid_gain": 0.0,
+						"side_gain": 0.0,
+						"pan": -0.4
+					},
+					"Gain_Trim": {
+						"gain": 0.599
 					}
 				},
 				"macro_values": {},
@@ -353,7 +369,7 @@
 				"mix": 0.25,
 				"feedback": 0.0
 			},
-			"position_x": 2688.0,
+			"position_x": 3120.0,
 			"position_y": 816.0
 		},
 		"Reverb_Hall": {
@@ -367,15 +383,33 @@
 				"motion": 0.2,
 				"mix": 0.28
 			},
-			"position_x": 3120.0,
+			"position_x": 3552.0,
 			"position_y": 816.0
 		},
 		"Output_Main": {
 			"type": "NodeOutput",
 			"params": {
-				"volume": 0.35
+				"volume": 1.0
 			},
-			"position_x": 3552.0,
+			"position_x": 4416.0,
+			"position_y": 816.0
+		},
+		"Stereo_Balance": {
+			"type": "NodeStereo",
+			"params": {
+				"mid_gain": 0.0,
+				"side_gain": 0.0,
+				"pan": 0.5
+			},
+			"position_x": 2688.0,
+			"position_y": 816.0
+		},
+		"Gain_Trim": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.681
+			},
+			"position_x": 3984.0,
 			"position_y": 816.0
 		}
 	},
@@ -441,7 +475,7 @@
 			"to_port": 0
 		},
 		{
-			"from_node": "ADSR_Amp",
+			"from_node": "Stereo_Balance",
 			"from_port": 0,
 			"to_node": "Chorus_Wide",
 			"to_port": 0
@@ -454,6 +488,18 @@
 		},
 		{
 			"from_node": "Reverb_Hall",
+			"from_port": 0,
+			"to_node": "Gain_Trim",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Amp",
+			"from_port": 0,
+			"to_node": "Stereo_Balance",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Trim",
 			"from_port": 0,
 			"to_node": "Output_Main",
 			"to_port": 0

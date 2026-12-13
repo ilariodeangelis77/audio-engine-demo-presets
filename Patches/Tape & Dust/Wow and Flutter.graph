@@ -96,7 +96,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 1824.0,
+			"position_x": 2256.0,
 			"position_y": 48.0
 		},
 		"LFO_Wow": {
@@ -144,15 +144,29 @@
 				"motion": 0.2,
 				"mix": 0.15
 			},
-			"position_x": 2256.0,
+			"position_x": 2688.0,
 			"position_y": 48.0
 		},
 		"Output_Main": {
 			"type": "NodeOutput",
 			"params": {
-				"volume": 0.8
+				"volume": 0.285
 			},
-			"position_x": 2688.0,
+			"position_x": 3120.0,
+			"position_y": 48.0
+		},
+		"Filter_Offset": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 1,
+				"cutoff": 20.0,
+				"resonance": 0.707,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1824.0,
 			"position_y": 48.0
 		}
 	},
@@ -200,7 +214,7 @@
 			"to_port": 0
 		},
 		{
-			"from_node": "Filter_Tape",
+			"from_node": "Filter_Offset",
 			"from_port": 0,
 			"to_node": "ADSR_Amp",
 			"to_port": 0
@@ -215,6 +229,12 @@
 			"from_node": "Reverb_Room",
 			"from_port": 0,
 			"to_node": "Output_Main",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Tape",
+			"from_port": 0,
+			"to_node": "Filter_Offset",
 			"to_port": 0
 		}
 	],

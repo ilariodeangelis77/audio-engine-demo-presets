@@ -100,10 +100,15 @@
 						"mix": 0.2
 					},
 					"Gain_Trim": {
-						"gain": 0.522
+						"gain": 0.486
 					},
 					"Output_Main": {
 						"volume": 1.0
+					},
+					"Math_KeyHeight": {
+						"operator": 3,
+						"scale": 0.01,
+						"value": 10.0
 					}
 				},
 				"macro_values": {},
@@ -202,10 +207,15 @@
 						"mix": 0.2
 					},
 					"Gain_Trim": {
-						"gain": 0.253
+						"gain": 0.237
 					},
 					"Output_Main": {
 						"volume": 1.0
+					},
+					"Math_KeyHeight": {
+						"operator": 3,
+						"scale": 0.01,
+						"value": 10.0
 					}
 				},
 				"macro_values": {},
@@ -377,7 +387,7 @@
 		"Gain_Trim": {
 			"type": "NodeGain",
 			"params": {
-				"gain": 0.522
+				"gain": 0.486
 			},
 			"position_x": 2688.0,
 			"position_y": 816.0
@@ -389,6 +399,16 @@
 			},
 			"position_x": 3120.0,
 			"position_y": 816.0
+		},
+		"Math_KeyHeight": {
+			"type": "NodeMath",
+			"params": {
+				"operator": 3,
+				"scale": 0.01,
+				"value": 10.0
+			},
+			"position_x": 528.0,
+			"position_y": 1584.0
 		}
 	},
 	"connections": [
@@ -445,6 +465,12 @@
 			"from_port": 0,
 			"to_node": "Output_Main",
 			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Math_KeyHeight",
+			"to_port": 0
 		}
 	],
 	"modulation_routes": [
@@ -475,6 +501,40 @@
 			"scale_port": 0,
 			"ui_color": "#73c8ff",
 			"label": "tremolo",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 2,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "Math_KeyHeight",
+			"source_port": 0,
+			"target_node": "Resonator_Tine",
+			"target_port": 12,
+			"depth": 0.025,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 0.25,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#a9b36a",
+			"label": "harder up high",
 			"selected": false,
 			"voice_mode": "auto",
 			"source_voice_scope": "auto",

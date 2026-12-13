@@ -109,7 +109,7 @@
 				"feedback": 0.25,
 				"mix": 0.15
 			},
-			"position_x": 1824.0,
+			"position_x": 2256.0,
 			"position_y": 816.0
 		},
 		"Reverb_Hall": {
@@ -123,15 +123,29 @@
 				"motion": 0.2,
 				"mix": 0.35
 			},
-			"position_x": 2256.0,
+			"position_x": 2688.0,
 			"position_y": 816.0
 		},
 		"Output_Main": {
 			"type": "NodeOutput",
 			"params": {
-				"volume": 0.8
+				"volume": 0.303
 			},
-			"position_x": 2688.0,
+			"position_x": 3120.0,
+			"position_y": 816.0
+		},
+		"Filter_Offset": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 1,
+				"cutoff": 20.0,
+				"resonance": 0.707,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1824.0,
 			"position_y": 816.0
 		}
 	},
@@ -185,7 +199,7 @@
 			"to_port": 0
 		},
 		{
-			"from_node": "ADSR_Amp",
+			"from_node": "Filter_Offset",
 			"from_port": 0,
 			"to_node": "Delay_Echo",
 			"to_port": 0
@@ -200,6 +214,12 @@
 			"from_node": "Reverb_Hall",
 			"from_port": 0,
 			"to_node": "Output_Main",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Amp",
+			"from_port": 0,
+			"to_node": "Filter_Offset",
 			"to_port": 0
 		}
 	],

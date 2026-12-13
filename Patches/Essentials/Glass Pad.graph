@@ -98,7 +98,24 @@
 						"mix": 0.35
 					},
 					"Output_Main": {
-						"volume": 0.8
+						"volume": 1.0
+					},
+					"Math_KeyHeight": {
+						"operator": 3,
+						"scale": 0.01,
+						"value": 10.0
+					},
+					"Filter_Offset": {
+						"mode": 1,
+						"cutoff": 20.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.766
 					}
 				},
 				"macro_values": {},
@@ -195,7 +212,24 @@
 						"mix": 0.15
 					},
 					"Output_Main": {
-						"volume": 0.8
+						"volume": 1.0
+					},
+					"Math_KeyHeight": {
+						"operator": 3,
+						"scale": 0.01,
+						"value": 10.0
+					},
+					"Filter_Offset": {
+						"mode": 1,
+						"cutoff": 20.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.261
 					}
 				},
 				"macro_values": {},
@@ -292,7 +326,24 @@
 						"mix": 0.25
 					},
 					"Output_Main": {
-						"volume": 0.8
+						"volume": 1.0
+					},
+					"Math_KeyHeight": {
+						"operator": 3,
+						"scale": 0.01,
+						"value": 10.0
+					},
+					"Filter_Offset": {
+						"mode": 1,
+						"cutoff": 20.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 1.89
 					}
 				},
 				"macro_values": {},
@@ -389,7 +440,24 @@
 						"mix": 0.1
 					},
 					"Output_Main": {
-						"volume": 0.8
+						"volume": 1.0
+					},
+					"Math_KeyHeight": {
+						"operator": 3,
+						"scale": 0.01,
+						"value": 10.0
+					},
+					"Filter_Offset": {
+						"mode": 1,
+						"cutoff": 20.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.306
 					}
 				},
 				"macro_values": {},
@@ -527,7 +595,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 1824.0,
+			"position_x": 2256.0,
 			"position_y": 432.0
 		},
 		"ADSR_Filter": {
@@ -569,7 +637,7 @@
 				"mix": 0.35,
 				"feedback": 0.0
 			},
-			"position_x": 2256.0,
+			"position_x": 2688.0,
 			"position_y": 432.0
 		},
 		"Reverb_Hall": {
@@ -583,15 +651,47 @@
 				"motion": 0.2,
 				"mix": 0.35
 			},
-			"position_x": 2688.0,
+			"position_x": 3120.0,
 			"position_y": 432.0
 		},
 		"Output_Main": {
 			"type": "NodeOutput",
 			"params": {
-				"volume": 0.8
+				"volume": 1.0
 			},
-			"position_x": 3120.0,
+			"position_x": 3984.0,
+			"position_y": 432.0
+		},
+		"Math_KeyHeight": {
+			"type": "NodeMath",
+			"params": {
+				"operator": 3,
+				"scale": 0.01,
+				"value": 10.0
+			},
+			"position_x": 528.0,
+			"position_y": 1296.0
+		},
+		"Filter_Offset": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 1,
+				"cutoff": 20.0,
+				"resonance": 0.707,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 432.0
+		},
+		"Gain_Trim": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.766
+			},
+			"position_x": 3552.0,
 			"position_y": 432.0
 		}
 	},
@@ -663,7 +763,7 @@
 			"to_port": 0
 		},
 		{
-			"from_node": "Filter_Main",
+			"from_node": "Filter_Offset",
 			"from_port": 0,
 			"to_node": "ADSR_Amp",
 			"to_port": 0
@@ -682,6 +782,24 @@
 		},
 		{
 			"from_node": "Reverb_Hall",
+			"from_port": 0,
+			"to_node": "Gain_Trim",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Math_KeyHeight",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Main",
+			"from_port": 0,
+			"to_node": "Filter_Offset",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Trim",
 			"from_port": 0,
 			"to_node": "Output_Main",
 			"to_port": 0
@@ -783,6 +901,40 @@
 			"scale_port": 0,
 			"ui_color": "#c18cff",
 			"label": "mod wheel opens the filter",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 4,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "Math_KeyHeight",
+			"source_port": 0,
+			"target_node": "ADSR_Amp",
+			"target_port": 6,
+			"depth": -0.06,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -0.6,
+			"max_value": 0.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#ff9a6a",
+			"label": "level by key",
 			"selected": false,
 			"voice_mode": "auto",
 			"source_voice_scope": "auto",

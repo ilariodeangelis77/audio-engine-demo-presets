@@ -49,7 +49,7 @@
 						"color": 0.55,
 						"color_mod_depth": 0.0,
 						"noise": 0.1,
-						"length": 10.0,
+						"length": 0.3,
 						"density": 50.0,
 						"density_mod_depth": 0.0,
 						"velocity_amount": 0.4,
@@ -69,10 +69,13 @@
 						"mix": 0.22
 					},
 					"Gain_Trim": {
-						"gain": 2.0
+						"gain": 1.45
 					},
 					"Output_Main": {
 						"volume": 1.0
+					},
+					"Gain_Makeup": {
+						"gain": 1.5
 					}
 				},
 				"macro_values": {},
@@ -120,7 +123,7 @@
 						"color": 0.35,
 						"color_mod_depth": 0.0,
 						"noise": 0.1,
-						"length": 10.0,
+						"length": 0.3,
 						"density": 50.0,
 						"density_mod_depth": 0.0,
 						"velocity_amount": 0.4,
@@ -140,10 +143,13 @@
 						"mix": 0.22
 					},
 					"Gain_Trim": {
-						"gain": 2.0
+						"gain": 1.95
 					},
 					"Output_Main": {
 						"volume": 1.0
+					},
+					"Gain_Makeup": {
+						"gain": 1.5
 					}
 				},
 				"macro_values": {},
@@ -234,7 +240,7 @@
 				"color": 0.55,
 				"color_mod_depth": 0.0,
 				"noise": 0.1,
-				"length": 10.0,
+				"length": 0.3,
 				"density": 50.0,
 				"density_mod_depth": 0.0,
 				"velocity_amount": 0.4,
@@ -264,9 +270,9 @@
 		"Gain_Trim": {
 			"type": "NodeGain",
 			"params": {
-				"gain": 2.0
+				"gain": 1.45
 			},
-			"position_x": 1392.0,
+			"position_x": 1824.0,
 			"position_y": 816.0
 		},
 		"Output_Main": {
@@ -274,7 +280,15 @@
 			"params": {
 				"volume": 1.0
 			},
-			"position_x": 1824.0,
+			"position_x": 2256.0,
+			"position_y": 816.0
+		},
+		"Gain_Makeup": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 1.5
+			},
+			"position_x": 1392.0,
 			"position_y": 816.0
 		}
 	},
@@ -304,7 +318,7 @@
 			"to_port": 0
 		},
 		{
-			"from_node": "Reverb_Plate",
+			"from_node": "Gain_Makeup",
 			"from_port": 0,
 			"to_node": "Gain_Trim",
 			"to_port": 0
@@ -313,6 +327,12 @@
 			"from_node": "Gain_Trim",
 			"from_port": 0,
 			"to_node": "Output_Main",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Plate",
+			"from_port": 0,
+			"to_node": "Gain_Makeup",
 			"to_port": 0
 		}
 	],

@@ -79,7 +79,10 @@
 						"mix": 0.1
 					},
 					"Output_Main": {
-						"volume": 0.8
+						"volume": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 1.16
 					}
 				},
 				"macro_values": {},
@@ -157,7 +160,10 @@
 						"mix": 0.2
 					},
 					"Output_Main": {
-						"volume": 0.8
+						"volume": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 1.36
 					}
 				},
 				"macro_values": {},
@@ -235,7 +241,10 @@
 						"mix": 0.5
 					},
 					"Output_Main": {
-						"volume": 0.8
+						"volume": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 1.12
 					}
 				},
 				"macro_values": {},
@@ -313,7 +322,10 @@
 						"mix": 0.3
 					},
 					"Output_Main": {
-						"volume": 0.8
+						"volume": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 2.0
 					}
 				},
 				"macro_values": {},
@@ -391,7 +403,10 @@
 						"mix": 0.35
 					},
 					"Output_Main": {
-						"volume": 0.8
+						"volume": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.796
 					}
 				},
 				"macro_values": {},
@@ -469,7 +484,10 @@
 						"mix": 0.05
 					},
 					"Output_Main": {
-						"volume": 0.8
+						"volume": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.539
 					}
 				},
 				"macro_values": {},
@@ -715,7 +733,15 @@
 		"Output_Main": {
 			"type": "NodeOutput",
 			"params": {
-				"volume": 0.8
+				"volume": 1.0
+			},
+			"position_x": 3984.0,
+			"position_y": 48.0
+		},
+		"Gain_Trim": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 1.16
 			},
 			"position_x": 3552.0,
 			"position_y": 48.0
@@ -796,6 +822,12 @@
 		},
 		{
 			"from_node": "Reverb_Comet",
+			"from_port": 0,
+			"to_node": "Gain_Trim",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Trim",
 			"from_port": 0,
 			"to_node": "Output_Main",
 			"to_port": 0

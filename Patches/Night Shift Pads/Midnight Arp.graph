@@ -93,7 +93,10 @@
 						"mix": 0.2
 					},
 					"Output_Main": {
-						"volume": 0.8
+						"volume": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.601
 					}
 				},
 				"macro_values": {},
@@ -185,7 +188,10 @@
 						"mix": 0.2
 					},
 					"Output_Main": {
-						"volume": 0.8
+						"volume": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.519
 					}
 				},
 				"macro_values": {},
@@ -374,7 +380,15 @@
 		"Output_Main": {
 			"type": "NodeOutput",
 			"params": {
-				"volume": 0.8
+				"volume": 1.0
+			},
+			"position_x": 3984.0,
+			"position_y": 48.0
+		},
+		"Gain_Trim": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.601
 			},
 			"position_x": 3552.0,
 			"position_y": 48.0
@@ -449,6 +463,12 @@
 		},
 		{
 			"from_node": "Reverb_Plate",
+			"from_port": 0,
+			"to_node": "Gain_Trim",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Trim",
 			"from_port": 0,
 			"to_node": "Output_Main",
 			"to_port": 0

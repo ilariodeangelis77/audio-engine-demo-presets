@@ -112,10 +112,19 @@
 						"mix": 0.0
 					},
 					"Gain_Trim": {
-						"gain": 0.173
+						"gain": 0.175
 					},
 					"Output_Main": {
 						"volume": 1.0
+					},
+					"Filter_Offset": {
+						"mode": 1,
+						"cutoff": 20.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
 					}
 				},
 				"macro_values": {},
@@ -226,10 +235,19 @@
 						"mix": 0.3
 					},
 					"Gain_Trim": {
-						"gain": 0.304
+						"gain": 0.315
 					},
 					"Output_Main": {
 						"volume": 1.0
+					},
+					"Filter_Offset": {
+						"mode": 1,
+						"cutoff": 20.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
 					}
 				},
 				"macro_values": {},
@@ -422,7 +440,7 @@
 			"params": {
 				"gain": 1.0
 			},
-			"position_x": 2256.0,
+			"position_x": 2688.0,
 			"position_y": 432.0
 		},
 		"ADSR_Amp": {
@@ -435,7 +453,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 2688.0,
+			"position_x": 3120.0,
 			"position_y": 432.0
 		},
 		"Delay_Echo": {
@@ -445,15 +463,15 @@
 				"feedback": 0.4,
 				"mix": 0.0
 			},
-			"position_x": 3120.0,
+			"position_x": 3552.0,
 			"position_y": 432.0
 		},
 		"Gain_Trim": {
 			"type": "NodeGain",
 			"params": {
-				"gain": 0.173
+				"gain": 0.175
 			},
-			"position_x": 3552.0,
+			"position_x": 3984.0,
 			"position_y": 432.0
 		},
 		"Output_Main": {
@@ -461,7 +479,21 @@
 			"params": {
 				"volume": 1.0
 			},
-			"position_x": 3984.0,
+			"position_x": 4416.0,
+			"position_y": 432.0
+		},
+		"Filter_Offset": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 1,
+				"cutoff": 20.0,
+				"resonance": 0.707,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 2256.0,
 			"position_y": 432.0
 		}
 	},
@@ -539,7 +571,7 @@
 			"to_port": 0
 		},
 		{
-			"from_node": "Filter_Horn",
+			"from_node": "Filter_Offset",
 			"from_port": 0,
 			"to_node": "Gain_Blast",
 			"to_port": 0
@@ -566,6 +598,12 @@
 			"from_node": "Gain_Trim",
 			"from_port": 0,
 			"to_node": "Output_Main",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Horn",
+			"from_port": 0,
+			"to_node": "Filter_Offset",
 			"to_port": 0
 		}
 	],

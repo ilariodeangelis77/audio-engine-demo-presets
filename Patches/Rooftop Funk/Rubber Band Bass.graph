@@ -92,10 +92,19 @@
 						"output_scale": 1.0
 					},
 					"Gain_Trim": {
-						"gain": 0.139
+						"gain": 0.129
 					},
 					"Output_Main": {
 						"volume": 1.0
+					},
+					"Filter_Offset": {
+						"mode": 1,
+						"cutoff": 20.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
 					}
 				},
 				"macro_values": {},
@@ -186,10 +195,19 @@
 						"output_scale": 1.0
 					},
 					"Gain_Trim": {
-						"gain": 0.083
+						"gain": 0.0923
 					},
 					"Output_Main": {
 						"volume": 1.0
+					},
+					"Filter_Offset": {
+						"mode": 1,
+						"cutoff": 20.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
 					}
 				},
 				"macro_values": {},
@@ -349,7 +367,7 @@
 			"params": {
 				"gain": 0.35
 			},
-			"position_x": 1824.0,
+			"position_x": 2256.0,
 			"position_y": 1584.0
 		},
 		"Filter_Squelch": {
@@ -376,15 +394,15 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 1824.0,
+			"position_x": 2256.0,
 			"position_y": 432.0
 		},
 		"Gain_Trim": {
 			"type": "NodeGain",
 			"params": {
-				"gain": 0.139
+				"gain": 0.129
 			},
-			"position_x": 2256.0,
+			"position_x": 2688.0,
 			"position_y": 432.0
 		},
 		"Output_Main": {
@@ -392,7 +410,21 @@
 			"params": {
 				"volume": 1.0
 			},
-			"position_x": 2688.0,
+			"position_x": 3120.0,
+			"position_y": 432.0
+		},
+		"Filter_Offset": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 1,
+				"cutoff": 20.0,
+				"resonance": 0.707,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1824.0,
 			"position_y": 432.0
 		}
 	},
@@ -458,7 +490,7 @@
 			"to_port": 0
 		},
 		{
-			"from_node": "Filter_Squelch",
+			"from_node": "Filter_Offset",
 			"from_port": 0,
 			"to_node": "ADSR_Amp",
 			"to_port": 0
@@ -497,6 +529,12 @@
 			"from_node": "Gain_Pop",
 			"from_port": 0,
 			"to_node": "Gain_Trim",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Squelch",
+			"from_port": 0,
+			"to_node": "Filter_Offset",
 			"to_port": 0
 		}
 	],

@@ -101,7 +101,7 @@
 		"Output_Main": {
 			"type": "NodeOutput",
 			"params": {
-				"volume": 0.85
+				"volume": 0.196
 			},
 			"position_x": 2256.0,
 			"position_y": 48.0

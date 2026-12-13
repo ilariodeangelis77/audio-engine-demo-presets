@@ -216,16 +216,29 @@
 				"motion": 0.2,
 				"mix": 0.35
 			},
-			"position_x": 2688.0,
+			"position_x": 3120.0,
 			"position_y": 816.0
 		},
 		"Output_Main": {
 			"type": "NodeOutput",
 			"params": {
-				"volume": 0.8
+				"volume": 0.303
 			},
-			"position_x": 3120.0,
+			"position_x": 3552.0,
 			"position_y": 816.0
+		},
+		"ADSR_Crackle": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1500.0,
+				"decay_ms": 1000.0,
+				"sustain_lvl": 1.0,
+				"release_ms": 3500.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 2688.0,
+			"position_y": 1968.0
 		}
 	},
 	"connections": [
@@ -344,6 +357,12 @@
 			"to_port": 0
 		},
 		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Crackle",
+			"to_port": 1
+		},
+		{
 			"from_node": "Noise_Crackle",
 			"from_port": 0,
 			"to_node": "Filter_Crackle",
@@ -357,6 +376,12 @@
 		},
 		{
 			"from_node": "Gain_Crackle",
+			"from_port": 0,
+			"to_node": "ADSR_Crackle",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Crackle",
 			"from_port": 0,
 			"to_node": "Reverb_Ambience",
 			"to_port": 0

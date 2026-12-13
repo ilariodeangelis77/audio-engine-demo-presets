@@ -104,7 +104,7 @@
 						"mix": 0.45
 					},
 					"Output_Main": {
-						"volume": 0.8
+						"volume": 1.0
 					},
 					"LFO_Tide": {
 						"frequency": 0.08,
@@ -117,6 +117,9 @@
 						"phase_offset": 0.0,
 						"output_scale": 1.0,
 						"sync_division_beats": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.881
 					}
 				},
 				"macro_values": {},
@@ -219,7 +222,7 @@
 						"mix": 0.45
 					},
 					"Output_Main": {
-						"volume": 0.8
+						"volume": 1.0
 					},
 					"LFO_Tide": {
 						"frequency": 0.08,
@@ -232,6 +235,9 @@
 						"phase_offset": 0.0,
 						"output_scale": 1.0,
 						"sync_division_beats": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.57
 					}
 				},
 				"macro_values": {},
@@ -456,9 +462,9 @@
 		"Output_Main": {
 			"type": "NodeOutput",
 			"params": {
-				"volume": 0.8
+				"volume": 1.0
 			},
-			"position_x": 3984.0,
+			"position_x": 4416.0,
 			"position_y": 432.0
 		},
 		"LFO_Tide": {
@@ -477,6 +483,14 @@
 			},
 			"position_x": 1392.0,
 			"position_y": 1200.0
+		},
+		"Gain_Trim": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.881
+			},
+			"position_x": 3984.0,
+			"position_y": 432.0
 		}
 	},
 	"connections": [
@@ -602,6 +616,12 @@
 		},
 		{
 			"from_node": "Reverb_Hall",
+			"from_port": 0,
+			"to_node": "Gain_Trim",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Trim",
 			"from_port": 0,
 			"to_node": "Output_Main",
 			"to_port": 0
