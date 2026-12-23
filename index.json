@@ -6,7 +6,7 @@
 	"description": "The example library of the Audio Engine preset manager, made real: patches, snippets and module presets built only from the engine's own modules.",
 	"homepage": "https://github.com/ilariodeangelis77/audio-engine-demo-presets",
 	"license": "CC-BY-4.0",
-	"updated": "2026-12-23T16:33:09Z",
+	"updated": "2026-12-23T16:47:44Z",
 	"presets": [
 		{
 			"path": "Module Presets/Glacial Drift.graph",
@@ -68,6 +68,79 @@
 			"tags": [
 				"Soft",
 				"Evolving"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Back Room/Broken Radio.graph",
+			"id": "57929cfd-a207-5828-8255-c5010657f343",
+			"version": 1,
+			"sha256": "ae977aa8b3412c57d4bfce84981c93c422c0fba09f8dcb5f75fe283f7f2a13d0",
+			"size": 33909,
+			"kind": "patch",
+			"name": "Broken Radio",
+			"category": "FX & Texture",
+			"tags": [
+				"Guitar",
+				"Dirty",
+				"Dark",
+				"Evolving",
+				"Lo-Fi"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Back Room/Candle Choir.graph",
+			"id": "88cde2d9-6125-5612-a708-aa7cbb143f08",
+			"version": 1,
+			"sha256": "0e8fd04c1ceba019fad3253503c40dfb14377d6338b9b1ceeabaee0ed54f7924",
+			"size": 32867,
+			"kind": "patch",
+			"name": "Candle Choir",
+			"category": "FX & Texture",
+			"tags": [
+				"Guitar",
+				"Clean",
+				"Ambient",
+				"Wide",
+				"Cinematic"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Back Room/Slap Alley.graph",
+			"id": "d048c788-0b82-512c-bff9-08dd4ed8baba",
+			"version": 1,
+			"sha256": "becac7cbb54dbdb785e4b9b1360284ecb63b3eb9455a751fda16e6860a8076e9",
+			"size": 35239,
+			"kind": "patch",
+			"name": "Slap Alley",
+			"category": "FX & Texture",
+			"tags": [
+				"Guitar",
+				"Retro",
+				"Warm",
+				"Percussive"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Back Room/Slow Orbit.graph",
+			"id": "7064bf86-b222-5c2f-88ba-414c7cac1b12",
+			"version": 1,
+			"sha256": "6763c93e01713fe5b52f14c553ff7dd27d02d26b8da9fde856cdb250f549d3fe",
+			"size": 28925,
+			"kind": "patch",
+			"name": "Slow Orbit",
+			"category": "FX & Texture",
+			"tags": [
+				"Guitar",
+				"Warm",
+				"Retro"
 			],
 			"author": "Ilario De Angelis",
 			"license": "CC-BY-4.0"
@@ -881,6 +954,23 @@
 			"tags": [
 				"Guitar",
 				"Wide",
+				"Dirty"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Guitar Examples/Two Microphones.graph",
+			"id": "667fde6f-9ff9-553d-b0b2-a8bc0e93d26e",
+			"version": 1,
+			"sha256": "c815780411302f6cbc9e017fe5006b03e277fd6b93a68f969efeb4d008cbb1e9",
+			"size": 21659,
+			"kind": "patch",
+			"name": "Two Microphones",
+			"category": "FX & Texture",
+			"tags": [
+				"Guitar",
+				"Warm",
 				"Dirty"
 			],
 			"author": "Ilario De Angelis",
@@ -2495,6 +2585,138 @@
 			"license": "CC-BY-4.0"
 		},
 		{
+			"path": "Snippets/Guitar Amp.graph",
+			"id": "5fb8ee1a-f997-5bb5-a177-a2ec3b7f7aa1",
+			"version": 1,
+			"sha256": "87cfce2354d89ba5bb7ee27572da5028229f5939eb76c00de50139e9d9ce6b73",
+			"size": 9185,
+			"kind": "snippet",
+			"name": "Guitar Amp",
+			"category": "FX & Texture",
+			"tags": [
+				"Guitar",
+				"Amp",
+				"Warm"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Snippets/Guitar Cab.graph",
+			"id": "9900a196-38ae-558e-b2d9-7f745b02b513",
+			"version": 1,
+			"sha256": "25ca4ee3c006d7a88c5e5c9fc99ecc1e117b42d6ad57776b348dfc85667577c1",
+			"size": 4692,
+			"kind": "snippet",
+			"name": "Guitar Cab",
+			"category": "FX & Texture",
+			"tags": [
+				"Guitar",
+				"Cab",
+				"Warm"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Snippets/Guitar Doubler.graph",
+			"id": "dca3929e-4559-57e4-a15a-481b457ef25a",
+			"version": 1,
+			"sha256": "93daec9b0eab29ba7a82fc0ec201024c2d3b29dae3971c47a4cf17ee0a1789ea",
+			"size": 8593,
+			"kind": "snippet",
+			"name": "Guitar Doubler",
+			"category": "FX & Texture",
+			"tags": [
+				"Guitar",
+				"Pedal",
+				"Wide"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Snippets/Guitar Drive.graph",
+			"id": "985072bc-d272-5952-a2c6-5430b619e2b7",
+			"version": 1,
+			"sha256": "134153a9c23fa4c0524bac8cff42e99d80adf03bf4145724b13ef9dc08be0f36",
+			"size": 5633,
+			"kind": "snippet",
+			"name": "Guitar Drive",
+			"category": "FX & Texture",
+			"tags": [
+				"Guitar",
+				"Pedal",
+				"Dirty"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Snippets/Guitar Fuzz.graph",
+			"id": "4cff70b2-ec42-5d32-af70-77b0b2dc460c",
+			"version": 1,
+			"sha256": "0e6de880830675eb75be50ee1ca5b38fa96cc3f5719cc9bee0ce321d4bc536e0",
+			"size": 5603,
+			"kind": "snippet",
+			"name": "Guitar Fuzz",
+			"category": "FX & Texture",
+			"tags": [
+				"Guitar",
+				"Pedal",
+				"Aggressive"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Snippets/Guitar Input.graph",
+			"id": "bbd9948b-ca4a-547b-91f4-bf7e1b86add2",
+			"version": 1,
+			"sha256": "aa41af54893a95e620cbcc077972ff1fd10c40419299b76b8df3c6559121c75b",
+			"size": 4431,
+			"kind": "snippet",
+			"name": "Guitar Input",
+			"category": "FX & Texture",
+			"tags": [
+				"Guitar"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Snippets/Guitar Tremolo.graph",
+			"id": "7f70c3db-7422-55fa-aecf-35be72bbdb4b",
+			"version": 1,
+			"sha256": "71000395fbbcf48f5f3adcbe20f299c42d957b6636332864014e9d707b4fc107",
+			"size": 5714,
+			"kind": "snippet",
+			"name": "Guitar Tremolo",
+			"category": "FX & Texture",
+			"tags": [
+				"Guitar",
+				"Pedal"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Snippets/Guitar Wah.graph",
+			"id": "e7d48e5e-4399-572a-afe6-b6d2d6f55c18",
+			"version": 1,
+			"sha256": "134ad29e0bf2058e0e77ef6ba758fdd49163a5dfcd43de90d590dcd8ce024e5b",
+			"size": 7281,
+			"kind": "snippet",
+			"name": "Guitar Wah",
+			"category": "FX & Texture",
+			"tags": [
+				"Guitar",
+				"Pedal"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
 			"path": "Snippets/Rotor Cabinet.graph",
 			"id": "bebb750b-14bd-5a22-b467-ae0b78235ffb",
 			"version": 1,
@@ -2524,6 +2746,22 @@
 				"Warm",
 				"Dirty",
 				"Retro"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Snippets/Two-mic Cab.graph",
+			"id": "1a711aed-522f-5af5-90d9-eb666143a090",
+			"version": 1,
+			"sha256": "78d233fb5d75ad9180df50b4d07a517108158ccd49a8f14dd162e5c04bf1dbc3",
+			"size": 6243,
+			"kind": "snippet",
+			"name": "Two-mic Cab",
+			"category": "FX & Texture",
+			"tags": [
+				"Guitar",
+				"Cab"
 			],
 			"author": "Ilario De Angelis",
 			"license": "CC-BY-4.0"
@@ -2686,6 +2924,32 @@
 		"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
 	},
 	"packs": [
+		{
+			"id": "back-room",
+			"name": "Back Room",
+			"description": "Patches a guitar plays through: a slow phaser, a choir behind clean chords, a slapback alley and a broken radio. They need the plugin on an audio track.",
+			"folders": [
+				"Patches/Back Room"
+			],
+			"art": {
+				"tile": {
+					"path": "packs/back-room/tile.png",
+					"sha256": "56a2a0bf38e49bc60caf487e9fa1ba356ab1a9ec1dbdaf89f61273fb12c8940e",
+					"size": 58960
+				},
+				"banner": {
+					"path": "packs/back-room/banner.png",
+					"sha256": "f58ca38aefd62b78cbab03995fc28a13935a00f1c956cbbc9590a6ba1a038d10",
+					"size": 126464,
+					"focus": [
+						0.71875,
+						0.5
+					]
+				},
+				"accent": "#3fb29c",
+				"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
+			}
+		},
 		{
 			"id": "capture-examples",
 			"name": "Capture Examples",
@@ -2871,7 +3135,7 @@
 		{
 			"id": "guitar-examples",
 			"name": "Guitar Examples",
-			"description": "Ten patches a guitar plays through, with amps, pedals and cabs built from modules. They need the plugin on an audio track.",
+			"description": "Patches a guitar plays through, with amps, pedals and cabs built from modules. They need the plugin on an audio track.",
 			"folders": [
 				"Patches/Guitar Examples"
 			],

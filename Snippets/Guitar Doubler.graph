@@ -1,0 +1,366 @@
+{
+	"version": 1,
+	"max_voices": 1,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"graph_role": "full_graph",
+	"preset": {
+		"format": 1,
+		"id": "dca3929e-4559-57e4-a15a-481b457ef25a",
+		"kind": "snippet",
+		"name": "Guitar Doubler",
+		"author": "Ilario De Angelis",
+		"description": "Two takes out of one: the right side a little late, and never by the same amount.",
+		"category": "FX & Texture",
+		"tags": [
+			"Guitar",
+			"Pedal",
+			"Wide"
+		],
+		"created": "2026-12-23T00:00:00Z",
+		"modified": "2026-12-23T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"Doubler": {
+			"type": "NodeGraphMacro",
+			"params": {
+				"macro_name": "Doubler",
+				"macro_values": {
+					"width": 0.5,
+					"on": 1.0
+				},
+				"macro_graph": {
+					"schema": "audio_graph.graph.v1",
+					"version": 1,
+					"graph_role": "macro",
+					"max_voices": 1,
+					"modulation_routes": [
+						{
+							"id": 1,
+							"schema_version": 5,
+							"enabled": true,
+							"source_node": "Random_Drift",
+							"source_port": 0,
+							"target_node": "Delay_Second",
+							"target_port": 1,
+							"depth": 2.0,
+							"is_bipolar": true,
+							"input_mode": "bipolar",
+							"source_output_scale": 1.0,
+							"route_type": "control",
+							"transform": "linear",
+							"remap_enabled": false,
+							"remap_curve_id": "",
+							"remap_curve": [],
+							"remap_interpolation": "linear",
+							"clamp_enabled": true,
+							"min_value": -2.0,
+							"max_value": 2.0,
+							"slew_ms": 0.0,
+							"has_scale_source": false,
+							"scale_node": "",
+							"scale_port": 0,
+							"ui_color": "#73c8ff",
+							"label": "drift",
+							"selected": false,
+							"voice_mode": "auto",
+							"source_voice_scope": "auto",
+							"target_voice_scope": "auto",
+							"voice_display": "exact",
+							"voice_aggregation": "none"
+						},
+						{
+							"id": 2,
+							"schema_version": 5,
+							"enabled": true,
+							"source_node": "Knob_Width",
+							"source_port": 0,
+							"target_node": "Stereo_First",
+							"target_port": 3,
+							"depth": -1.0,
+							"is_bipolar": false,
+							"input_mode": "unipolar",
+							"source_output_scale": 1.0,
+							"route_type": "control",
+							"transform": "linear",
+							"remap_enabled": false,
+							"remap_curve_id": "",
+							"remap_curve": [],
+							"remap_interpolation": "linear",
+							"clamp_enabled": true,
+							"min_value": -1.0,
+							"max_value": 0.0,
+							"slew_ms": 0.0,
+							"has_scale_source": false,
+							"scale_node": "",
+							"scale_port": 0,
+							"ui_color": "#a9b36a",
+							"label": "first to the left",
+							"selected": false,
+							"voice_mode": "auto",
+							"source_voice_scope": "auto",
+							"target_voice_scope": "auto",
+							"voice_display": "exact",
+							"voice_aggregation": "none"
+						},
+						{
+							"id": 3,
+							"schema_version": 5,
+							"enabled": true,
+							"source_node": "Knob_Width",
+							"source_port": 0,
+							"target_node": "Stereo_Second",
+							"target_port": 3,
+							"depth": 1.0,
+							"is_bipolar": false,
+							"input_mode": "unipolar",
+							"source_output_scale": 1.0,
+							"route_type": "control",
+							"transform": "linear",
+							"remap_enabled": false,
+							"remap_curve_id": "",
+							"remap_curve": [],
+							"remap_interpolation": "linear",
+							"clamp_enabled": true,
+							"min_value": 0.0,
+							"max_value": 1.0,
+							"slew_ms": 0.0,
+							"has_scale_source": false,
+							"scale_node": "",
+							"scale_port": 0,
+							"ui_color": "#c18cff",
+							"label": "second to the right",
+							"selected": false,
+							"voice_mode": "auto",
+							"source_voice_scope": "auto",
+							"target_voice_scope": "auto",
+							"voice_display": "exact",
+							"voice_aggregation": "none"
+						}
+					],
+					"connections": [
+						{
+							"from_node": "MacroInput",
+							"from_port": 0,
+							"to_node": "Stereo_First",
+							"to_port": 0
+						},
+						{
+							"from_node": "Stereo_First",
+							"from_port": 0,
+							"to_node": "Gain_Both",
+							"to_port": 0
+						},
+						{
+							"from_node": "MacroInput",
+							"from_port": 0,
+							"to_node": "Delay_Second",
+							"to_port": 0
+						},
+						{
+							"from_node": "Delay_Second",
+							"from_port": 0,
+							"to_node": "Stereo_Second",
+							"to_port": 0
+						},
+						{
+							"from_node": "Stereo_Second",
+							"from_port": 0,
+							"to_node": "Gain_Both",
+							"to_port": 0
+						},
+						{
+							"from_node": "MacroInput",
+							"from_port": 0,
+							"to_node": "Crossfade_On",
+							"to_port": 0
+						},
+						{
+							"from_node": "Gain_Both",
+							"from_port": 0,
+							"to_node": "Crossfade_On",
+							"to_port": 1
+						},
+						{
+							"from_node": "Crossfade_On",
+							"from_port": 0,
+							"to_node": "MacroOutput",
+							"to_port": 0
+						}
+					],
+					"nodes": {
+						"MacroInput": {
+							"type": "NodeGraphMacroInput",
+							"params": {
+								"ports": [
+									{
+										"id": "in",
+										"label": "In",
+										"direction": "input",
+										"domain": "AUDIO_CV",
+										"audio_channels": 2,
+										"boundary_node": "MacroInput",
+										"boundary_port": 0,
+										"order": 0
+									}
+								]
+							},
+							"position_x": 96.0,
+							"position_y": 1200.0
+						},
+						"Delay_Second": {
+							"type": "NodeDelay",
+							"params": {
+								"interval": 18.0,
+								"feedback": 0.0,
+								"mix": 1.0
+							},
+							"position_x": 528.0,
+							"position_y": 1200.0
+						},
+						"Random_Drift": {
+							"type": "NodeRandom",
+							"params": {
+								"mode": 1,
+								"rate_hz": 0.7,
+								"rate_mode": 0,
+								"sync_division_beats": 1.0,
+								"trigger_mode": 0,
+								"polarity": 0,
+								"output_scale": 1.0,
+								"seed": 23,
+								"seed_mode": 0
+							},
+							"position_x": 96.0,
+							"position_y": 1584.0
+						},
+						"Stereo_First": {
+							"type": "NodeStereo",
+							"params": {
+								"mid_gain": 0.0,
+								"side_gain": 0.0,
+								"pan": 0.0
+							},
+							"position_x": 960.0,
+							"position_y": 816.0
+						},
+						"Stereo_Second": {
+							"type": "NodeStereo",
+							"params": {
+								"mid_gain": 0.0,
+								"side_gain": 0.0,
+								"pan": 0.0
+							},
+							"position_x": 960.0,
+							"position_y": 1200.0
+						},
+						"Gain_Both": {
+							"type": "NodeGain",
+							"params": {
+								"gain": 1.0
+							},
+							"position_x": 1392.0,
+							"position_y": 816.0
+						},
+						"Knob_Width": {
+							"type": "NodeMacro",
+							"params": {
+								"value": 0.5,
+								"macro_label": "Width"
+							},
+							"position_x": 528.0,
+							"position_y": 1584.0
+						},
+						"Crossfade_On": {
+							"type": "NodeCrossfade",
+							"params": {
+								"mix": 1.0
+							},
+							"position_x": 1824.0,
+							"position_y": 48.0
+						},
+						"MacroOutput": {
+							"type": "NodeGraphMacroOutput",
+							"params": {
+								"ports": [
+									{
+										"id": "out",
+										"label": "Out",
+										"direction": "output",
+										"domain": "AUDIO_CV",
+										"audio_channels": 2,
+										"boundary_node": "MacroOutput",
+										"boundary_port": 0,
+										"order": 0
+									}
+								]
+							},
+							"position_x": 2256.0,
+							"position_y": 48.0
+						}
+					},
+					"bypass_state": {},
+					"chain_members": {},
+					"composition_groups": {},
+					"macro_interface": {
+						"inputs": [
+							{
+								"id": "in",
+								"label": "In",
+								"direction": "input",
+								"domain": "AUDIO_CV",
+								"audio_channels": 2,
+								"boundary_node": "MacroInput",
+								"boundary_port": 0,
+								"order": 0
+							}
+						],
+						"outputs": [
+							{
+								"id": "out",
+								"label": "Out",
+								"direction": "output",
+								"domain": "AUDIO_CV",
+								"audio_channels": 2,
+								"boundary_node": "MacroOutput",
+								"boundary_port": 0,
+								"order": 0
+							}
+						],
+						"controls": [
+							{
+								"id": "width",
+								"label": "Width",
+								"kind": "macro_knob",
+								"node": "Knob_Width",
+								"parameter": "value",
+								"order": 0
+							},
+							{
+								"id": "on",
+								"label": "On",
+								"kind": "direct_alias",
+								"node": "Crossfade_On",
+								"parameter": "mix",
+								"order": 1
+							}
+						],
+						"probes": [],
+						"meters": [],
+						"info": []
+					},
+					"macro_surface": {
+						"layout": {}
+					}
+				}
+			},
+			"position_x": 96.0,
+			"position_y": 48.0
+		}
+	},
+	"connections": [],
+	"modulation_routes": []
+}

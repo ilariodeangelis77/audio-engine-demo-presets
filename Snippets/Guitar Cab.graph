@@ -1,0 +1,219 @@
+{
+	"version": 1,
+	"max_voices": 1,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"graph_role": "full_graph",
+	"preset": {
+		"format": 1,
+		"id": "9900a196-38ae-558e-b2d9-7f745b02b513",
+		"kind": "snippet",
+		"name": "Guitar Cab",
+		"author": "Ilario De Angelis",
+		"description": "A guitar speaker's curve from three Filters. It needs no file.",
+		"category": "FX & Texture",
+		"tags": [
+			"Guitar",
+			"Cab",
+			"Warm"
+		],
+		"created": "2026-12-23T00:00:00Z",
+		"modified": "2026-12-23T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"Cab": {
+			"type": "NodeGraphMacro",
+			"params": {
+				"macro_name": "Cab",
+				"macro_values": {
+					"low": 80.0,
+					"bite": 4.0,
+					"top": 5000.0
+				},
+				"macro_graph": {
+					"schema": "audio_graph.graph.v1",
+					"version": 1,
+					"graph_role": "macro",
+					"max_voices": 1,
+					"modulation_routes": [],
+					"connections": [
+						{
+							"from_node": "MacroInput",
+							"from_port": 0,
+							"to_node": "Filter_Low",
+							"to_port": 0
+						},
+						{
+							"from_node": "Filter_Low",
+							"from_port": 0,
+							"to_node": "Filter_Bite",
+							"to_port": 0
+						},
+						{
+							"from_node": "Filter_Bite",
+							"from_port": 0,
+							"to_node": "Filter_Top",
+							"to_port": 0
+						},
+						{
+							"from_node": "Filter_Top",
+							"from_port": 0,
+							"to_node": "MacroOutput",
+							"to_port": 0
+						}
+					],
+					"nodes": {
+						"MacroInput": {
+							"type": "NodeGraphMacroInput",
+							"params": {
+								"ports": [
+									{
+										"id": "in",
+										"label": "In",
+										"direction": "input",
+										"domain": "AUDIO_CV",
+										"audio_channels": 2,
+										"boundary_node": "MacroInput",
+										"boundary_port": 0,
+										"order": 0
+									}
+								]
+							},
+							"position_x": 96.0,
+							"position_y": 48.0
+						},
+						"Filter_Low": {
+							"type": "NodeFilter",
+							"params": {
+								"mode": 1,
+								"cutoff": 80.0,
+								"resonance": 0.707,
+								"slope": 0,
+								"drive": 0.0,
+								"gain": 0.0,
+								"mix": 1.0
+							},
+							"position_x": 528.0,
+							"position_y": 48.0
+						},
+						"Filter_Bite": {
+							"type": "NodeFilter",
+							"params": {
+								"mode": 4,
+								"cutoff": 2500.0,
+								"resonance": 1.0,
+								"slope": 0,
+								"drive": 0.0,
+								"gain": 4.0,
+								"mix": 1.0
+							},
+							"position_x": 960.0,
+							"position_y": 48.0
+						},
+						"Filter_Top": {
+							"type": "NodeFilter",
+							"params": {
+								"mode": 0,
+								"cutoff": 5000.0,
+								"resonance": 0.707,
+								"slope": 1,
+								"drive": 0.0,
+								"gain": 0.0,
+								"mix": 1.0
+							},
+							"position_x": 1392.0,
+							"position_y": 48.0
+						},
+						"MacroOutput": {
+							"type": "NodeGraphMacroOutput",
+							"params": {
+								"ports": [
+									{
+										"id": "out",
+										"label": "Out",
+										"direction": "output",
+										"domain": "AUDIO_CV",
+										"audio_channels": 2,
+										"boundary_node": "MacroOutput",
+										"boundary_port": 0,
+										"order": 0
+									}
+								]
+							},
+							"position_x": 1824.0,
+							"position_y": 48.0
+						}
+					},
+					"bypass_state": {},
+					"chain_members": {},
+					"composition_groups": {},
+					"macro_interface": {
+						"inputs": [
+							{
+								"id": "in",
+								"label": "In",
+								"direction": "input",
+								"domain": "AUDIO_CV",
+								"audio_channels": 2,
+								"boundary_node": "MacroInput",
+								"boundary_port": 0,
+								"order": 0
+							}
+						],
+						"outputs": [
+							{
+								"id": "out",
+								"label": "Out",
+								"direction": "output",
+								"domain": "AUDIO_CV",
+								"audio_channels": 2,
+								"boundary_node": "MacroOutput",
+								"boundary_port": 0,
+								"order": 0
+							}
+						],
+						"controls": [
+							{
+								"id": "low",
+								"label": "Low",
+								"kind": "direct_alias",
+								"node": "Filter_Low",
+								"parameter": "cutoff",
+								"order": 0
+							},
+							{
+								"id": "bite",
+								"label": "Bite",
+								"kind": "direct_alias",
+								"node": "Filter_Bite",
+								"parameter": "gain",
+								"order": 1
+							},
+							{
+								"id": "top",
+								"label": "Top",
+								"kind": "direct_alias",
+								"node": "Filter_Top",
+								"parameter": "cutoff",
+								"order": 2
+							}
+						],
+						"probes": [],
+						"meters": [],
+						"info": []
+					},
+					"macro_surface": {
+						"layout": {}
+					}
+				}
+			},
+			"position_x": 96.0,
+			"position_y": 48.0
+		}
+	},
+	"connections": [],
+	"modulation_routes": []
+}

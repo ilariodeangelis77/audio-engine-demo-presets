@@ -109,6 +109,7 @@ Every preset is built from the engine's own modules. Three packs also play files
 | Split Fuzz | patch | FX & Texture | Clean, Both, Fuzz | A/B | Patches/Guitar Examples |
 | Talking Filter | patch | FX & Texture | Follow, Fixed | A/B | Patches/Guitar Examples |
 | Two Amps | patch | FX & Texture | Clean, Crunch, Wide | A/B | Patches/Guitar Examples |
+| Two Microphones | patch | FX & Texture | Near, Room, Hot | A/B | Patches/Guitar Examples |
 | Swell | patch | FX & Texture | Near, Far | A/B | Patches/Guitar Examples |
 | Guitar and Bass Synth | patch | FX & Texture | Off, Under | A/B | Patches/Guitar Examples |
 | Low Tuning | patch | FX & Texture | Down 2, Down 5 | A/B | Patches/Guitar Examples |
@@ -146,6 +147,19 @@ Every preset is built from the engine's own modules. Three packs also play files
 | Scatter Machine | patch | Arp & Sequence | None |  | Patches/Wavetable Examples |
 | Five Vowels | patch | Vocal | Ah, Ee, Small oh | A/B | Patches/Wavetable Examples |
 | Three Boxes | patch | Lead | Small Box, Tall Box, Pocket Radio | A/B | Patches/Capture Examples |
+| Guitar Input | snippet | FX & Texture | None |  | Snippets |
+| Guitar Drive | snippet | FX & Texture | None |  | Snippets |
+| Guitar Fuzz | snippet | FX & Texture | None |  | Snippets |
+| Guitar Amp | snippet | FX & Texture | None |  | Snippets |
+| Guitar Cab | snippet | FX & Texture | None |  | Snippets |
+| Two-mic Cab | snippet | FX & Texture | None |  | Snippets |
+| Guitar Wah | snippet | FX & Texture | None |  | Snippets |
+| Guitar Tremolo | snippet | FX & Texture | None |  | Snippets |
+| Guitar Doubler | snippet | FX & Texture | None |  | Snippets |
+| Slow Orbit | patch | FX & Texture | Verse, Orbit, Weightless | A/B | Patches/Back Room |
+| Candle Choir | patch | FX & Texture | Single, Halo, Choir | A/B | Patches/Back Room |
+| Slap Alley | patch | FX & Texture | Slap, Shake, Dry | A/B | Patches/Back Room |
+| Broken Radio | patch | FX & Texture | Tuned In, Radio, Backwards | A/B | Patches/Back Room |
 | Tape Wobble | snippet | FX & Texture | None |  | Snippets |
 | Rotor Cabinet | snippet | FX & Texture | None |  | Snippets |
 | Blackhole Tail | snippet | FX & Texture | None |  | Snippets |
@@ -245,11 +259,22 @@ The patches in `Patches/Petalcore` are keys for botanica, also called petalcore:
 | Dusk Meadow | FX & Texture | Crickets, Songbirds |
 | Seedling 808 | Bass | Soft, Bloom |
 
+## Back Room
+
+Patches a guitar plays through: put the plugin on an audio track with a guitar, and set Level and Threshold on Guitar Input to it. The amps, cabs and pedals are made of modules. In a DAW the eight Macro parameters are the same in every patch: Gain, Bass, Mid, Treble, Gate, Space, Echo, Level. They need an Audio Engine build from 2026-12-23 or later.
+
+| Patch | Snapshots |
+| --- | --- |
+| Slow Orbit | Verse, Orbit, Weightless |
+| Candle Choir | Single, Halo, Choir |
+| Slap Alley | Slap, Shake, Dry |
+| Broken Radio | Tuned In, Radio, Backwards |
+
 ## Examples
 
 The packs whose names end in Examples are the graphs of the Audio Engine project's `examples/` folder, a few for each newer module. They need an Audio Engine build from 2026-12-23 or later.
 
-Guitar Examples plays what comes in, so put the plugin on an audio track with a guitar: the standalone app has no audio input and stays silent. Sampler Examples plays WAV files rendered from our own patches. Wavetable Examples plays the Wavetable oscillator: the tables the engine makes, and in Five Vowels a WAV file of our own, which our script computes. Capture Examples plays three captures through one Neural Processor; they are filters of our own written as NAM models, not recordings of anyone's gear.
+Guitar Examples plays what comes in, so put the plugin on an audio track with a guitar: the standalone app has no audio input and stays silent. Its amp, its cabs and its pedals are snippets as well, tagged Guitar: each is a macro to drop into a patch of your own. Sampler Examples plays WAV files rendered from our own patches. Wavetable Examples plays the Wavetable oscillator: the tables the engine makes, and in Five Vowels a WAV file of our own, which our script computes. Capture Examples plays three captures through one Neural Processor; they are filters of our own written as NAM models, not recordings of anyone's gear.
 
 | Patch | Category | Folder |
 | --- | --- | --- |
@@ -268,6 +293,7 @@ Guitar Examples plays what comes in, so put the plugin on an audio track with a 
 | Split Fuzz | FX & Texture | Patches/Guitar Examples |
 | Talking Filter | FX & Texture | Patches/Guitar Examples |
 | Two Amps | FX & Texture | Patches/Guitar Examples |
+| Two Microphones | FX & Texture | Patches/Guitar Examples |
 | Swell | FX & Texture | Patches/Guitar Examples |
 | Guitar and Bass Synth | FX & Texture | Patches/Guitar Examples |
 | Low Tuning | FX & Texture | Patches/Guitar Examples |
@@ -328,6 +354,7 @@ Each folder of `Patches/` is a pack of its own in the browser, with its own art;
 | Rooftop Funk | Patches/Rooftop Funk | `#b5cf5a` | 0.72, 0.41 | 52 KiB | 105 KiB |
 | Fog and Rust | Patches/Fog and Rust | `#dbb155` | 0.72, 0.38 | 81 KiB | 184 KiB |
 | Petalcore | Patches/Petalcore | `#e07a8f` | 0.72, 0.41 | 48 KiB | 91 KiB |
+| Back Room | Patches/Back Room | `#3fb29c` | 0.72, 0.50 | 58 KiB | 124 KiB |
 | Capture Examples | Patches/Capture Examples | `#d9645a` | 0.72, 0.50 | 55 KiB | 120 KiB |
 | Distortion Examples | Patches/Distortion Examples | `#ed6335` | 0.72, 0.50 | 63 KiB | 138 KiB |
 | Dynamics Examples | Patches/Dynamics Examples | `#d08a4e` | 0.69, 0.50 | 39 KiB | 120 KiB |

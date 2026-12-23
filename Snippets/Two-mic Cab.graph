@@ -1,0 +1,283 @@
+{
+	"version": 1,
+	"max_voices": 1,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"graph_role": "full_graph",
+	"preset": {
+		"format": 1,
+		"id": "1a711aed-522f-5af5-90d9-eb666143a090",
+		"kind": "snippet",
+		"name": "Two-mic Cab",
+		"author": "Ilario De Angelis",
+		"description": "Your own cabinet responses, one for each of two microphones: choose a file in each Convolution inside. Mics goes from one to the other.",
+		"category": "FX & Texture",
+		"tags": [
+			"Guitar",
+			"Cab"
+		],
+		"created": "2026-12-23T00:00:00Z",
+		"modified": "2026-12-23T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"Two-mic Cab": {
+			"type": "NodeGraphMacro",
+			"params": {
+				"macro_name": "Two-mic Cab",
+				"macro_values": {
+					"mics": 0.5,
+					"width": 0.0,
+					"low": 80.0,
+					"top": 6500.0
+				},
+				"macro_graph": {
+					"schema": "audio_graph.graph.v1",
+					"version": 1,
+					"graph_role": "macro",
+					"max_voices": 1,
+					"modulation_routes": [],
+					"connections": [
+						{
+							"from_node": "MacroInput",
+							"from_port": 0,
+							"to_node": "Convolution_MicA",
+							"to_port": 0
+						},
+						{
+							"from_node": "MacroInput",
+							"from_port": 0,
+							"to_node": "Convolution_MicB",
+							"to_port": 0
+						},
+						{
+							"from_node": "Convolution_MicA",
+							"from_port": 0,
+							"to_node": "Crossfade_Mics",
+							"to_port": 0
+						},
+						{
+							"from_node": "Convolution_MicB",
+							"from_port": 0,
+							"to_node": "Crossfade_Mics",
+							"to_port": 1
+						},
+						{
+							"from_node": "Crossfade_Mics",
+							"from_port": 0,
+							"to_node": "Stereo_Width",
+							"to_port": 0
+						},
+						{
+							"from_node": "Stereo_Width",
+							"from_port": 0,
+							"to_node": "Filter_Low",
+							"to_port": 0
+						},
+						{
+							"from_node": "Filter_Low",
+							"from_port": 0,
+							"to_node": "Filter_Top",
+							"to_port": 0
+						},
+						{
+							"from_node": "Filter_Top",
+							"from_port": 0,
+							"to_node": "MacroOutput",
+							"to_port": 0
+						}
+					],
+					"nodes": {
+						"MacroInput": {
+							"type": "NodeGraphMacroInput",
+							"params": {
+								"ports": [
+									{
+										"id": "in",
+										"label": "In",
+										"direction": "input",
+										"domain": "AUDIO_CV",
+										"audio_channels": 2,
+										"boundary_node": "MacroInput",
+										"boundary_port": 0,
+										"order": 0
+									}
+								]
+							},
+							"position_x": 96.0,
+							"position_y": 432.0
+						},
+						"Convolution_MicA": {
+							"type": "NodeConvolution",
+							"params": {
+								"impulse_path": "",
+								"start": 0,
+								"end": 3840000,
+								"size": 100,
+								"reverse": 0,
+								"pre_delay": 0.0,
+								"mix": 1.0
+							},
+							"position_x": 528.0,
+							"position_y": 48.0
+						},
+						"Convolution_MicB": {
+							"type": "NodeConvolution",
+							"params": {
+								"impulse_path": "",
+								"start": 0,
+								"end": 3840000,
+								"size": 100,
+								"reverse": 0,
+								"pre_delay": 0.0,
+								"mix": 1.0
+							},
+							"position_x": 528.0,
+							"position_y": 816.0
+						},
+						"Crossfade_Mics": {
+							"type": "NodeCrossfade",
+							"params": {
+								"mix": 0.5
+							},
+							"position_x": 960.0,
+							"position_y": 432.0
+						},
+						"Stereo_Width": {
+							"type": "NodeStereo",
+							"params": {
+								"mid_gain": 0.0,
+								"side_gain": 0.0,
+								"pan": 0.0
+							},
+							"position_x": 1392.0,
+							"position_y": 432.0
+						},
+						"Filter_Low": {
+							"type": "NodeFilter",
+							"params": {
+								"mode": 1,
+								"cutoff": 80.0,
+								"resonance": 0.707,
+								"slope": 0,
+								"drive": 0.0,
+								"gain": 0.0,
+								"mix": 1.0
+							},
+							"position_x": 1824.0,
+							"position_y": 432.0
+						},
+						"Filter_Top": {
+							"type": "NodeFilter",
+							"params": {
+								"mode": 0,
+								"cutoff": 6500.0,
+								"resonance": 0.707,
+								"slope": 1,
+								"drive": 0.0,
+								"gain": 0.0,
+								"mix": 1.0
+							},
+							"position_x": 2256.0,
+							"position_y": 432.0
+						},
+						"MacroOutput": {
+							"type": "NodeGraphMacroOutput",
+							"params": {
+								"ports": [
+									{
+										"id": "out",
+										"label": "Out",
+										"direction": "output",
+										"domain": "AUDIO_CV",
+										"audio_channels": 2,
+										"boundary_node": "MacroOutput",
+										"boundary_port": 0,
+										"order": 0
+									}
+								]
+							},
+							"position_x": 2688.0,
+							"position_y": 432.0
+						}
+					},
+					"bypass_state": {},
+					"chain_members": {},
+					"composition_groups": {},
+					"macro_interface": {
+						"inputs": [
+							{
+								"id": "in",
+								"label": "In",
+								"direction": "input",
+								"domain": "AUDIO_CV",
+								"audio_channels": 2,
+								"boundary_node": "MacroInput",
+								"boundary_port": 0,
+								"order": 0
+							}
+						],
+						"outputs": [
+							{
+								"id": "out",
+								"label": "Out",
+								"direction": "output",
+								"domain": "AUDIO_CV",
+								"audio_channels": 2,
+								"boundary_node": "MacroOutput",
+								"boundary_port": 0,
+								"order": 0
+							}
+						],
+						"controls": [
+							{
+								"id": "mics",
+								"label": "Mics",
+								"kind": "direct_alias",
+								"node": "Crossfade_Mics",
+								"parameter": "mix",
+								"order": 0
+							},
+							{
+								"id": "width",
+								"label": "Width",
+								"kind": "direct_alias",
+								"node": "Stereo_Width",
+								"parameter": "side_gain",
+								"order": 1
+							},
+							{
+								"id": "low",
+								"label": "Low",
+								"kind": "direct_alias",
+								"node": "Filter_Low",
+								"parameter": "cutoff",
+								"order": 2
+							},
+							{
+								"id": "top",
+								"label": "Top",
+								"kind": "direct_alias",
+								"node": "Filter_Top",
+								"parameter": "cutoff",
+								"order": 3
+							}
+						],
+						"probes": [],
+						"meters": [],
+						"info": []
+					},
+					"macro_surface": {
+						"layout": {}
+					}
+				}
+			},
+			"position_x": 96.0,
+			"position_y": 48.0
+		}
+	},
+	"connections": [],
+	"modulation_routes": []
+}

@@ -1,0 +1,253 @@
+{
+	"version": 1,
+	"max_voices": 1,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"graph_role": "full_graph",
+	"preset": {
+		"format": 1,
+		"id": "7f70c3db-7422-55fa-aecf-35be72bbdb4b",
+		"kind": "snippet",
+		"name": "Guitar Tremolo",
+		"author": "Ilario De Angelis",
+		"description": "The volume turned up and down by a sine, with its Rate and Depth.",
+		"category": "FX & Texture",
+		"tags": [
+			"Guitar",
+			"Pedal"
+		],
+		"created": "2026-12-23T00:00:00Z",
+		"modified": "2026-12-23T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"Tremolo": {
+			"type": "NodeGraphMacro",
+			"params": {
+				"macro_name": "Tremolo",
+				"macro_values": {
+					"rate": 5.0,
+					"depth": 0.6,
+					"on": 1.0
+				},
+				"macro_graph": {
+					"schema": "audio_graph.graph.v1",
+					"version": 1,
+					"graph_role": "macro",
+					"max_voices": 1,
+					"modulation_routes": [
+						{
+							"id": 1,
+							"schema_version": 5,
+							"enabled": true,
+							"source_node": "LFO_Tremolo",
+							"source_port": 0,
+							"target_node": "Gain_Tremolo",
+							"target_port": 1,
+							"depth": -1.0,
+							"is_bipolar": false,
+							"input_mode": "unipolar",
+							"source_output_scale": 1.0,
+							"route_type": "control",
+							"transform": "linear",
+							"remap_enabled": false,
+							"remap_curve_id": "",
+							"remap_curve": [],
+							"remap_interpolation": "linear",
+							"clamp_enabled": true,
+							"min_value": -1.0,
+							"max_value": 0.0,
+							"slew_ms": 0.0,
+							"has_scale_source": true,
+							"scale_node": "Knob_Depth",
+							"scale_port": 0,
+							"ui_color": "#73c8ff",
+							"label": "tremolo",
+							"selected": false,
+							"voice_mode": "auto",
+							"source_voice_scope": "auto",
+							"target_voice_scope": "auto",
+							"voice_display": "exact",
+							"voice_aggregation": "none"
+						}
+					],
+					"connections": [
+						{
+							"from_node": "MacroInput",
+							"from_port": 0,
+							"to_node": "Gain_Tremolo",
+							"to_port": 0
+						},
+						{
+							"from_node": "MacroInput",
+							"from_port": 0,
+							"to_node": "Crossfade_On",
+							"to_port": 0
+						},
+						{
+							"from_node": "Gain_Tremolo",
+							"from_port": 0,
+							"to_node": "Crossfade_On",
+							"to_port": 1
+						},
+						{
+							"from_node": "Crossfade_On",
+							"from_port": 0,
+							"to_node": "MacroOutput",
+							"to_port": 0
+						}
+					],
+					"nodes": {
+						"MacroInput": {
+							"type": "NodeGraphMacroInput",
+							"params": {
+								"ports": [
+									{
+										"id": "in",
+										"label": "In",
+										"direction": "input",
+										"domain": "AUDIO_CV",
+										"audio_channels": 2,
+										"boundary_node": "MacroInput",
+										"boundary_port": 0,
+										"order": 0
+									}
+								]
+							},
+							"position_x": 96.0,
+							"position_y": 432.0
+						},
+						"LFO_Tremolo": {
+							"type": "NodeLFO",
+							"params": {
+								"frequency": 5.0,
+								"waveform": 0,
+								"polarity": 0,
+								"range_mode": 1,
+								"mode": 0,
+								"rate_mode": 0,
+								"trigger_mode": 0,
+								"phase_offset": 0.0,
+								"output_scale": 1.0,
+								"sync_division_beats": 1.0
+							},
+							"position_x": 96.0,
+							"position_y": 816.0
+						},
+						"Gain_Tremolo": {
+							"type": "NodeGain",
+							"params": {
+								"gain": 1.0
+							},
+							"position_x": 528.0,
+							"position_y": 432.0
+						},
+						"Knob_Depth": {
+							"type": "NodeMacro",
+							"params": {
+								"value": 0.6,
+								"macro_label": "Depth"
+							},
+							"position_x": 96.0,
+							"position_y": 1200.0
+						},
+						"Crossfade_On": {
+							"type": "NodeCrossfade",
+							"params": {
+								"mix": 1.0
+							},
+							"position_x": 960.0,
+							"position_y": 48.0
+						},
+						"MacroOutput": {
+							"type": "NodeGraphMacroOutput",
+							"params": {
+								"ports": [
+									{
+										"id": "out",
+										"label": "Out",
+										"direction": "output",
+										"domain": "AUDIO_CV",
+										"audio_channels": 2,
+										"boundary_node": "MacroOutput",
+										"boundary_port": 0,
+										"order": 0
+									}
+								]
+							},
+							"position_x": 1392.0,
+							"position_y": 48.0
+						}
+					},
+					"bypass_state": {},
+					"chain_members": {},
+					"composition_groups": {},
+					"macro_interface": {
+						"inputs": [
+							{
+								"id": "in",
+								"label": "In",
+								"direction": "input",
+								"domain": "AUDIO_CV",
+								"audio_channels": 2,
+								"boundary_node": "MacroInput",
+								"boundary_port": 0,
+								"order": 0
+							}
+						],
+						"outputs": [
+							{
+								"id": "out",
+								"label": "Out",
+								"direction": "output",
+								"domain": "AUDIO_CV",
+								"audio_channels": 2,
+								"boundary_node": "MacroOutput",
+								"boundary_port": 0,
+								"order": 0
+							}
+						],
+						"controls": [
+							{
+								"id": "rate",
+								"label": "Rate",
+								"kind": "direct_alias",
+								"node": "LFO_Tremolo",
+								"parameter": "frequency",
+								"order": 0
+							},
+							{
+								"id": "depth",
+								"label": "Depth",
+								"kind": "macro_knob",
+								"node": "Knob_Depth",
+								"parameter": "value",
+								"order": 1
+							},
+							{
+								"id": "on",
+								"label": "On",
+								"kind": "direct_alias",
+								"node": "Crossfade_On",
+								"parameter": "mix",
+								"order": 2
+							}
+						],
+						"probes": [],
+						"meters": [],
+						"info": []
+					},
+					"macro_surface": {
+						"layout": {}
+					}
+				}
+			},
+			"position_x": 96.0,
+			"position_y": 48.0
+		}
+	},
+	"connections": [],
+	"modulation_routes": []
+}

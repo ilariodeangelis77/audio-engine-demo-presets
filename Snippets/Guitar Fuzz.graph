@@ -1,0 +1,256 @@
+{
+	"version": 1,
+	"max_voices": 1,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"graph_role": "full_graph",
+	"preset": {
+		"format": 1,
+		"id": "4cff70b2-ec42-5d32-af70-77b0b2dc460c",
+		"kind": "snippet",
+		"name": "Guitar Fuzz",
+		"author": "Ilario De Angelis",
+		"description": "A square, splitting fuzz for in front of an amp.",
+		"category": "FX & Texture",
+		"tags": [
+			"Guitar",
+			"Pedal",
+			"Aggressive"
+		],
+		"created": "2026-12-23T00:00:00Z",
+		"modified": "2026-12-23T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"Fuzz": {
+			"type": "NodeGraphMacro",
+			"params": {
+				"macro_name": "Fuzz",
+				"macro_values": {
+					"fuzz": 30.0,
+					"tone": 3500.0,
+					"level": -15.0,
+					"on": 1.0
+				},
+				"macro_graph": {
+					"schema": "audio_graph.graph.v1",
+					"version": 1,
+					"graph_role": "macro",
+					"max_voices": 1,
+					"modulation_routes": [],
+					"connections": [
+						{
+							"from_node": "MacroInput",
+							"from_port": 0,
+							"to_node": "Filter_NoRumble",
+							"to_port": 0
+						},
+						{
+							"from_node": "Filter_NoRumble",
+							"from_port": 0,
+							"to_node": "Distortion_Fuzz",
+							"to_port": 0
+						},
+						{
+							"from_node": "Distortion_Fuzz",
+							"from_port": 0,
+							"to_node": "Filter_Tone",
+							"to_port": 0
+						},
+						{
+							"from_node": "MacroInput",
+							"from_port": 0,
+							"to_node": "Crossfade_On",
+							"to_port": 0
+						},
+						{
+							"from_node": "Filter_Tone",
+							"from_port": 0,
+							"to_node": "Crossfade_On",
+							"to_port": 1
+						},
+						{
+							"from_node": "Crossfade_On",
+							"from_port": 0,
+							"to_node": "MacroOutput",
+							"to_port": 0
+						}
+					],
+					"nodes": {
+						"MacroInput": {
+							"type": "NodeGraphMacroInput",
+							"params": {
+								"ports": [
+									{
+										"id": "in",
+										"label": "In",
+										"direction": "input",
+										"domain": "AUDIO_CV",
+										"audio_channels": 2,
+										"boundary_node": "MacroInput",
+										"boundary_port": 0,
+										"order": 0
+									}
+								]
+							},
+							"position_x": 96.0,
+							"position_y": 432.0
+						},
+						"Filter_NoRumble": {
+							"type": "NodeFilter",
+							"params": {
+								"mode": 1,
+								"cutoff": 60.0,
+								"resonance": 0.707,
+								"slope": 0,
+								"drive": 0.0,
+								"gain": 0.0,
+								"mix": 1.0
+							},
+							"position_x": 528.0,
+							"position_y": 432.0
+						},
+						"Distortion_Fuzz": {
+							"type": "NodeDistortion",
+							"params": {
+								"type": 1,
+								"drive": 30.0,
+								"drive_mod_depth": 0.0,
+								"bias": 0.3,
+								"bias_mod_depth": 0.0,
+								"bits": 8.0,
+								"bits_mod_depth": 0.0,
+								"rate": 8000.0,
+								"rate_mod_depth": 0.0,
+								"tone": 0.0,
+								"tone_mod_depth": 0.0,
+								"mix": 1.0,
+								"mix_mod_depth": 0.0,
+								"output": -15.0,
+								"output_mod_depth": 0.0
+							},
+							"position_x": 960.0,
+							"position_y": 432.0
+						},
+						"Filter_Tone": {
+							"type": "NodeFilter",
+							"params": {
+								"mode": 0,
+								"cutoff": 3500.0,
+								"resonance": 0.707,
+								"slope": 0,
+								"drive": 0.0,
+								"gain": 0.0,
+								"mix": 1.0
+							},
+							"position_x": 1392.0,
+							"position_y": 432.0
+						},
+						"Crossfade_On": {
+							"type": "NodeCrossfade",
+							"params": {
+								"mix": 1.0
+							},
+							"position_x": 1824.0,
+							"position_y": 48.0
+						},
+						"MacroOutput": {
+							"type": "NodeGraphMacroOutput",
+							"params": {
+								"ports": [
+									{
+										"id": "out",
+										"label": "Out",
+										"direction": "output",
+										"domain": "AUDIO_CV",
+										"audio_channels": 2,
+										"boundary_node": "MacroOutput",
+										"boundary_port": 0,
+										"order": 0
+									}
+								]
+							},
+							"position_x": 2256.0,
+							"position_y": 48.0
+						}
+					},
+					"bypass_state": {},
+					"chain_members": {},
+					"composition_groups": {},
+					"macro_interface": {
+						"inputs": [
+							{
+								"id": "in",
+								"label": "In",
+								"direction": "input",
+								"domain": "AUDIO_CV",
+								"audio_channels": 2,
+								"boundary_node": "MacroInput",
+								"boundary_port": 0,
+								"order": 0
+							}
+						],
+						"outputs": [
+							{
+								"id": "out",
+								"label": "Out",
+								"direction": "output",
+								"domain": "AUDIO_CV",
+								"audio_channels": 2,
+								"boundary_node": "MacroOutput",
+								"boundary_port": 0,
+								"order": 0
+							}
+						],
+						"controls": [
+							{
+								"id": "fuzz",
+								"label": "Fuzz",
+								"kind": "direct_alias",
+								"node": "Distortion_Fuzz",
+								"parameter": "drive",
+								"order": 0
+							},
+							{
+								"id": "tone",
+								"label": "Tone",
+								"kind": "direct_alias",
+								"node": "Filter_Tone",
+								"parameter": "cutoff",
+								"order": 1
+							},
+							{
+								"id": "level",
+								"label": "Level",
+								"kind": "direct_alias",
+								"node": "Distortion_Fuzz",
+								"parameter": "output",
+								"order": 2
+							},
+							{
+								"id": "on",
+								"label": "On",
+								"kind": "direct_alias",
+								"node": "Crossfade_On",
+								"parameter": "mix",
+								"order": 3
+							}
+						],
+						"probes": [],
+						"meters": [],
+						"info": []
+					},
+					"macro_surface": {
+						"layout": {}
+					}
+				}
+			},
+			"position_x": 96.0,
+			"position_y": 48.0
+		}
+	},
+	"connections": [],
+	"modulation_routes": []
+}
