@@ -414,10 +414,6 @@
 			"pin_2": {
 				"x": 984.0,
 				"y": 792.0
-			},
-			"pin_3": {
-				"x": 984.0,
-				"y": 840.0
 			}
 		},
 		"routes": [
@@ -427,9 +423,7 @@
 				"to_node": "Resonator_Shimmer",
 				"to_port": 2,
 				"pins": [
-					"pin_1",
-					"pin_2",
-					"pin_3"
+					"pin_1"
 				]
 			},
 			{

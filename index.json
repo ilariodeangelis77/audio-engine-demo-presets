@@ -6,7 +6,7 @@
 	"description": "The example library of the Audio Engine preset manager, made real: patches, snippets and module presets built only from the engine's own modules.",
 	"homepage": "https://github.com/ilariodeangelis77/audio-engine-demo-presets",
 	"license": "CC-BY-4.0",
-	"updated": "2026-12-23T21:31:11Z",
+	"updated": "2026-12-23T21:51:16Z",
 	"presets": [
 		{
 			"path": "Module Presets/Glacial Drift.graph",
@@ -1791,9 +1791,9 @@
 		{
 			"path": "Patches/Petalcore/Glasshouse Guitar.graph",
 			"id": "d55c620d-ca4a-5635-b202-99888b5db7ce",
-			"version": 4,
-			"sha256": "2cac99cdec50187a5833677ab09e81e065c783d137c529e207b7aa58f54bb6f5",
-			"size": 17363,
+			"version": 5,
+			"sha256": "04e36794d5fd9edfb25aaf83c0334ddb512a484b6c92957c254ddc85e8a3aa58",
+			"size": 17284,
 			"kind": "patch",
 			"name": "Glasshouse Guitar",
 			"category": "Pluck",
