@@ -6,7 +6,7 @@
 	"description": "The example library of the Audio Engine preset manager, made real: patches, snippets and module presets built only from the engine's own modules.",
 	"homepage": "https://github.com/ilariodeangelis77/audio-engine-demo-presets",
 	"license": "CC-BY-4.0",
-	"updated": "2026-12-23T21:10:23Z",
+	"updated": "2026-12-23T21:31:11Z",
 	"presets": [
 		{
 			"path": "Module Presets/Glacial Drift.graph",
@@ -73,6 +73,28 @@
 			"license": "CC-BY-4.0"
 		},
 		{
+			"path": "Patches/Back Room/Bell Memory.graph",
+			"id": "c4600b72-1cba-5304-a438-7bae64dc9a99",
+			"version": 1,
+			"sha256": "8d39cae74a17e36316177b12345b565ae09c354d94b6340c6b37d6a3b9fb3763",
+			"size": 82389,
+			"kind": "patch",
+			"name": "Bell Memory",
+			"category": "FX & Texture",
+			"tags": [
+				"Guitar",
+				"Clean",
+				"Evolving",
+				"Rhythmic",
+				"Tempo-synced",
+				"Ambient",
+				"Physical",
+				"Generative"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
 			"path": "Patches/Back Room/Broken Radio.graph",
 			"id": "57929cfd-a207-5828-8255-c5010657f343",
 			"version": 2,
@@ -111,6 +133,88 @@
 			"license": "CC-BY-4.0"
 		},
 		{
+			"path": "Patches/Back Room/Cave Rain.graph",
+			"id": "a7b30dcb-eb54-5e6f-b187-0be138d40d2b",
+			"version": 1,
+			"sha256": "c2d12010599027b6791f13ac61435a58c80465122699f2884dee9e5c494e5482",
+			"size": 73615,
+			"kind": "patch",
+			"name": "Cave Rain",
+			"category": "FX & Texture",
+			"tags": [
+				"Guitar",
+				"Granular",
+				"Clean",
+				"Wide",
+				"Evolving",
+				"Ambient"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Back Room/Falling Cathedral.graph",
+			"id": "f2d0617d-be9a-51d4-a676-b798d4e2f7ec",
+			"version": 1,
+			"sha256": "5c5fc74a358b04f80f33024325ea22de25c44998788dd05837da29912da3a437",
+			"size": 56188,
+			"kind": "patch",
+			"name": "Falling Cathedral",
+			"category": "FX & Texture",
+			"tags": [
+				"Guitar",
+				"Dark",
+				"Wide",
+				"Evolving",
+				"Cinematic",
+				"Ambient"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Back Room/Iron Throat.graph",
+			"id": "1e76da36-ae1c-51dc-9c18-9e35cd8adf9f",
+			"version": 1,
+			"sha256": "14f60943e6f2656b75f998d430b9590b7f68f67fd9917431bdfaaca28d3a358b",
+			"size": 65207,
+			"kind": "patch",
+			"name": "Iron Throat",
+			"category": "FX & Texture",
+			"tags": [
+				"Guitar",
+				"Aggressive",
+				"Dirty",
+				"Dark",
+				"Rhythmic",
+				"Modern",
+				"Robot"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Back Room/Paper Shredder.graph",
+			"id": "9a9d8df7-7688-5aca-997b-449d5cbbe252",
+			"version": 1,
+			"sha256": "16960f8624191676f441299300ff29e06782b9d24dd95481630e9ac350217395",
+			"size": 72053,
+			"kind": "patch",
+			"name": "Paper Shredder",
+			"category": "FX & Texture",
+			"tags": [
+				"Guitar",
+				"Aggressive",
+				"Dirty",
+				"Rhythmic",
+				"Tempo-synced",
+				"Modern",
+				"Glitch"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
 			"path": "Patches/Back Room/Slap Alley.graph",
 			"id": "d048c788-0b82-512c-bff9-08dd4ed8baba",
 			"version": 2,
@@ -141,6 +245,27 @@
 				"Guitar",
 				"Warm",
 				"Retro"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Back Room/Tectonic.graph",
+			"id": "826921bc-1087-5ea9-939a-df9b1c7b84a1",
+			"version": 1,
+			"sha256": "98fe54610b9f8f0912bc6715bf14e06ea2f91f435ec97263f060e5dc8b4f4e3c",
+			"size": 79914,
+			"kind": "patch",
+			"name": "Tectonic",
+			"category": "FX & Texture",
+			"tags": [
+				"Guitar",
+				"Dark",
+				"Evolving",
+				"Mono",
+				"Wide",
+				"Cinematic",
+				"Drone"
 			],
 			"author": "Ilario De Angelis",
 			"license": "CC-BY-4.0"
@@ -2927,7 +3052,7 @@
 		{
 			"id": "back-room",
 			"name": "Back Room",
-			"description": "Patches a guitar plays through: a slow phaser, a choir behind clean chords, a slapback alley and a broken radio. They need the plugin on an audio track.",
+			"description": "Patches a guitar plays through: a slow phaser, a choir behind clean chords, a drone that finds your note, chords that break into droplets, bells that remember what you played. They need the plugin on an audio track.",
 			"folders": [
 				"Patches/Back Room"
 			],

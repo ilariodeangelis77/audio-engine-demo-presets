@@ -1,0 +1,3165 @@
+{
+	"version": 1,
+	"max_voices": 1,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"snapshots": {
+		"format": 1,
+		"list": [
+			{
+				"id": 1,
+				"name": "Speak",
+				"values": {
+					"Compressor_Breath": {
+						"threshold": -30.0,
+						"threshold_mod_depth": 0.0,
+						"ratio": 4.0,
+						"ratio_mod_depth": 0.0,
+						"attack": 4.0,
+						"release": 180.0,
+						"knee": 6.0,
+						"makeup": 6.0,
+						"makeup_mod_depth": 0.0,
+						"auto_makeup": 0,
+						"mix": 1.0,
+						"mix_mod_depth": 0.0,
+						"detection": 0,
+						"link": 1
+					},
+					"PitchShifter_Octave": {
+						"pitch": -12.0,
+						"grain": 45.0,
+						"smooth": 0.6,
+						"drift": 0.0,
+						"formant": 0.0,
+						"mix": 1.0,
+						"quality_mode": 1,
+						"stereo_mode": 0,
+						"preserve_mode": 1
+					},
+					"Gain_Octave": {
+						"gain": 0.7
+					},
+					"PhaseVocoder_Fifth": {
+						"pitch": 7.0,
+						"mix": 1.0,
+						"fft_size": 1024,
+						"quality": 1,
+						"phase_lock": true
+					},
+					"Gain_Fifth": {
+						"gain": 0.0
+					},
+					"Gain_Cords": {
+						"gain": 1.0
+					},
+					"Distortion_Buzz": {
+						"type": 1,
+						"drive": 18.0,
+						"drive_mod_depth": 0.0,
+						"bias": 0.25,
+						"bias_mod_depth": 0.0,
+						"bits": 8.0,
+						"bits_mod_depth": 0.0,
+						"rate": 8000.0,
+						"rate_mod_depth": 0.0,
+						"tone": 0.0,
+						"tone_mod_depth": 0.0,
+						"mix": 1.0,
+						"mix_mod_depth": 0.0,
+						"output": -12.0,
+						"output_mod_depth": 0.0
+					},
+					"Filter_NoOffset": {
+						"mode": 1,
+						"cutoff": 45.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"TransientDetector_Pick": {
+						"threshold": 0.15,
+						"sensitivity": 2.0,
+						"cooldown_ms": 90.0,
+						"pulse_ms": 5.0,
+						"output_scale": 1.0
+					},
+					"Resonator_Iron": {
+						"body_type": 7,
+						"tune": 0.0,
+						"tune_mod_depth": 0.0,
+						"decay": 0.7,
+						"decay_mod_depth": 0.0,
+						"material": 0.2,
+						"material_mod_depth": 0.0,
+						"position": 0.3,
+						"position_mod_depth": 0.0,
+						"inharmonicity": 0.0,
+						"inharmonicity_mod_depth": 0.0,
+						"brightness": 0.0,
+						"listen": 0.7,
+						"listen_mod_depth": 0.0,
+						"width": 0.9,
+						"release": 1.0,
+						"modes": 32,
+						"plate_ratio": 1.4,
+						"stereo": 1,
+						"courses": 1,
+						"detune": 4.0,
+						"tension": 0.0,
+						"rattle": 0.4,
+						"drive": 0.0,
+						"track": 1,
+						"frequency": 164.8,
+						"frequency_mod_depth": 0.0,
+						"level": 0.5,
+						"exciter_type": 0,
+						"hardness": 0.5,
+						"hardness_mod_depth": 0.0,
+						"color": 0.5,
+						"color_mod_depth": 0.0,
+						"noise": 0.1,
+						"length": 0.1,
+						"density": 50.0,
+						"density_mod_depth": 0.0,
+						"velocity_amount": 0.5,
+						"exciter_level": 1.0,
+						"bow_pressure": 0.5,
+						"bow_pressure_mod_depth": 0.0,
+						"bow_speed": 0.5,
+						"bow_speed_mod_depth": 0.0
+					},
+					"Gain_Iron": {
+						"gain": 0.03
+					},
+					"Filter_Chest": {
+						"mode": 0,
+						"cutoff": 180.0,
+						"resonance": 0.707,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Chest": {
+						"gain": 0.4
+					},
+					"Gain_Throat": {
+						"gain": 1.0
+					},
+					"LFO_Growl": {
+						"frequency": 4.0,
+						"waveform": 0,
+						"polarity": 0,
+						"range_mode": 1,
+						"mode": 0,
+						"rate_mode": 1,
+						"trigger_mode": 2,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 0.5
+					},
+					"Macro_Growl": {
+						"value": 0.0,
+						"macro_label": "Growl"
+					},
+					"Filter_Growl": {
+						"mode": 0,
+						"cutoff": 9000.0,
+						"resonance": 3.0,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Chorus_Choir": {
+						"rate_hz": 0.6,
+						"depth_ms": 5.0,
+						"delay_ms": 16.0,
+						"mix": 0.0,
+						"feedback": 0.0
+					},
+					"Output_Main": {
+						"volume": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.373
+					}
+				},
+				"macro_values": {
+					"Vowels": {
+						"throat": 1.3,
+						"mouth": 1.1,
+						"teeth": 0.7
+					},
+					"Amp": {
+						"gain": 1.0,
+						"bass": 2.0,
+						"mid": 1.0,
+						"treble": 2.0,
+						"sag": 0.2,
+						"level": 2.0
+					},
+					"Cab": {
+						"low": 60.0,
+						"bite": 2.0,
+						"top": 6000.0
+					},
+					"Echo": {
+						"mix": 0.1,
+						"time": 250.0,
+						"repeats": 0.3
+					},
+					"Space": {
+						"mix": 0.1,
+						"decay": 0.4
+					},
+					"Master": {
+						"level": -6.0
+					}
+				},
+				"route_depths": {}
+			},
+			{
+				"id": 2,
+				"name": "Growl",
+				"values": {
+					"Compressor_Breath": {
+						"threshold": -30.0,
+						"threshold_mod_depth": 0.0,
+						"ratio": 4.0,
+						"ratio_mod_depth": 0.0,
+						"attack": 4.0,
+						"release": 180.0,
+						"knee": 6.0,
+						"makeup": 6.0,
+						"makeup_mod_depth": 0.0,
+						"auto_makeup": 0,
+						"mix": 1.0,
+						"mix_mod_depth": 0.0,
+						"detection": 0,
+						"link": 1
+					},
+					"PitchShifter_Octave": {
+						"pitch": -12.0,
+						"grain": 45.0,
+						"smooth": 0.6,
+						"drift": 0.0,
+						"formant": 0.0,
+						"mix": 1.0,
+						"quality_mode": 1,
+						"stereo_mode": 0,
+						"preserve_mode": 1
+					},
+					"Gain_Octave": {
+						"gain": 1.2
+					},
+					"PhaseVocoder_Fifth": {
+						"pitch": 7.0,
+						"mix": 1.0,
+						"fft_size": 1024,
+						"quality": 1,
+						"phase_lock": true
+					},
+					"Gain_Fifth": {
+						"gain": 0.0
+					},
+					"Gain_Cords": {
+						"gain": 1.0
+					},
+					"Distortion_Buzz": {
+						"type": 1,
+						"drive": 24.0,
+						"drive_mod_depth": 0.0,
+						"bias": 0.25,
+						"bias_mod_depth": 0.0,
+						"bits": 8.0,
+						"bits_mod_depth": 0.0,
+						"rate": 8000.0,
+						"rate_mod_depth": 0.0,
+						"tone": 0.0,
+						"tone_mod_depth": 0.0,
+						"mix": 1.0,
+						"mix_mod_depth": 0.0,
+						"output": -12.0,
+						"output_mod_depth": 0.0
+					},
+					"Filter_NoOffset": {
+						"mode": 1,
+						"cutoff": 45.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"TransientDetector_Pick": {
+						"threshold": 0.15,
+						"sensitivity": 2.0,
+						"cooldown_ms": 90.0,
+						"pulse_ms": 5.0,
+						"output_scale": 1.0
+					},
+					"Resonator_Iron": {
+						"body_type": 7,
+						"tune": 0.0,
+						"tune_mod_depth": 0.0,
+						"decay": 0.7,
+						"decay_mod_depth": 0.0,
+						"material": 0.2,
+						"material_mod_depth": 0.0,
+						"position": 0.3,
+						"position_mod_depth": 0.0,
+						"inharmonicity": 0.0,
+						"inharmonicity_mod_depth": 0.0,
+						"brightness": 0.0,
+						"listen": 0.7,
+						"listen_mod_depth": 0.0,
+						"width": 0.9,
+						"release": 1.0,
+						"modes": 32,
+						"plate_ratio": 1.4,
+						"stereo": 1,
+						"courses": 1,
+						"detune": 4.0,
+						"tension": 0.0,
+						"rattle": 0.4,
+						"drive": 0.0,
+						"track": 1,
+						"frequency": 164.8,
+						"frequency_mod_depth": 0.0,
+						"level": 0.5,
+						"exciter_type": 0,
+						"hardness": 0.5,
+						"hardness_mod_depth": 0.0,
+						"color": 0.5,
+						"color_mod_depth": 0.0,
+						"noise": 0.1,
+						"length": 0.1,
+						"density": 50.0,
+						"density_mod_depth": 0.0,
+						"velocity_amount": 0.5,
+						"exciter_level": 1.0,
+						"bow_pressure": 0.5,
+						"bow_pressure_mod_depth": 0.0,
+						"bow_speed": 0.5,
+						"bow_speed_mod_depth": 0.0
+					},
+					"Gain_Iron": {
+						"gain": 0.05
+					},
+					"Filter_Chest": {
+						"mode": 0,
+						"cutoff": 180.0,
+						"resonance": 0.707,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Chest": {
+						"gain": 0.7
+					},
+					"Gain_Throat": {
+						"gain": 1.0
+					},
+					"LFO_Growl": {
+						"frequency": 4.0,
+						"waveform": 0,
+						"polarity": 0,
+						"range_mode": 1,
+						"mode": 0,
+						"rate_mode": 1,
+						"trigger_mode": 2,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 0.5
+					},
+					"Macro_Growl": {
+						"value": 0.93,
+						"macro_label": "Growl"
+					},
+					"Filter_Growl": {
+						"mode": 0,
+						"cutoff": 9000.0,
+						"resonance": 3.0,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Chorus_Choir": {
+						"rate_hz": 0.6,
+						"depth_ms": 5.0,
+						"delay_ms": 16.0,
+						"mix": 0.0,
+						"feedback": 0.0
+					},
+					"Output_Main": {
+						"volume": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.24
+					}
+				},
+				"macro_values": {
+					"Vowels": {
+						"throat": 1.3,
+						"mouth": 1.1,
+						"teeth": 0.7
+					},
+					"Amp": {
+						"gain": 1.0,
+						"bass": 2.0,
+						"mid": 1.0,
+						"treble": 2.0,
+						"sag": 0.2,
+						"level": 2.0
+					},
+					"Cab": {
+						"low": 60.0,
+						"bite": 2.0,
+						"top": 6000.0
+					},
+					"Echo": {
+						"mix": 0.1,
+						"time": 250.0,
+						"repeats": 0.3
+					},
+					"Space": {
+						"mix": 0.1,
+						"decay": 0.4
+					},
+					"Master": {
+						"level": -6.0
+					}
+				},
+				"route_depths": {}
+			},
+			{
+				"id": 3,
+				"name": "Choir",
+				"values": {
+					"Compressor_Breath": {
+						"threshold": -30.0,
+						"threshold_mod_depth": 0.0,
+						"ratio": 4.0,
+						"ratio_mod_depth": 0.0,
+						"attack": 4.0,
+						"release": 180.0,
+						"knee": 6.0,
+						"makeup": 6.0,
+						"makeup_mod_depth": 0.0,
+						"auto_makeup": 0,
+						"mix": 1.0,
+						"mix_mod_depth": 0.0,
+						"detection": 0,
+						"link": 1
+					},
+					"PitchShifter_Octave": {
+						"pitch": -12.0,
+						"grain": 45.0,
+						"smooth": 0.6,
+						"drift": 0.0,
+						"formant": 0.0,
+						"mix": 1.0,
+						"quality_mode": 1,
+						"stereo_mode": 0,
+						"preserve_mode": 1
+					},
+					"Gain_Octave": {
+						"gain": 0.6
+					},
+					"PhaseVocoder_Fifth": {
+						"pitch": 7.0,
+						"mix": 1.0,
+						"fft_size": 1024,
+						"quality": 1,
+						"phase_lock": true
+					},
+					"Gain_Fifth": {
+						"gain": 0.8
+					},
+					"Gain_Cords": {
+						"gain": 1.0
+					},
+					"Distortion_Buzz": {
+						"type": 1,
+						"drive": 12.0,
+						"drive_mod_depth": 0.0,
+						"bias": 0.25,
+						"bias_mod_depth": 0.0,
+						"bits": 8.0,
+						"bits_mod_depth": 0.0,
+						"rate": 8000.0,
+						"rate_mod_depth": 0.0,
+						"tone": 0.0,
+						"tone_mod_depth": 0.0,
+						"mix": 1.0,
+						"mix_mod_depth": 0.0,
+						"output": -12.0,
+						"output_mod_depth": 0.0
+					},
+					"Filter_NoOffset": {
+						"mode": 1,
+						"cutoff": 45.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"TransientDetector_Pick": {
+						"threshold": 0.15,
+						"sensitivity": 2.0,
+						"cooldown_ms": 90.0,
+						"pulse_ms": 5.0,
+						"output_scale": 1.0
+					},
+					"Resonator_Iron": {
+						"body_type": 7,
+						"tune": 0.0,
+						"tune_mod_depth": 0.0,
+						"decay": 0.7,
+						"decay_mod_depth": 0.0,
+						"material": 0.2,
+						"material_mod_depth": 0.0,
+						"position": 0.3,
+						"position_mod_depth": 0.0,
+						"inharmonicity": 0.0,
+						"inharmonicity_mod_depth": 0.0,
+						"brightness": 0.0,
+						"listen": 0.7,
+						"listen_mod_depth": 0.0,
+						"width": 0.9,
+						"release": 1.0,
+						"modes": 32,
+						"plate_ratio": 1.4,
+						"stereo": 1,
+						"courses": 1,
+						"detune": 4.0,
+						"tension": 0.0,
+						"rattle": 0.4,
+						"drive": 0.0,
+						"track": 1,
+						"frequency": 164.8,
+						"frequency_mod_depth": 0.0,
+						"level": 0.5,
+						"exciter_type": 0,
+						"hardness": 0.5,
+						"hardness_mod_depth": 0.0,
+						"color": 0.5,
+						"color_mod_depth": 0.0,
+						"noise": 0.1,
+						"length": 0.1,
+						"density": 50.0,
+						"density_mod_depth": 0.0,
+						"velocity_amount": 0.5,
+						"exciter_level": 1.0,
+						"bow_pressure": 0.5,
+						"bow_pressure_mod_depth": 0.0,
+						"bow_speed": 0.5,
+						"bow_speed_mod_depth": 0.0
+					},
+					"Gain_Iron": {
+						"gain": 0.02
+					},
+					"Filter_Chest": {
+						"mode": 0,
+						"cutoff": 180.0,
+						"resonance": 0.707,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Chest": {
+						"gain": 0.25
+					},
+					"Gain_Throat": {
+						"gain": 1.0
+					},
+					"LFO_Growl": {
+						"frequency": 4.0,
+						"waveform": 0,
+						"polarity": 0,
+						"range_mode": 1,
+						"mode": 0,
+						"rate_mode": 1,
+						"trigger_mode": 2,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 0.5
+					},
+					"Macro_Growl": {
+						"value": 0.0,
+						"macro_label": "Growl"
+					},
+					"Filter_Growl": {
+						"mode": 0,
+						"cutoff": 9000.0,
+						"resonance": 3.0,
+						"slope": 1,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Chorus_Choir": {
+						"rate_hz": 0.6,
+						"depth_ms": 5.0,
+						"delay_ms": 16.0,
+						"mix": 0.5,
+						"feedback": 0.0
+					},
+					"Output_Main": {
+						"volume": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 1.044
+					}
+				},
+				"macro_values": {
+					"Vowels": {
+						"throat": 1.3,
+						"mouth": 1.1,
+						"teeth": 0.7
+					},
+					"Amp": {
+						"gain": 1.0,
+						"bass": 2.0,
+						"mid": 1.0,
+						"treble": 2.0,
+						"sag": 0.2,
+						"level": 2.0
+					},
+					"Cab": {
+						"low": 60.0,
+						"bite": 2.0,
+						"top": 6000.0
+					},
+					"Echo": {
+						"mix": 0.1,
+						"time": 250.0,
+						"repeats": 0.3
+					},
+					"Space": {
+						"mix": 0.35,
+						"decay": 0.4
+					},
+					"Master": {
+						"level": -6.0
+					}
+				},
+				"route_depths": {}
+			}
+		],
+		"excluded": [
+			"Guitar Input"
+		],
+		"last_id": 3,
+		"morph": {
+			"mode": "ab",
+			"a": 1,
+			"b": 2,
+			"position": 0.0,
+			"corners": [
+				1,
+				2,
+				0,
+				0
+			],
+			"x": 0.0,
+			"y": 0.0,
+			"driver": null
+		}
+	},
+	"preset": {
+		"format": 1,
+		"id": "1e76da36-ae1c-51dc-9c18-9e35cd8adf9f",
+		"kind": "patch",
+		"name": "Iron Throat",
+		"author": "Ilario De Angelis",
+		"description": "A machine that talks. The guitar becomes a buzzing throat an octave down, and every pick says the next vowel: ah, ee, oh, eh, oo. Growl swings a filter over the words in time with the song; Choir adds a fifth above and spreads the voice wide. Chords work too.",
+		"category": "FX & Texture",
+		"tags": [
+			"Guitar",
+			"Aggressive",
+			"Dirty",
+			"Dark",
+			"Rhythmic",
+			"Modern",
+			"Robot"
+		],
+		"created": "2026-12-24T00:00:00Z",
+		"modified": "2026-12-24T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"automation_slots": [
+		{
+			"slot": 1,
+			"name": "Gain",
+			"target": {
+				"kind": "control",
+				"path": [
+					"Amp"
+				],
+				"control": "gain"
+			}
+		},
+		{
+			"slot": 2,
+			"name": "Bass",
+			"target": {
+				"kind": "control",
+				"path": [
+					"Amp"
+				],
+				"control": "bass"
+			}
+		},
+		{
+			"slot": 3,
+			"name": "Mid",
+			"target": {
+				"kind": "control",
+				"path": [
+					"Amp"
+				],
+				"control": "mid"
+			}
+		},
+		{
+			"slot": 4,
+			"name": "Treble",
+			"target": {
+				"kind": "control",
+				"path": [
+					"Amp"
+				],
+				"control": "treble"
+			}
+		},
+		{
+			"slot": 5,
+			"name": "Gate",
+			"target": {
+				"kind": "control",
+				"path": [
+					"Guitar Input"
+				],
+				"control": "threshold"
+			}
+		},
+		{
+			"slot": 6,
+			"name": "Space",
+			"target": {
+				"kind": "control",
+				"path": [
+					"Space"
+				],
+				"control": "mix"
+			}
+		},
+		{
+			"slot": 7,
+			"name": "Echo",
+			"target": {
+				"kind": "control",
+				"path": [
+					"Echo"
+				],
+				"control": "mix"
+			}
+		},
+		{
+			"slot": 8,
+			"name": "Level",
+			"target": {
+				"kind": "control",
+				"path": [
+					"Master"
+				],
+				"control": "level"
+			}
+		}
+	],
+	"cable_pins": {
+		"pins": {
+			"pin_1": {
+				"x": 792.0,
+				"y": 1020.0
+			},
+			"pin_2": {
+				"x": 1224.0,
+				"y": 1464.0
+			},
+			"pin_3": {
+				"x": 2280.0,
+				"y": 1632.0
+			},
+			"pin_4": {
+				"x": 3432.0,
+				"y": 984.0
+			},
+			"pin_5": {
+				"x": 3144.0,
+				"y": 984.0
+			}
+		},
+		"routes": [
+			{
+				"from_node": "Guitar Input",
+				"from_port": 0,
+				"to_node": "TransientDetector_Pick",
+				"to_port": 0,
+				"pins": [
+					"pin_1",
+					"pin_2",
+					"pin_3"
+				]
+			},
+			{
+				"from_node": "Vowels",
+				"from_port": 0,
+				"to_node": "Gain_Iron",
+				"to_port": 0,
+				"pins": [
+					"pin_4",
+					"pin_5"
+				]
+			}
+		]
+	},
+	"nodes": {
+		"Guitar Input": {
+			"type": "NodeGraphMacro",
+			"params": {
+				"macro_name": "Guitar Input",
+				"macro_values": {
+					"level": 0.0,
+					"threshold": -50.0
+				},
+				"macro_graph": {
+					"schema": "audio_graph.graph.v1",
+					"version": 1,
+					"graph_role": "macro",
+					"max_voices": 1,
+					"modulation_routes": [],
+					"connections": [
+						{
+							"from_node": "AudioIn_Guitar",
+							"from_port": 0,
+							"to_node": "Gate_Input",
+							"to_port": 0
+						},
+						{
+							"from_node": "Gate_Input",
+							"from_port": 0,
+							"to_node": "MacroOutput",
+							"to_port": 0
+						},
+						{
+							"from_node": "AudioIn_Guitar",
+							"from_port": 0,
+							"to_node": "Filter_NoHum",
+							"to_port": 0
+						},
+						{
+							"from_node": "Filter_NoHum",
+							"from_port": 0,
+							"to_node": "Filter_NoHiss",
+							"to_port": 0
+						},
+						{
+							"from_node": "Filter_NoHiss",
+							"from_port": 0,
+							"to_node": "Gate_Input",
+							"to_port": 1
+						}
+					],
+					"nodes": {
+						"MacroInput": {
+							"type": "NodeGraphMacroInput",
+							"params": {
+								"ports": []
+							},
+							"position_x": 288.0,
+							"position_y": 432.0
+						},
+						"AudioIn_Guitar": {
+							"type": "NodeAudioIn",
+							"params": {
+								"channels": 1,
+								"level": 0.0
+							},
+							"position_x": 576.0,
+							"position_y": 432.0
+						},
+						"Filter_NoHum": {
+							"type": "NodeFilter",
+							"params": {
+								"mode": 1,
+								"cutoff": 80.0,
+								"resonance": 0.707,
+								"slope": 1,
+								"drive": 0.0,
+								"gain": 0.0,
+								"mix": 1.0
+							},
+							"position_x": 960.0,
+							"position_y": 432.0
+						},
+						"Filter_NoHiss": {
+							"type": "NodeFilter",
+							"params": {
+								"mode": 0,
+								"cutoff": 5000.0,
+								"resonance": 0.707,
+								"slope": 0,
+								"drive": 0.0,
+								"gain": 0.0,
+								"mix": 1.0
+							},
+							"position_x": 1392.0,
+							"position_y": 432.0
+						},
+						"Gate_Input": {
+							"type": "NodeGate",
+							"params": {
+								"threshold": -50.0,
+								"range": 80.0,
+								"attack": 0.3,
+								"hold": 35.0,
+								"release": 120.0
+							},
+							"position_x": 1824.0,
+							"position_y": 144.0
+						},
+						"MacroOutput": {
+							"type": "NodeGraphMacroOutput",
+							"params": {
+								"ports": [
+									{
+										"id": "out",
+										"label": "Out",
+										"direction": "output",
+										"domain": "AUDIO_CV",
+										"audio_channels": 2,
+										"boundary_node": "MacroOutput",
+										"boundary_port": 0,
+										"order": 0
+									}
+								]
+							},
+							"position_x": 2256.0,
+							"position_y": 144.0
+						}
+					},
+					"bypass_state": {},
+					"chain_members": {},
+					"composition_groups": {},
+					"macro_interface": {
+						"inputs": [],
+						"outputs": [
+							{
+								"id": "out",
+								"label": "Out",
+								"direction": "output",
+								"domain": "AUDIO_CV",
+								"audio_channels": 2,
+								"boundary_node": "MacroOutput",
+								"boundary_port": 0,
+								"order": 0
+							}
+						],
+						"controls": [
+							{
+								"id": "level",
+								"label": "Level",
+								"kind": "direct_alias",
+								"node": "AudioIn_Guitar",
+								"parameter": "level",
+								"order": 0
+							},
+							{
+								"id": "threshold",
+								"label": "Threshold",
+								"kind": "direct_alias",
+								"node": "Gate_Input",
+								"parameter": "threshold",
+								"order": 1
+							}
+						],
+						"probes": [],
+						"meters": [],
+						"info": []
+					},
+					"macro_surface": {
+						"layout": {}
+					}
+				}
+			},
+			"position_x": 480.0,
+			"position_y": 816.0
+		},
+		"Compressor_Breath": {
+			"type": "NodeCompressor",
+			"params": {
+				"threshold": -30.0,
+				"threshold_mod_depth": 0.0,
+				"ratio": 4.0,
+				"ratio_mod_depth": 0.0,
+				"attack": 4.0,
+				"release": 180.0,
+				"knee": 6.0,
+				"makeup": 6.0,
+				"makeup_mod_depth": 0.0,
+				"auto_makeup": 0,
+				"mix": 1.0,
+				"mix_mod_depth": 0.0,
+				"detection": 0,
+				"link": 1
+			},
+			"position_x": 816.0,
+			"position_y": 816.0
+		},
+		"PitchShifter_Octave": {
+			"type": "NodePitchShifter",
+			"params": {
+				"pitch": -12.0,
+				"grain": 45.0,
+				"smooth": 0.6,
+				"drift": 0.0,
+				"formant": 0.0,
+				"mix": 1.0,
+				"quality_mode": 1,
+				"stereo_mode": 0,
+				"preserve_mode": 1
+			},
+			"position_x": 1248.0,
+			"position_y": 1200.0
+		},
+		"Gain_Octave": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.7
+			},
+			"position_x": 1632.0,
+			"position_y": 1200.0
+		},
+		"PhaseVocoder_Fifth": {
+			"type": "NodePhaseVocoder",
+			"params": {
+				"pitch": 7.0,
+				"mix": 1.0,
+				"fft_size": 1024,
+				"quality": 1,
+				"phase_lock": true
+			},
+			"position_x": 1248.0,
+			"position_y": 1584.0
+		},
+		"Gain_Fifth": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.0
+			},
+			"position_x": 1632.0,
+			"position_y": 1584.0
+		},
+		"Gain_Cords": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 1.0
+			},
+			"position_x": 1872.0,
+			"position_y": 816.0
+		},
+		"Distortion_Buzz": {
+			"type": "NodeDistortion",
+			"params": {
+				"type": 1,
+				"drive": 18.0,
+				"drive_mod_depth": 0.0,
+				"bias": 0.25,
+				"bias_mod_depth": 0.0,
+				"bits": 8.0,
+				"bits_mod_depth": 0.0,
+				"rate": 8000.0,
+				"rate_mod_depth": 0.0,
+				"tone": 0.0,
+				"tone_mod_depth": 0.0,
+				"mix": 1.0,
+				"mix_mod_depth": 0.0,
+				"output": -12.0,
+				"output_mod_depth": 0.0
+			},
+			"position_x": 2304.0,
+			"position_y": 816.0
+		},
+		"Filter_NoOffset": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 1,
+				"cutoff": 45.0,
+				"resonance": 0.707,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 2736.0,
+			"position_y": 816.0
+		},
+		"TransientDetector_Pick": {
+			"type": "NodeTransientDetector",
+			"params": {
+				"threshold": 0.15,
+				"sensitivity": 2.0,
+				"cooldown_ms": 90.0,
+				"pulse_ms": 5.0,
+				"output_scale": 1.0
+			},
+			"position_x": 2304.0,
+			"position_y": 1584.0
+		},
+		"Vowels": {
+			"type": "NodeGraphMacro",
+			"params": {
+				"macro_name": "Vowels",
+				"macro_values": {
+					"throat": 1.3,
+					"mouth": 1.1,
+					"teeth": 0.7
+				},
+				"macro_graph": {
+					"schema": "audio_graph.graph.v1",
+					"version": 1,
+					"graph_role": "macro",
+					"max_voices": 1,
+					"modulation_routes": [
+						{
+							"id": 1,
+							"schema_version": 5,
+							"enabled": true,
+							"source_node": "Slew_First",
+							"source_port": 0,
+							"target_node": "Filter_First",
+							"target_port": 1,
+							"depth": 520.0,
+							"is_bipolar": false,
+							"input_mode": "unipolar",
+							"source_output_scale": 1.0,
+							"route_type": "control",
+							"transform": "linear",
+							"remap_enabled": false,
+							"remap_curve_id": "",
+							"remap_curve": [],
+							"remap_interpolation": "linear",
+							"clamp_enabled": true,
+							"min_value": 0.0,
+							"max_value": 520.0,
+							"slew_ms": 0.0,
+							"has_scale_source": false,
+							"scale_node": "",
+							"scale_port": 0,
+							"ui_color": "#73c8ff",
+							"label": "vowel",
+							"selected": false,
+							"voice_mode": "auto",
+							"source_voice_scope": "auto",
+							"target_voice_scope": "auto",
+							"voice_display": "exact",
+							"voice_aggregation": "none"
+						},
+						{
+							"id": 2,
+							"schema_version": 5,
+							"enabled": true,
+							"source_node": "Slew_Second",
+							"source_port": 0,
+							"target_node": "Filter_Second",
+							"target_port": 1,
+							"depth": 1600.0,
+							"is_bipolar": false,
+							"input_mode": "unipolar",
+							"source_output_scale": 1.0,
+							"route_type": "control",
+							"transform": "linear",
+							"remap_enabled": false,
+							"remap_curve_id": "",
+							"remap_curve": [],
+							"remap_interpolation": "linear",
+							"clamp_enabled": true,
+							"min_value": 0.0,
+							"max_value": 1600.0,
+							"slew_ms": 0.0,
+							"has_scale_source": false,
+							"scale_node": "",
+							"scale_port": 0,
+							"ui_color": "#a9b36a",
+							"label": "vowel",
+							"selected": false,
+							"voice_mode": "auto",
+							"source_voice_scope": "auto",
+							"target_voice_scope": "auto",
+							"voice_display": "exact",
+							"voice_aggregation": "none"
+						},
+						{
+							"id": 3,
+							"schema_version": 5,
+							"enabled": true,
+							"source_node": "Slew_Third",
+							"source_port": 0,
+							"target_node": "Filter_Third",
+							"target_port": 1,
+							"depth": 900.0,
+							"is_bipolar": false,
+							"input_mode": "unipolar",
+							"source_output_scale": 1.0,
+							"route_type": "control",
+							"transform": "linear",
+							"remap_enabled": false,
+							"remap_curve_id": "",
+							"remap_curve": [],
+							"remap_interpolation": "linear",
+							"clamp_enabled": true,
+							"min_value": 0.0,
+							"max_value": 900.0,
+							"slew_ms": 0.0,
+							"has_scale_source": false,
+							"scale_node": "",
+							"scale_port": 0,
+							"ui_color": "#c18cff",
+							"label": "vowel",
+							"selected": false,
+							"voice_mode": "auto",
+							"source_voice_scope": "auto",
+							"target_voice_scope": "auto",
+							"voice_display": "exact",
+							"voice_aggregation": "none"
+						}
+					],
+					"connections": [
+						{
+							"from_node": "MacroInput",
+							"from_port": 1,
+							"to_node": "Steps_First",
+							"to_port": 0
+						},
+						{
+							"from_node": "Steps_First",
+							"from_port": 0,
+							"to_node": "Slew_First",
+							"to_port": 0
+						},
+						{
+							"from_node": "MacroInput",
+							"from_port": 0,
+							"to_node": "Filter_First",
+							"to_port": 0
+						},
+						{
+							"from_node": "Filter_First",
+							"from_port": 0,
+							"to_node": "Gain_First",
+							"to_port": 0
+						},
+						{
+							"from_node": "MacroInput",
+							"from_port": 1,
+							"to_node": "Steps_Second",
+							"to_port": 0
+						},
+						{
+							"from_node": "Steps_Second",
+							"from_port": 0,
+							"to_node": "Slew_Second",
+							"to_port": 0
+						},
+						{
+							"from_node": "MacroInput",
+							"from_port": 0,
+							"to_node": "Filter_Second",
+							"to_port": 0
+						},
+						{
+							"from_node": "Filter_Second",
+							"from_port": 0,
+							"to_node": "Gain_Second",
+							"to_port": 0
+						},
+						{
+							"from_node": "MacroInput",
+							"from_port": 1,
+							"to_node": "Steps_Third",
+							"to_port": 0
+						},
+						{
+							"from_node": "Steps_Third",
+							"from_port": 0,
+							"to_node": "Slew_Third",
+							"to_port": 0
+						},
+						{
+							"from_node": "MacroInput",
+							"from_port": 0,
+							"to_node": "Filter_Third",
+							"to_port": 0
+						},
+						{
+							"from_node": "Filter_Third",
+							"from_port": 0,
+							"to_node": "Gain_Third",
+							"to_port": 0
+						},
+						{
+							"from_node": "Gain_First",
+							"from_port": 0,
+							"to_node": "MacroOutput",
+							"to_port": 0
+						},
+						{
+							"from_node": "Gain_Second",
+							"from_port": 0,
+							"to_node": "MacroOutput",
+							"to_port": 0
+						},
+						{
+							"from_node": "Gain_Third",
+							"from_port": 0,
+							"to_node": "MacroOutput",
+							"to_port": 0
+						}
+					],
+					"nodes": {
+						"MacroInput": {
+							"type": "NodeGraphMacroInput",
+							"params": {
+								"ports": [
+									{
+										"id": "in",
+										"label": "In",
+										"direction": "input",
+										"domain": "AUDIO_CV",
+										"audio_channels": 2,
+										"boundary_node": "MacroInput",
+										"boundary_port": 0,
+										"order": 0
+									},
+									{
+										"id": "next",
+										"label": "Next",
+										"direction": "input",
+										"domain": "AUDIO_CV",
+										"audio_channels": 2,
+										"boundary_node": "MacroInput",
+										"boundary_port": 1,
+										"order": 1
+									}
+								]
+							},
+							"position_x": 96.0,
+							"position_y": 432.0
+						},
+						"Steps_First": {
+							"type": "NodeSteps",
+							"params": {
+								"length": 5,
+								"direction": 0,
+								"seed": 1,
+								"values": [
+									0.8846153846153846,
+									0.019230769230769232,
+									0.4230769230769231,
+									0.5384615384615384,
+									0.057692307692307696,
+									0.0,
+									0.0,
+									0.0,
+									0.0,
+									0.0,
+									0.0,
+									0.0,
+									0.0,
+									0.0,
+									0.0,
+									0.0
+								],
+								"gates": [
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0
+								]
+							},
+							"position_x": 528.0,
+							"position_y": 48.0
+						},
+						"Slew_First": {
+							"type": "NodeSlew",
+							"params": {
+								"rise_ms": 55.0,
+								"fall_ms": 55.0,
+								"shape": 1
+							},
+							"position_x": 960.0,
+							"position_y": 48.0
+						},
+						"Filter_First": {
+							"type": "NodeFilter",
+							"params": {
+								"mode": 2,
+								"cutoff": 280.0,
+								"resonance": 5.0,
+								"slope": 0,
+								"drive": 0.0,
+								"gain": 0.0,
+								"mix": 1.0
+							},
+							"position_x": 1392.0,
+							"position_y": 48.0
+						},
+						"Gain_First": {
+							"type": "NodeGain",
+							"params": {
+								"gain": 1.3
+							},
+							"position_x": 1776.0,
+							"position_y": 48.0
+						},
+						"Steps_Second": {
+							"type": "NodeSteps",
+							"params": {
+								"length": 5,
+								"direction": 0,
+								"seed": 1,
+								"values": [
+									0.3125,
+									0.96875,
+									0.1,
+									0.6875,
+									0.0375,
+									0.0,
+									0.0,
+									0.0,
+									0.0,
+									0.0,
+									0.0,
+									0.0,
+									0.0,
+									0.0,
+									0.0,
+									0.0
+								],
+								"gates": [
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0
+								]
+							},
+							"position_x": 528.0,
+							"position_y": 432.0
+						},
+						"Slew_Second": {
+							"type": "NodeSlew",
+							"params": {
+								"rise_ms": 55.0,
+								"fall_ms": 55.0,
+								"shape": 1
+							},
+							"position_x": 960.0,
+							"position_y": 432.0
+						},
+						"Filter_Second": {
+							"type": "NodeFilter",
+							"params": {
+								"mode": 2,
+								"cutoff": 700.0,
+								"resonance": 8.0,
+								"slope": 0,
+								"drive": 0.0,
+								"gain": 0.0,
+								"mix": 1.0
+							},
+							"position_x": 1392.0,
+							"position_y": 432.0
+						},
+						"Gain_Second": {
+							"type": "NodeGain",
+							"params": {
+								"gain": 1.1
+							},
+							"position_x": 1776.0,
+							"position_y": 432.0
+						},
+						"Steps_Third": {
+							"type": "NodeSteps",
+							"params": {
+								"length": 5,
+								"direction": 0,
+								"seed": 1,
+								"values": [
+									0.3888888888888889,
+									0.8888888888888888,
+									0.2777777777777778,
+									0.4444444444444444,
+									0.1111111111111111,
+									0.0,
+									0.0,
+									0.0,
+									0.0,
+									0.0,
+									0.0,
+									0.0,
+									0.0,
+									0.0,
+									0.0,
+									0.0
+								],
+								"gates": [
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0,
+									1.0
+								]
+							},
+							"position_x": 528.0,
+							"position_y": 816.0
+						},
+						"Slew_Third": {
+							"type": "NodeSlew",
+							"params": {
+								"rise_ms": 55.0,
+								"fall_ms": 55.0,
+								"shape": 1
+							},
+							"position_x": 960.0,
+							"position_y": 816.0
+						},
+						"Filter_Third": {
+							"type": "NodeFilter",
+							"params": {
+								"mode": 2,
+								"cutoff": 2200.0,
+								"resonance": 9.0,
+								"slope": 0,
+								"drive": 0.0,
+								"gain": 0.0,
+								"mix": 1.0
+							},
+							"position_x": 1392.0,
+							"position_y": 816.0
+						},
+						"Gain_Third": {
+							"type": "NodeGain",
+							"params": {
+								"gain": 0.7
+							},
+							"position_x": 1776.0,
+							"position_y": 816.0
+						},
+						"MacroOutput": {
+							"type": "NodeGraphMacroOutput",
+							"params": {
+								"ports": [
+									{
+										"id": "out",
+										"label": "Out",
+										"direction": "output",
+										"domain": "AUDIO_CV",
+										"audio_channels": 2,
+										"boundary_node": "MacroOutput",
+										"boundary_port": 0,
+										"order": 0
+									}
+								]
+							},
+							"position_x": 2016.0,
+							"position_y": 432.0
+						}
+					},
+					"bypass_state": {},
+					"chain_members": {},
+					"composition_groups": {},
+					"macro_interface": {
+						"inputs": [
+							{
+								"id": "in",
+								"label": "In",
+								"direction": "input",
+								"domain": "AUDIO_CV",
+								"audio_channels": 2,
+								"boundary_node": "MacroInput",
+								"boundary_port": 0,
+								"order": 0
+							},
+							{
+								"id": "next",
+								"label": "Next",
+								"direction": "input",
+								"domain": "AUDIO_CV",
+								"audio_channels": 2,
+								"boundary_node": "MacroInput",
+								"boundary_port": 1,
+								"order": 1
+							}
+						],
+						"outputs": [
+							{
+								"id": "out",
+								"label": "Out",
+								"direction": "output",
+								"domain": "AUDIO_CV",
+								"audio_channels": 2,
+								"boundary_node": "MacroOutput",
+								"boundary_port": 0,
+								"order": 0
+							}
+						],
+						"controls": [
+							{
+								"id": "throat",
+								"label": "Throat",
+								"kind": "direct_alias",
+								"node": "Gain_First",
+								"parameter": "gain",
+								"order": 0
+							},
+							{
+								"id": "mouth",
+								"label": "Mouth",
+								"kind": "direct_alias",
+								"node": "Gain_Second",
+								"parameter": "gain",
+								"order": 1
+							},
+							{
+								"id": "teeth",
+								"label": "Teeth",
+								"kind": "direct_alias",
+								"node": "Gain_Third",
+								"parameter": "gain",
+								"order": 2
+							}
+						],
+						"probes": [],
+						"meters": [],
+						"info": []
+					},
+					"macro_surface": {
+						"layout": {}
+					},
+					"cable_pins": {
+						"pins": {
+							"pin_1": {
+								"x": 504.0,
+								"y": 648.0
+							},
+							"pin_2": {
+								"x": 1224.0,
+								"y": 648.0
+							}
+						},
+						"routes": [
+							{
+								"from_node": "MacroInput",
+								"from_port": 0,
+								"to_node": "Filter_First",
+								"to_port": 0,
+								"pins": [
+									"pin_1",
+									"pin_2"
+								]
+							},
+							{
+								"from_node": "MacroInput",
+								"from_port": 0,
+								"to_node": "Filter_Second",
+								"to_port": 0,
+								"pins": [
+									"pin_1",
+									"pin_2"
+								]
+							},
+							{
+								"from_node": "MacroInput",
+								"from_port": 0,
+								"to_node": "Filter_Third",
+								"to_port": 0,
+								"pins": [
+									"pin_1",
+									"pin_2"
+								]
+							}
+						]
+					}
+				}
+			},
+			"position_x": 3168.0,
+			"position_y": 816.0
+		},
+		"Resonator_Iron": {
+			"type": "NodeResonator",
+			"params": {
+				"body_type": 7,
+				"tune": 0.0,
+				"tune_mod_depth": 0.0,
+				"decay": 0.7,
+				"decay_mod_depth": 0.0,
+				"material": 0.2,
+				"material_mod_depth": 0.0,
+				"position": 0.3,
+				"position_mod_depth": 0.0,
+				"inharmonicity": 0.0,
+				"inharmonicity_mod_depth": 0.0,
+				"brightness": 0.0,
+				"listen": 0.7,
+				"listen_mod_depth": 0.0,
+				"width": 0.9,
+				"release": 1.0,
+				"modes": 32,
+				"plate_ratio": 1.4,
+				"stereo": 1,
+				"courses": 1,
+				"detune": 4.0,
+				"tension": 0.0,
+				"rattle": 0.4,
+				"drive": 0.0,
+				"track": 1,
+				"frequency": 164.8,
+				"frequency_mod_depth": 0.0,
+				"level": 0.5,
+				"exciter_type": 0,
+				"hardness": 0.5,
+				"hardness_mod_depth": 0.0,
+				"color": 0.5,
+				"color_mod_depth": 0.0,
+				"noise": 0.1,
+				"length": 0.1,
+				"density": 50.0,
+				"density_mod_depth": 0.0,
+				"velocity_amount": 0.5,
+				"exciter_level": 1.0,
+				"bow_pressure": 0.5,
+				"bow_pressure_mod_depth": 0.0,
+				"bow_speed": 0.5,
+				"bow_speed_mod_depth": 0.0
+			},
+			"position_x": 3408.0,
+			"position_y": 1104.0
+		},
+		"Gain_Iron": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.03
+			},
+			"position_x": 3168.0,
+			"position_y": 1104.0
+		},
+		"Filter_Chest": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 0,
+				"cutoff": 180.0,
+				"resonance": 0.707,
+				"slope": 1,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 3168.0,
+			"position_y": 432.0
+		},
+		"Gain_Chest": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.4
+			},
+			"position_x": 3552.0,
+			"position_y": 432.0
+		},
+		"Gain_Throat": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 1.0
+			},
+			"position_x": 3984.0,
+			"position_y": 816.0
+		},
+		"LFO_Growl": {
+			"type": "NodeLFO",
+			"params": {
+				"frequency": 4.0,
+				"waveform": 0,
+				"polarity": 0,
+				"range_mode": 1,
+				"mode": 0,
+				"rate_mode": 1,
+				"trigger_mode": 2,
+				"phase_offset": 0.0,
+				"output_scale": 1.0,
+				"sync_division_beats": 0.5
+			},
+			"position_x": 3984.0,
+			"position_y": 1584.0
+		},
+		"Macro_Growl": {
+			"type": "NodeMacro",
+			"params": {
+				"value": 0.0,
+				"macro_label": "Growl"
+			},
+			"position_x": 3984.0,
+			"position_y": 1920.0
+		},
+		"Filter_Growl": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 0,
+				"cutoff": 9000.0,
+				"resonance": 3.0,
+				"slope": 1,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 4176.0,
+			"position_y": 816.0
+		},
+		"Chorus_Choir": {
+			"type": "NodeChorus",
+			"params": {
+				"rate_hz": 0.6,
+				"depth_ms": 5.0,
+				"delay_ms": 16.0,
+				"mix": 0.0,
+				"feedback": 0.0
+			},
+			"position_x": 4560.0,
+			"position_y": 816.0
+		},
+		"Amp": {
+			"type": "NodeGraphMacro",
+			"params": {
+				"macro_name": "Amp",
+				"macro_values": {
+					"gain": 1.0,
+					"bass": 2.0,
+					"mid": 1.0,
+					"treble": 2.0,
+					"sag": 0.2,
+					"level": 2.0
+				},
+				"macro_graph": {
+					"schema": "audio_graph.graph.v1",
+					"version": 1,
+					"graph_role": "macro",
+					"max_voices": 1,
+					"modulation_routes": [
+						{
+							"id": 1,
+							"schema_version": 5,
+							"enabled": true,
+							"source_node": "Follower_Sag",
+							"source_port": 0,
+							"target_node": "Distortion_Power",
+							"target_port": 1,
+							"depth": -6.0,
+							"is_bipolar": false,
+							"input_mode": "unipolar",
+							"source_output_scale": 1.0,
+							"route_type": "control",
+							"transform": "linear",
+							"remap_enabled": false,
+							"remap_curve_id": "",
+							"remap_curve": [],
+							"remap_interpolation": "linear",
+							"clamp_enabled": true,
+							"min_value": -6.0,
+							"max_value": 0.0,
+							"slew_ms": 0.0,
+							"has_scale_source": true,
+							"scale_node": "Knob_Sag",
+							"scale_port": 0,
+							"ui_color": "#73c8ff",
+							"label": "sag",
+							"selected": false,
+							"voice_mode": "auto",
+							"source_voice_scope": "auto",
+							"target_voice_scope": "auto",
+							"voice_display": "exact",
+							"voice_aggregation": "none"
+						}
+					],
+					"connections": [
+						{
+							"from_node": "MacroInput",
+							"from_port": 0,
+							"to_node": "Filter_Tight",
+							"to_port": 0
+						},
+						{
+							"from_node": "Filter_Tight",
+							"from_port": 0,
+							"to_node": "Distortion_Preamp",
+							"to_port": 0
+						},
+						{
+							"from_node": "Distortion_Preamp",
+							"from_port": 0,
+							"to_node": "Filter_Between",
+							"to_port": 0
+						},
+						{
+							"from_node": "Filter_Between",
+							"from_port": 0,
+							"to_node": "Distortion_Power",
+							"to_port": 0
+						},
+						{
+							"from_node": "Distortion_Power",
+							"from_port": 0,
+							"to_node": "Filter_Bass",
+							"to_port": 0
+						},
+						{
+							"from_node": "Filter_Bass",
+							"from_port": 0,
+							"to_node": "Filter_Mid",
+							"to_port": 0
+						},
+						{
+							"from_node": "Filter_Mid",
+							"from_port": 0,
+							"to_node": "Filter_Treble",
+							"to_port": 0
+						},
+						{
+							"from_node": "Filter_Treble",
+							"from_port": 0,
+							"to_node": "MacroOutput",
+							"to_port": 0
+						},
+						{
+							"from_node": "Filter_Between",
+							"from_port": 0,
+							"to_node": "Follower_Sag",
+							"to_port": 0
+						}
+					],
+					"nodes": {
+						"MacroInput": {
+							"type": "NodeGraphMacroInput",
+							"params": {
+								"ports": [
+									{
+										"id": "in",
+										"label": "In",
+										"direction": "input",
+										"domain": "AUDIO_CV",
+										"audio_channels": 2,
+										"boundary_node": "MacroInput",
+										"boundary_port": 0,
+										"order": 0
+									}
+								]
+							},
+							"position_x": 288.0,
+							"position_y": 48.0
+						},
+						"Filter_Tight": {
+							"type": "NodeFilter",
+							"params": {
+								"mode": 1,
+								"cutoff": 90.0,
+								"resonance": 0.707,
+								"slope": 0,
+								"drive": 0.0,
+								"gain": 0.0,
+								"mix": 1.0
+							},
+							"position_x": 576.0,
+							"position_y": 48.0
+						},
+						"Distortion_Preamp": {
+							"type": "NodeDistortion",
+							"params": {
+								"type": 3,
+								"drive": 18.0,
+								"drive_mod_depth": 0.0,
+								"bias": 0.2,
+								"bias_mod_depth": 0.0,
+								"bits": 8.0,
+								"bits_mod_depth": 0.0,
+								"rate": 8000.0,
+								"rate_mod_depth": 0.0,
+								"tone": 0.0,
+								"tone_mod_depth": 0.0,
+								"mix": 1.0,
+								"mix_mod_depth": 0.0,
+								"output": -9.0,
+								"output_mod_depth": 0.0
+							},
+							"position_x": 960.0,
+							"position_y": 48.0
+						},
+						"Filter_Between": {
+							"type": "NodeFilter",
+							"params": {
+								"mode": 1,
+								"cutoff": 60.0,
+								"resonance": 0.707,
+								"slope": 0,
+								"drive": 0.0,
+								"gain": 0.0,
+								"mix": 1.0
+							},
+							"position_x": 1392.0,
+							"position_y": 48.0
+						},
+						"Distortion_Power": {
+							"type": "NodeDistortion",
+							"params": {
+								"type": 0,
+								"drive": 9.0,
+								"drive_mod_depth": 0.0,
+								"bias": 0.0,
+								"bias_mod_depth": 0.0,
+								"bits": 8.0,
+								"bits_mod_depth": 0.0,
+								"rate": 8000.0,
+								"rate_mod_depth": 0.0,
+								"tone": 0.0,
+								"tone_mod_depth": 0.0,
+								"mix": 1.0,
+								"mix_mod_depth": 0.0,
+								"output": -6.0,
+								"output_mod_depth": 0.0
+							},
+							"position_x": 1824.0,
+							"position_y": 48.0
+						},
+						"Follower_Sag": {
+							"type": "NodeEnvelopeFollower",
+							"params": {
+								"attack_ms": 5.0,
+								"release_ms": 120.0,
+								"input_gain": 2.5,
+								"output_scale": 1.0
+							},
+							"position_x": 1824.0,
+							"position_y": 432.0
+						},
+						"Filter_Bass": {
+							"type": "NodeFilter",
+							"params": {
+								"mode": 5,
+								"cutoff": 120.0,
+								"resonance": 0.707,
+								"slope": 0,
+								"drive": 0.0,
+								"gain": 0.0,
+								"mix": 1.0
+							},
+							"position_x": 2256.0,
+							"position_y": 48.0
+						},
+						"Filter_Mid": {
+							"type": "NodeFilter",
+							"params": {
+								"mode": 4,
+								"cutoff": 650.0,
+								"resonance": 0.7,
+								"slope": 0,
+								"drive": 0.0,
+								"gain": 0.0,
+								"mix": 1.0
+							},
+							"position_x": 2640.0,
+							"position_y": 48.0
+						},
+						"Filter_Treble": {
+							"type": "NodeFilter",
+							"params": {
+								"mode": 6,
+								"cutoff": 3200.0,
+								"resonance": 0.707,
+								"slope": 0,
+								"drive": 0.0,
+								"gain": 0.0,
+								"mix": 1.0
+							},
+							"position_x": 3024.0,
+							"position_y": 48.0
+						},
+						"Knob_Sag": {
+							"type": "NodeMacro",
+							"params": {
+								"value": 0.5,
+								"macro_label": "Sag"
+							},
+							"position_x": 1392.0,
+							"position_y": 432.0
+						},
+						"MacroOutput": {
+							"type": "NodeGraphMacroOutput",
+							"params": {
+								"ports": [
+									{
+										"id": "out",
+										"label": "Out",
+										"direction": "output",
+										"domain": "AUDIO_CV",
+										"audio_channels": 2,
+										"boundary_node": "MacroOutput",
+										"boundary_port": 0,
+										"order": 0
+									}
+								]
+							},
+							"position_x": 3408.0,
+							"position_y": 48.0
+						}
+					},
+					"bypass_state": {},
+					"chain_members": {},
+					"composition_groups": {},
+					"macro_interface": {
+						"inputs": [
+							{
+								"id": "in",
+								"label": "In",
+								"direction": "input",
+								"domain": "AUDIO_CV",
+								"audio_channels": 2,
+								"boundary_node": "MacroInput",
+								"boundary_port": 0,
+								"order": 0
+							}
+						],
+						"outputs": [
+							{
+								"id": "out",
+								"label": "Out",
+								"direction": "output",
+								"domain": "AUDIO_CV",
+								"audio_channels": 2,
+								"boundary_node": "MacroOutput",
+								"boundary_port": 0,
+								"order": 0
+							}
+						],
+						"controls": [
+							{
+								"id": "gain",
+								"label": "Gain",
+								"kind": "direct_alias",
+								"node": "Distortion_Preamp",
+								"parameter": "drive",
+								"order": 0
+							},
+							{
+								"id": "bass",
+								"label": "Bass",
+								"kind": "direct_alias",
+								"node": "Filter_Bass",
+								"parameter": "gain",
+								"order": 1
+							},
+							{
+								"id": "mid",
+								"label": "Mid",
+								"kind": "direct_alias",
+								"node": "Filter_Mid",
+								"parameter": "gain",
+								"order": 2
+							},
+							{
+								"id": "treble",
+								"label": "Treble",
+								"kind": "direct_alias",
+								"node": "Filter_Treble",
+								"parameter": "gain",
+								"order": 3
+							},
+							{
+								"id": "sag",
+								"label": "Sag",
+								"kind": "macro_knob",
+								"node": "Knob_Sag",
+								"parameter": "value",
+								"order": 4
+							},
+							{
+								"id": "level",
+								"label": "Level",
+								"kind": "direct_alias",
+								"node": "Distortion_Power",
+								"parameter": "output",
+								"order": 5
+							}
+						],
+						"probes": [],
+						"meters": [],
+						"info": []
+					},
+					"macro_surface": {
+						"layout": {}
+					}
+				}
+			},
+			"position_x": 4944.0,
+			"position_y": 816.0
+		},
+		"Cab": {
+			"type": "NodeGraphMacro",
+			"params": {
+				"macro_name": "Cab",
+				"macro_values": {
+					"low": 60.0,
+					"bite": 2.0,
+					"top": 6000.0
+				},
+				"macro_graph": {
+					"schema": "audio_graph.graph.v1",
+					"version": 1,
+					"graph_role": "macro",
+					"max_voices": 1,
+					"modulation_routes": [],
+					"connections": [
+						{
+							"from_node": "MacroInput",
+							"from_port": 0,
+							"to_node": "Filter_Low",
+							"to_port": 0
+						},
+						{
+							"from_node": "Filter_Low",
+							"from_port": 0,
+							"to_node": "Filter_Bite",
+							"to_port": 0
+						},
+						{
+							"from_node": "Filter_Bite",
+							"from_port": 0,
+							"to_node": "Filter_Top",
+							"to_port": 0
+						},
+						{
+							"from_node": "Filter_Top",
+							"from_port": 0,
+							"to_node": "MacroOutput",
+							"to_port": 0
+						}
+					],
+					"nodes": {
+						"MacroInput": {
+							"type": "NodeGraphMacroInput",
+							"params": {
+								"ports": [
+									{
+										"id": "in",
+										"label": "In",
+										"direction": "input",
+										"domain": "AUDIO_CV",
+										"audio_channels": 2,
+										"boundary_node": "MacroInput",
+										"boundary_port": 0,
+										"order": 0
+									}
+								]
+							},
+							"position_x": 288.0,
+							"position_y": 48.0
+						},
+						"Filter_Low": {
+							"type": "NodeFilter",
+							"params": {
+								"mode": 1,
+								"cutoff": 80.0,
+								"resonance": 0.707,
+								"slope": 0,
+								"drive": 0.0,
+								"gain": 0.0,
+								"mix": 1.0
+							},
+							"position_x": 576.0,
+							"position_y": 48.0
+						},
+						"Filter_Bite": {
+							"type": "NodeFilter",
+							"params": {
+								"mode": 4,
+								"cutoff": 2500.0,
+								"resonance": 1.0,
+								"slope": 0,
+								"drive": 0.0,
+								"gain": 4.0,
+								"mix": 1.0
+							},
+							"position_x": 960.0,
+							"position_y": 48.0
+						},
+						"Filter_Top": {
+							"type": "NodeFilter",
+							"params": {
+								"mode": 0,
+								"cutoff": 5000.0,
+								"resonance": 0.707,
+								"slope": 1,
+								"drive": 0.0,
+								"gain": 0.0,
+								"mix": 1.0
+							},
+							"position_x": 1344.0,
+							"position_y": 48.0
+						},
+						"MacroOutput": {
+							"type": "NodeGraphMacroOutput",
+							"params": {
+								"ports": [
+									{
+										"id": "out",
+										"label": "Out",
+										"direction": "output",
+										"domain": "AUDIO_CV",
+										"audio_channels": 2,
+										"boundary_node": "MacroOutput",
+										"boundary_port": 0,
+										"order": 0
+									}
+								]
+							},
+							"position_x": 1728.0,
+							"position_y": 48.0
+						}
+					},
+					"bypass_state": {},
+					"chain_members": {},
+					"composition_groups": {},
+					"macro_interface": {
+						"inputs": [
+							{
+								"id": "in",
+								"label": "In",
+								"direction": "input",
+								"domain": "AUDIO_CV",
+								"audio_channels": 2,
+								"boundary_node": "MacroInput",
+								"boundary_port": 0,
+								"order": 0
+							}
+						],
+						"outputs": [
+							{
+								"id": "out",
+								"label": "Out",
+								"direction": "output",
+								"domain": "AUDIO_CV",
+								"audio_channels": 2,
+								"boundary_node": "MacroOutput",
+								"boundary_port": 0,
+								"order": 0
+							}
+						],
+						"controls": [
+							{
+								"id": "low",
+								"label": "Low",
+								"kind": "direct_alias",
+								"node": "Filter_Low",
+								"parameter": "cutoff",
+								"order": 0
+							},
+							{
+								"id": "bite",
+								"label": "Bite",
+								"kind": "direct_alias",
+								"node": "Filter_Bite",
+								"parameter": "gain",
+								"order": 1
+							},
+							{
+								"id": "top",
+								"label": "Top",
+								"kind": "direct_alias",
+								"node": "Filter_Top",
+								"parameter": "cutoff",
+								"order": 2
+							}
+						],
+						"probes": [],
+						"meters": [],
+						"info": []
+					},
+					"macro_surface": {
+						"layout": {}
+					}
+				}
+			},
+			"position_x": 5376.0,
+			"position_y": 816.0
+		},
+		"Echo": {
+			"type": "NodeGraphMacro",
+			"params": {
+				"macro_name": "Echo",
+				"macro_values": {
+					"mix": 0.1,
+					"time": 250.0,
+					"repeats": 0.3
+				},
+				"macro_graph": {
+					"schema": "audio_graph.graph.v1",
+					"version": 1,
+					"graph_role": "macro",
+					"max_voices": 1,
+					"modulation_routes": [],
+					"connections": [
+						{
+							"from_node": "MacroInput",
+							"from_port": 0,
+							"to_node": "Gain_Both",
+							"to_port": 0
+						},
+						{
+							"from_node": "Gain_Both",
+							"from_port": 0,
+							"to_node": "MacroOutput",
+							"to_port": 0
+						},
+						{
+							"from_node": "MacroInput",
+							"from_port": 0,
+							"to_node": "Delay_Echo",
+							"to_port": 0
+						},
+						{
+							"from_node": "Delay_Echo",
+							"from_port": 0,
+							"to_node": "Filter_Repeats",
+							"to_port": 0
+						},
+						{
+							"from_node": "Filter_Repeats",
+							"from_port": 0,
+							"to_node": "Gain_Repeats",
+							"to_port": 0
+						},
+						{
+							"from_node": "Gain_Repeats",
+							"from_port": 0,
+							"to_node": "Gain_Both",
+							"to_port": 0
+						}
+					],
+					"nodes": {
+						"MacroInput": {
+							"type": "NodeGraphMacroInput",
+							"params": {
+								"ports": [
+									{
+										"id": "in",
+										"label": "In",
+										"direction": "input",
+										"domain": "AUDIO_CV",
+										"audio_channels": 2,
+										"boundary_node": "MacroInput",
+										"boundary_port": 0,
+										"order": 0
+									}
+								]
+							},
+							"position_x": 336.0,
+							"position_y": 48.0
+						},
+						"Delay_Echo": {
+							"type": "NodeDelay",
+							"params": {
+								"interval": 250.0,
+								"feedback": 0.3,
+								"mix": 1.0
+							},
+							"position_x": 672.0,
+							"position_y": 288.0
+						},
+						"Filter_Repeats": {
+							"type": "NodeFilter",
+							"params": {
+								"mode": 0,
+								"cutoff": 2600.0,
+								"resonance": 0.707,
+								"slope": 0,
+								"drive": 0.0,
+								"gain": 0.0,
+								"mix": 1.0
+							},
+							"position_x": 960.0,
+							"position_y": 288.0
+						},
+						"Gain_Repeats": {
+							"type": "NodeGain",
+							"params": {
+								"gain": 0.3
+							},
+							"position_x": 1344.0,
+							"position_y": 288.0
+						},
+						"Gain_Both": {
+							"type": "NodeGain",
+							"params": {
+								"gain": 1.0
+							},
+							"position_x": 1584.0,
+							"position_y": 48.0
+						},
+						"MacroOutput": {
+							"type": "NodeGraphMacroOutput",
+							"params": {
+								"ports": [
+									{
+										"id": "out",
+										"label": "Out",
+										"direction": "output",
+										"domain": "AUDIO_CV",
+										"audio_channels": 2,
+										"boundary_node": "MacroOutput",
+										"boundary_port": 0,
+										"order": 0
+									}
+								]
+							},
+							"position_x": 1776.0,
+							"position_y": 48.0
+						}
+					},
+					"bypass_state": {},
+					"chain_members": {},
+					"composition_groups": {},
+					"macro_interface": {
+						"inputs": [
+							{
+								"id": "in",
+								"label": "In",
+								"direction": "input",
+								"domain": "AUDIO_CV",
+								"audio_channels": 2,
+								"boundary_node": "MacroInput",
+								"boundary_port": 0,
+								"order": 0
+							}
+						],
+						"outputs": [
+							{
+								"id": "out",
+								"label": "Out",
+								"direction": "output",
+								"domain": "AUDIO_CV",
+								"audio_channels": 2,
+								"boundary_node": "MacroOutput",
+								"boundary_port": 0,
+								"order": 0
+							}
+						],
+						"controls": [
+							{
+								"id": "mix",
+								"label": "Mix",
+								"kind": "direct_alias",
+								"node": "Gain_Repeats",
+								"parameter": "gain",
+								"order": 0
+							},
+							{
+								"id": "time",
+								"label": "Time",
+								"kind": "direct_alias",
+								"node": "Delay_Echo",
+								"parameter": "interval",
+								"order": 1
+							},
+							{
+								"id": "repeats",
+								"label": "Repeats",
+								"kind": "direct_alias",
+								"node": "Delay_Echo",
+								"parameter": "feedback",
+								"order": 2
+							}
+						],
+						"probes": [],
+						"meters": [],
+						"info": []
+					},
+					"macro_surface": {
+						"layout": {}
+					}
+				}
+			},
+			"position_x": 5664.0,
+			"position_y": 816.0
+		},
+		"Space": {
+			"type": "NodeGraphMacro",
+			"params": {
+				"macro_name": "Space",
+				"macro_values": {
+					"mix": 0.1,
+					"decay": 0.4
+				},
+				"macro_graph": {
+					"schema": "audio_graph.graph.v1",
+					"version": 1,
+					"graph_role": "macro",
+					"max_voices": 1,
+					"modulation_routes": [],
+					"connections": [
+						{
+							"from_node": "MacroInput",
+							"from_port": 0,
+							"to_node": "Reverb_Space",
+							"to_port": 0
+						},
+						{
+							"from_node": "Reverb_Space",
+							"from_port": 0,
+							"to_node": "MacroOutput",
+							"to_port": 0
+						}
+					],
+					"nodes": {
+						"MacroInput": {
+							"type": "NodeGraphMacroInput",
+							"params": {
+								"ports": [
+									{
+										"id": "in",
+										"label": "In",
+										"direction": "input",
+										"domain": "AUDIO_CV",
+										"audio_channels": 2,
+										"boundary_node": "MacroInput",
+										"boundary_port": 0,
+										"order": 0
+									}
+								]
+							},
+							"position_x": 240.0,
+							"position_y": 48.0
+						},
+						"Reverb_Space": {
+							"type": "NodeReverb",
+							"params": {
+								"type": 1,
+								"size": 0.45,
+								"decay": 0.4,
+								"diffusion": 0.7,
+								"pre_delay": 20.0,
+								"motion": 0.2,
+								"mix": 0.2
+							},
+							"position_x": 528.0,
+							"position_y": 48.0
+						},
+						"MacroOutput": {
+							"type": "NodeGraphMacroOutput",
+							"params": {
+								"ports": [
+									{
+										"id": "out",
+										"label": "Out",
+										"direction": "output",
+										"domain": "AUDIO_CV",
+										"audio_channels": 2,
+										"boundary_node": "MacroOutput",
+										"boundary_port": 0,
+										"order": 0
+									}
+								]
+							},
+							"position_x": 864.0,
+							"position_y": 48.0
+						}
+					},
+					"bypass_state": {},
+					"chain_members": {},
+					"composition_groups": {},
+					"macro_interface": {
+						"inputs": [
+							{
+								"id": "in",
+								"label": "In",
+								"direction": "input",
+								"domain": "AUDIO_CV",
+								"audio_channels": 2,
+								"boundary_node": "MacroInput",
+								"boundary_port": 0,
+								"order": 0
+							}
+						],
+						"outputs": [
+							{
+								"id": "out",
+								"label": "Out",
+								"direction": "output",
+								"domain": "AUDIO_CV",
+								"audio_channels": 2,
+								"boundary_node": "MacroOutput",
+								"boundary_port": 0,
+								"order": 0
+							}
+						],
+						"controls": [
+							{
+								"id": "mix",
+								"label": "Mix",
+								"kind": "direct_alias",
+								"node": "Reverb_Space",
+								"parameter": "mix",
+								"order": 0
+							},
+							{
+								"id": "decay",
+								"label": "Decay",
+								"kind": "direct_alias",
+								"node": "Reverb_Space",
+								"parameter": "decay",
+								"order": 1
+							}
+						],
+						"probes": [],
+						"meters": [],
+						"info": []
+					},
+					"macro_surface": {
+						"layout": {}
+					}
+				}
+			},
+			"position_x": 5952.0,
+			"position_y": 816.0
+		},
+		"Master": {
+			"type": "NodeGraphMacro",
+			"params": {
+				"macro_name": "Master",
+				"macro_values": {
+					"level": -6.0
+				},
+				"macro_graph": {
+					"schema": "audio_graph.graph.v1",
+					"version": 1,
+					"graph_role": "macro",
+					"max_voices": 1,
+					"modulation_routes": [],
+					"connections": [
+						{
+							"from_node": "MacroInput",
+							"from_port": 0,
+							"to_node": "Filter_NoRumble",
+							"to_port": 0
+						},
+						{
+							"from_node": "Filter_NoRumble",
+							"from_port": 0,
+							"to_node": "Limiter_Ceiling",
+							"to_port": 0
+						},
+						{
+							"from_node": "Limiter_Ceiling",
+							"from_port": 0,
+							"to_node": "MacroOutput",
+							"to_port": 0
+						}
+					],
+					"nodes": {
+						"MacroInput": {
+							"type": "NodeGraphMacroInput",
+							"params": {
+								"ports": [
+									{
+										"id": "in",
+										"label": "In",
+										"direction": "input",
+										"domain": "AUDIO_CV",
+										"audio_channels": 2,
+										"boundary_node": "MacroInput",
+										"boundary_port": 0,
+										"order": 0
+									}
+								]
+							},
+							"position_x": 240.0,
+							"position_y": 48.0
+						},
+						"Filter_NoRumble": {
+							"type": "NodeFilter",
+							"params": {
+								"mode": 1,
+								"cutoff": 28.0,
+								"resonance": 0.707,
+								"slope": 0,
+								"drive": 0.0,
+								"gain": 0.0,
+								"mix": 1.0
+							},
+							"position_x": 528.0,
+							"position_y": 48.0
+						},
+						"Limiter_Ceiling": {
+							"type": "NodeLimiter",
+							"params": {
+								"gain": 0.0,
+								"gain_mod_depth": 0.0,
+								"ceiling": -3.0,
+								"ceiling_mod_depth": 0.0,
+								"release": 180.0,
+								"lookahead": 2
+							},
+							"position_x": 912.0,
+							"position_y": 48.0
+						},
+						"MacroOutput": {
+							"type": "NodeGraphMacroOutput",
+							"params": {
+								"ports": [
+									{
+										"id": "out",
+										"label": "Out",
+										"direction": "output",
+										"domain": "AUDIO_CV",
+										"audio_channels": 2,
+										"boundary_node": "MacroOutput",
+										"boundary_port": 0,
+										"order": 0
+									}
+								]
+							},
+							"position_x": 1344.0,
+							"position_y": 48.0
+						}
+					},
+					"bypass_state": {},
+					"chain_members": {},
+					"composition_groups": {},
+					"macro_interface": {
+						"inputs": [
+							{
+								"id": "in",
+								"label": "In",
+								"direction": "input",
+								"domain": "AUDIO_CV",
+								"audio_channels": 2,
+								"boundary_node": "MacroInput",
+								"boundary_port": 0,
+								"order": 0
+							}
+						],
+						"outputs": [
+							{
+								"id": "out",
+								"label": "Out",
+								"direction": "output",
+								"domain": "AUDIO_CV",
+								"audio_channels": 2,
+								"boundary_node": "MacroOutput",
+								"boundary_port": 0,
+								"order": 0
+							}
+						],
+						"controls": [
+							{
+								"id": "level",
+								"label": "Level",
+								"kind": "direct_alias",
+								"node": "Limiter_Ceiling",
+								"parameter": "gain",
+								"order": 0
+							}
+						],
+						"probes": [],
+						"meters": [],
+						"info": []
+					},
+					"macro_surface": {
+						"layout": {}
+					}
+				}
+			},
+			"position_x": 6240.0,
+			"position_y": 816.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 1.0
+			},
+			"position_x": 6720.0,
+			"position_y": 816.0
+		},
+		"Gain_Trim": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.373
+			},
+			"position_x": 6528.0,
+			"position_y": 816.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "Gain_Throat",
+			"from_port": 0,
+			"to_node": "Filter_Growl",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Growl",
+			"from_port": 0,
+			"to_node": "Chorus_Choir",
+			"to_port": 0
+		},
+		{
+			"from_node": "Chorus_Choir",
+			"from_port": 0,
+			"to_node": "Amp",
+			"to_port": 0
+		},
+		{
+			"from_node": "Amp",
+			"from_port": 0,
+			"to_node": "Cab",
+			"to_port": 0
+		},
+		{
+			"from_node": "Cab",
+			"from_port": 0,
+			"to_node": "Echo",
+			"to_port": 0
+		},
+		{
+			"from_node": "Echo",
+			"from_port": 0,
+			"to_node": "Space",
+			"to_port": 0
+		},
+		{
+			"from_node": "Space",
+			"from_port": 0,
+			"to_node": "Master",
+			"to_port": 0
+		},
+		{
+			"from_node": "Master",
+			"from_port": 0,
+			"to_node": "Gain_Trim",
+			"to_port": 0
+		},
+		{
+			"from_node": "Guitar Input",
+			"from_port": 0,
+			"to_node": "Compressor_Breath",
+			"to_port": 0
+		},
+		{
+			"from_node": "Compressor_Breath",
+			"from_port": 0,
+			"to_node": "Gain_Cords",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Cords",
+			"from_port": 0,
+			"to_node": "Distortion_Buzz",
+			"to_port": 0
+		},
+		{
+			"from_node": "Distortion_Buzz",
+			"from_port": 0,
+			"to_node": "Filter_NoOffset",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_NoOffset",
+			"from_port": 0,
+			"to_node": "Vowels",
+			"to_port": 0
+		},
+		{
+			"from_node": "Vowels",
+			"from_port": 0,
+			"to_node": "Gain_Throat",
+			"to_port": 0
+		},
+		{
+			"from_node": "Compressor_Breath",
+			"from_port": 0,
+			"to_node": "PitchShifter_Octave",
+			"to_port": 0
+		},
+		{
+			"from_node": "PitchShifter_Octave",
+			"from_port": 0,
+			"to_node": "Gain_Octave",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Octave",
+			"from_port": 0,
+			"to_node": "Gain_Cords",
+			"to_port": 0
+		},
+		{
+			"from_node": "Compressor_Breath",
+			"from_port": 0,
+			"to_node": "PhaseVocoder_Fifth",
+			"to_port": 0
+		},
+		{
+			"from_node": "PhaseVocoder_Fifth",
+			"from_port": 0,
+			"to_node": "Gain_Fifth",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Fifth",
+			"from_port": 0,
+			"to_node": "Gain_Cords",
+			"to_port": 0
+		},
+		{
+			"from_node": "Guitar Input",
+			"from_port": 0,
+			"to_node": "TransientDetector_Pick",
+			"to_port": 0
+		},
+		{
+			"from_node": "TransientDetector_Pick",
+			"from_port": 0,
+			"to_node": "Vowels",
+			"to_port": 1
+		},
+		{
+			"from_node": "Filter_NoOffset",
+			"from_port": 0,
+			"to_node": "Filter_Chest",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Chest",
+			"from_port": 0,
+			"to_node": "Gain_Chest",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Chest",
+			"from_port": 0,
+			"to_node": "Gain_Throat",
+			"to_port": 0
+		},
+		{
+			"from_node": "Vowels",
+			"from_port": 0,
+			"to_node": "Gain_Iron",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Iron",
+			"from_port": 0,
+			"to_node": "Resonator_Iron",
+			"to_port": 0
+		},
+		{
+			"from_node": "Resonator_Iron",
+			"from_port": 1,
+			"to_node": "Gain_Throat",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Trim",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Growl",
+			"source_port": 0,
+			"target_node": "Filter_Growl",
+			"target_port": 1,
+			"depth": -8500.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -8500.0,
+			"max_value": 0.0,
+			"slew_ms": 0.0,
+			"has_scale_source": true,
+			"scale_node": "Macro_Growl",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "growl",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}

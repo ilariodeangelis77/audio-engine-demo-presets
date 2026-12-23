@@ -160,6 +160,12 @@ Every preset is built from the engine's own modules. Three packs also play files
 | Candle Choir | patch | FX & Texture | Single, Halo, Choir | A/B | Patches/Back Room |
 | Slap Alley | patch | FX & Texture | Slap, Shake, Dry | A/B | Patches/Back Room |
 | Broken Radio | patch | FX & Texture | Tuned In, Radio, Backwards | A/B | Patches/Back Room |
+| Tectonic | patch | FX & Texture | Crust, Mantle, Eruption | A/B | Patches/Back Room |
+| Cave Rain | patch | FX & Texture | Drizzle, Cloudburst, Cavern | A/B | Patches/Back Room |
+| Paper Shredder | patch | FX & Texture | Snip, Shred, Confetti | A/B | Patches/Back Room |
+| Bell Memory | patch | FX & Texture | Music Box, Carillon, Ghosts | A/B | Patches/Back Room |
+| Falling Cathedral | patch | FX & Texture | Falling, Rising, Vertigo | A/B | Patches/Back Room |
+| Iron Throat | patch | FX & Texture | Speak, Growl, Choir | A/B | Patches/Back Room |
 | Tape Wobble | snippet | FX & Texture | None |  | Snippets |
 | Rotor Cabinet | snippet | FX & Texture | None |  | Snippets |
 | Blackhole Tail | snippet | FX & Texture | None |  | Snippets |
@@ -263,12 +269,20 @@ The patches in `Patches/Petalcore` are keys for botanica, also called petalcore:
 
 Patches a guitar plays through: put the plugin on an audio track with a guitar, and set Level and Threshold on Guitar Input to it. The amps, cabs and pedals are made of modules. In a DAW the eight Macro parameters are the same in every patch: Gain, Bass, Mid, Treble, Gate, Space, Echo, Level. They need an Audio Engine build from 2026-12-23 or later.
 
+Six of them leave the pedal board behind. Tectonic, Bell Memory and Paper Shredder build something new from what you play; Cave Rain, Falling Cathedral and Iron Throat take it apart. Tectonic and Bell Memory listen for single notes, and stay in the key set in their Key module (E minor until you change it).
+
 | Patch | Snapshots |
 | --- | --- |
 | Slow Orbit | Verse, Orbit, Weightless |
 | Candle Choir | Single, Halo, Choir |
 | Slap Alley | Slap, Shake, Dry |
 | Broken Radio | Tuned In, Radio, Backwards |
+| Tectonic | Crust, Mantle, Eruption |
+| Cave Rain | Drizzle, Cloudburst, Cavern |
+| Paper Shredder | Snip, Shred, Confetti |
+| Bell Memory | Music Box, Carillon, Ghosts |
+| Falling Cathedral | Falling, Rising, Vertigo |
+| Iron Throat | Speak, Growl, Choir |
 
 ## Examples
 
