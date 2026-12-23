@@ -1,0 +1,315 @@
+{
+	"version": 1,
+	"max_voices": 8,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"preset": {
+		"format": 1,
+		"id": "6366977f-1680-5084-8e60-5cde4d478870",
+		"kind": "patch",
+		"name": "Folded Pluck",
+		"author": "Ilario De Angelis",
+		"description": "Play it soft, then hard. The Fold Sweep table is a sine folded back on itself more and more, and the key's velocity picks how far along it a note starts: a soft key is round, a hard one bright and metallic. A short envelope walks Position back, so the brightness goes before the note does.",
+		"category": "Pluck",
+		"tags": [
+			"Velocity",
+			"Poly",
+			"Clean",
+			"Modern"
+		],
+		"created": "2026-12-23T00:00:00Z",
+		"modified": "2026-12-23T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"MIDIIn_Keys": {
+			"type": "NodeMIDIIn",
+			"params": {
+				"bend_range": 2.0
+			},
+			"position_x": 96.0,
+			"position_y": 288.0
+		},
+		"Wavetable_Fold": {
+			"type": "NodeWavetable",
+			"params": {
+				"table": 6,
+				"frame_size": 0,
+				"table_file": "",
+				"position": 0.0,
+				"position_mod_depth": 0.0,
+				"frame_mode": 0,
+				"bandlimit": 1024.0,
+				"bandlimit_mod_depth": 0.0,
+				"warp": 0,
+				"warp_amount": 0.0,
+				"warp_amount_mod_depth": 0.0,
+				"frequency": 440.0,
+				"transpose": 0.0,
+				"transpose_mod_depth": 0.0,
+				"detune": 0.0,
+				"phase": 0.0,
+				"start": 1,
+				"fm_amount": 1.0,
+				"unison_voices": 1,
+				"unison_detune": 20.0,
+				"unison_spread": 0.5,
+				"unison_blend": 0.75,
+				"unison_phase": 0,
+				"unison_curve": 0,
+				"level": 0.9
+			},
+			"position_x": 528.0,
+			"position_y": 48.0
+		},
+		"ADSR_KeyDown": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1.0,
+				"decay_ms": 1.0,
+				"sustain_lvl": 1.0,
+				"release_ms": 1.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 528.0,
+			"position_y": 1008.0
+		},
+		"SampleHold_Velocity": {
+			"type": "NodeSampleHold",
+			"params": {
+				"mode": 0,
+				"polarity": 0,
+				"seed": 1
+			},
+			"position_x": 960.0,
+			"position_y": 1008.0
+		},
+		"ADSR_Fold": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 0.5,
+				"decay_ms": 260.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 200.0,
+				"amplitude": 0.05,
+				"output_scale": 1.0
+			},
+			"position_x": 528.0,
+			"position_y": 1392.0
+		},
+		"ADSR_Amp": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1.0,
+				"decay_ms": 750.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 320.0,
+				"amplitude": 0.45,
+				"output_scale": 1.0
+			},
+			"position_x": 1056.0,
+			"position_y": 384.0
+		},
+		"Delay_Echo": {
+			"type": "NodeDelay",
+			"params": {
+				"interval": 320.0,
+				"feedback": 0.3,
+				"mix": 0.18
+			},
+			"position_x": 1488.0,
+			"position_y": 384.0
+		},
+		"Reverb_Plate": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 3,
+				"size": 0.5,
+				"decay": 0.5,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.18
+			},
+			"position_x": 1920.0,
+			"position_y": 384.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 0.328
+			},
+			"position_x": 2352.0,
+			"position_y": 384.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Wavetable_Fold",
+			"to_port": 1
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_KeyDown",
+			"to_port": 1
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 2,
+			"to_node": "SampleHold_Velocity",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_KeyDown",
+			"from_port": 0,
+			"to_node": "SampleHold_Velocity",
+			"to_port": 1
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Fold",
+			"to_port": 1
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Amp",
+			"to_port": 1
+		},
+		{
+			"from_node": "Wavetable_Fold",
+			"from_port": 0,
+			"to_node": "ADSR_Amp",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Amp",
+			"from_port": 0,
+			"to_node": "Delay_Echo",
+			"to_port": 0
+		},
+		{
+			"from_node": "Delay_Echo",
+			"from_port": 0,
+			"to_node": "Reverb_Plate",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Plate",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "SampleHold_Velocity",
+			"source_port": 0,
+			"target_node": "ADSR_Fold",
+			"target_port": 6,
+			"depth": 0.95,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 0.95,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "velocity folds",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 2,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "ADSR_Fold",
+			"source_port": 1,
+			"target_node": "Wavetable_Fold",
+			"target_port": 6,
+			"depth": 0.6,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 0.6,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#a9b36a",
+			"label": "unfolds each note",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 3,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "SampleHold_Velocity",
+			"source_port": 0,
+			"target_node": "ADSR_Amp",
+			"target_port": 6,
+			"depth": 0.55,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 0.55,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#c18cff",
+			"label": "velocity level",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}

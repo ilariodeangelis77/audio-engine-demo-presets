@@ -14,7 +14,7 @@ The app fetches `index.json`, lists the presets, and installs the ones you pick 
 
 ## What is in it
 
-Every preset is built from the engine's own modules. Two packs also play files, which come with them: Sampler Examples the samples in `Samples/` and Capture Examples the captures in `Captures/`. All of them are our own.
+Every preset is built from the engine's own modules. Three packs also play files, which come with them: Sampler Examples and Wavetable Examples the WAV files in `Samples/`, and Capture Examples the captures in `Captures/`. All of them are our own.
 
 | Preset | Kind | Category | Snapshots | Morph | Folder |
 | --- | --- | --- | --- | --- | --- |
@@ -137,6 +137,14 @@ Every preset is built from the engine's own modules. Two packs also play files, 
 | Backwards Bells | patch | Bell & Mallet | None |  | Patches/Sampler Examples |
 | Struck Glass | patch | Bell & Mallet | None |  | Patches/Sampler Examples |
 | Rust Cloud | patch | Drone & Atmosphere | None |  | Patches/Sampler Examples |
+| Opening Bass | patch | Bass | Round, Biting | A/B | Patches/Wavetable Examples |
+| Slow Formant | patch | Pad | Hum, Whistle | A/B | Patches/Wavetable Examples |
+| Folded Pluck | patch | Pluck | None |  | Patches/Wavetable Examples |
+| Torn Lead | patch | Lead | Tear, Howl | A/B | Patches/Wavetable Examples |
+| Drawbar Keys | patch | Keys | Six Bars, All Out, Two Bars | A/B | Patches/Wavetable Examples |
+| Narrow Strings | patch | Strings | Full, Thin | A/B | Patches/Wavetable Examples |
+| Scatter Machine | patch | Arp & Sequence | None |  | Patches/Wavetable Examples |
+| Five Vowels | patch | Vocal | Ah, Ee, Small oh | A/B | Patches/Wavetable Examples |
 | Three Boxes | patch | Lead | Small Box, Tall Box, Pocket Radio | A/B | Patches/Capture Examples |
 | Tape Wobble | snippet | FX & Texture | None |  | Snippets |
 | Rotor Cabinet | snippet | FX & Texture | None |  | Snippets |
@@ -241,7 +249,7 @@ The patches in `Patches/Petalcore` are keys for botanica, also called petalcore:
 
 The packs whose names end in Examples are the graphs of the Audio Engine project's `examples/` folder, a few for each newer module. They need an Audio Engine build from 2026-12-23 or later.
 
-Guitar Examples plays what comes in, so put the plugin on an audio track with a guitar: the standalone app has no audio input and stays silent. Sampler Examples plays WAV files rendered from our own patches. Capture Examples plays three captures through one Neural Processor; they are filters of our own written as NAM models, not recordings of anyone's gear.
+Guitar Examples plays what comes in, so put the plugin on an audio track with a guitar: the standalone app has no audio input and stays silent. Sampler Examples plays WAV files rendered from our own patches. Wavetable Examples plays the Wavetable oscillator: the tables the engine makes, and in Five Vowels a WAV file of our own, which our script computes. Capture Examples plays three captures through one Neural Processor; they are filters of our own written as NAM models, not recordings of anyone's gear.
 
 | Patch | Category | Folder |
 | --- | --- | --- |
@@ -288,6 +296,14 @@ Guitar Examples plays what comes in, so put the plugin on an audio track with a 
 | Backwards Bells | Bell & Mallet | Patches/Sampler Examples |
 | Struck Glass | Bell & Mallet | Patches/Sampler Examples |
 | Rust Cloud | Drone & Atmosphere | Patches/Sampler Examples |
+| Opening Bass | Bass | Patches/Wavetable Examples |
+| Slow Formant | Pad | Patches/Wavetable Examples |
+| Folded Pluck | Pluck | Patches/Wavetable Examples |
+| Torn Lead | Lead | Patches/Wavetable Examples |
+| Drawbar Keys | Keys | Patches/Wavetable Examples |
+| Narrow Strings | Strings | Patches/Wavetable Examples |
+| Scatter Machine | Arp & Sequence | Patches/Wavetable Examples |
+| Five Vowels | Vocal | Patches/Wavetable Examples |
 | Three Boxes | Lead | Patches/Capture Examples |
 
 ## Filter blends
@@ -319,6 +335,7 @@ Each folder of `Patches/` is a pack of its own in the browser, with its own art;
 | Ladder Examples | Patches/Ladder Examples | `#dbb155` | 0.72, 0.50 | 56 KiB | 117 KiB |
 | Modelled Examples | Patches/Modelled Examples | `#3fb29c` | 0.72, 0.50 | 59 KiB | 139 KiB |
 | Sampler Examples | Patches/Sampler Examples | `#4fc4d1` | 0.72, 0.50 | 58 KiB | 119 KiB |
+| Wavetable Examples | Patches/Wavetable Examples | `#b5cf5a` | 0.72, 0.50 | 62 KiB | 136 KiB |
 
 ## Licence
 

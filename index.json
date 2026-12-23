@@ -6,7 +6,7 @@
 	"description": "The example library of the Audio Engine preset manager, made real: patches, snippets and module presets built only from the engine's own modules.",
 	"homepage": "https://github.com/ilariodeangelis77/audio-engine-demo-presets",
 	"license": "CC-BY-4.0",
-	"updated": "2026-12-23T15:39:02Z",
+	"updated": "2026-12-23T16:33:09Z",
 	"presets": [
 		{
 			"path": "Module Presets/Glacial Drift.graph",
@@ -2330,6 +2330,154 @@
 			"license": "CC-BY-4.0"
 		},
 		{
+			"path": "Patches/Wavetable Examples/Drawbar Keys.graph",
+			"id": "14e8497c-765d-52f9-baf1-110d51c5d6f4",
+			"version": 1,
+			"sha256": "50c052b90ec94af6908f4c226b4711a34409a440d3fe16390608a6e9128b4738",
+			"size": 10020,
+			"kind": "patch",
+			"name": "Drawbar Keys",
+			"category": "Keys",
+			"tags": [
+				"Poly",
+				"Retro",
+				"Warm",
+				"Mod wheel"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Wavetable Examples/Five Vowels.graph",
+			"id": "2040a6b5-a1e7-5172-8488-35e0e55280dc",
+			"version": 1,
+			"sha256": "0552327bbc19ddaa668c8df7e5c326fcda1bc91ac21a7d4c9a26f779e3835738",
+			"size": 15212,
+			"kind": "patch",
+			"name": "Five Vowels",
+			"category": "Vocal",
+			"tags": [
+				"Poly",
+				"Warm",
+				"Wide",
+				"Evolving"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0",
+			"requires": [
+				"0f18810c710e026c39f175b2003ca0429cbdee4c7ff3b060bcb5abd372b30dec"
+			]
+		},
+		{
+			"path": "Patches/Wavetable Examples/Folded Pluck.graph",
+			"id": "6366977f-1680-5084-8e60-5cde4d478870",
+			"version": 1,
+			"sha256": "74579e699e87ce45c6e6ed245d74b3ba26bc3595dc5c609f869a7010774f0826",
+			"size": 6766,
+			"kind": "patch",
+			"name": "Folded Pluck",
+			"category": "Pluck",
+			"tags": [
+				"Velocity",
+				"Poly",
+				"Clean",
+				"Modern"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Wavetable Examples/Narrow Strings.graph",
+			"id": "1934298c-2caf-5855-9e94-2c83f3b12014",
+			"version": 1,
+			"sha256": "3c692483b8ffcd03e964b06a354dc9c45090331691c9f95ed2cc7769c0ff5273",
+			"size": 10606,
+			"kind": "patch",
+			"name": "Narrow Strings",
+			"category": "Strings",
+			"tags": [
+				"Wide",
+				"Poly",
+				"Warm",
+				"Retro",
+				"Analog-style"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Wavetable Examples/Opening Bass.graph",
+			"id": "39c444a3-fc50-5a80-8cc2-0070faf2378f",
+			"version": 1,
+			"sha256": "1475c8abb009d5c816af4cee9ec4929343b1aa1cd2197e5ca9f21aaf1c2bdd4b",
+			"size": 10178,
+			"kind": "patch",
+			"name": "Opening Bass",
+			"category": "Bass",
+			"tags": [
+				"Warm",
+				"Mono",
+				"Mod wheel",
+				"Modern"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Wavetable Examples/Scatter Machine.graph",
+			"id": "8fb9919b-7df4-507d-83e4-14a13eeaab41",
+			"version": 1,
+			"sha256": "3daf5c7f3047d1df7a3bc22074fcd837220d1be099ac653ee4d48d2aebb4968a",
+			"size": 8463,
+			"kind": "patch",
+			"name": "Scatter Machine",
+			"category": "Arp & Sequence",
+			"tags": [
+				"Rhythmic",
+				"Generative",
+				"Tempo-synced",
+				"Evolving"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Wavetable Examples/Slow Formant.graph",
+			"id": "2071b96a-a3a9-5d76-99f9-a5b90ffbe7b7",
+			"version": 1,
+			"sha256": "f7e486379e3ce7836de744f8a13b2e62eb1306f6175ef2b313b2336b81275a77",
+			"size": 9334,
+			"kind": "patch",
+			"name": "Slow Formant",
+			"category": "Pad",
+			"tags": [
+				"Evolving",
+				"Wide",
+				"Poly",
+				"Ambient"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Wavetable Examples/Torn Lead.graph",
+			"id": "4cd47990-80f5-57f6-88cc-b689ac25c875",
+			"version": 1,
+			"sha256": "1b10ea3492263d72889ccd47519bc9efbbae6d0435034ebe9ab705b18c37d1c9",
+			"size": 10163,
+			"kind": "patch",
+			"name": "Torn Lead",
+			"category": "Lead",
+			"tags": [
+				"Aggressive",
+				"Mono",
+				"Mod wheel",
+				"Bright"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
 			"path": "Snippets/Blackhole Tail.graph",
 			"id": "8d6c4ce9-9bb1-5317-af61-7342ea1cedb2",
 			"version": 1,
@@ -2508,6 +2656,14 @@
 			"name": "glass_72_hard_2.wav",
 			"kind": "sample",
 			"path": "Samples/glass_72_hard_2.wav",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"sha256": "0f18810c710e026c39f175b2003ca0429cbdee4c7ff3b060bcb5abd372b30dec",
+			"size": 200748,
+			"name": "five_vowels.wav",
+			"kind": "sample",
+			"path": "Samples/five_vowels.wav",
 			"license": "CC-BY-4.0"
 		}
 	],
@@ -2995,6 +3151,32 @@
 					]
 				},
 				"accent": "#e5c07b",
+				"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
+			}
+		},
+		{
+			"id": "wavetable-examples",
+			"name": "Wavetable Examples",
+			"description": "The Wavetable oscillator's tables on a bass, a pad, a pluck, a lead, an organ, strings, a machine that plays itself and a choir, whose table comes with the pack.",
+			"folders": [
+				"Patches/Wavetable Examples"
+			],
+			"art": {
+				"tile": {
+					"path": "packs/wavetable-examples/tile.png",
+					"sha256": "d3ac0b7e8d67ebbddca98d1fbcf4174e3036a4f8863130f20f75917e23c4e533",
+					"size": 63820
+				},
+				"banner": {
+					"path": "packs/wavetable-examples/banner.png",
+					"sha256": "4e11f5fed30e2c7ddf92e46178e506d81bc1bbcb12b53f32d439441b203fd433",
+					"size": 138804,
+					"focus": [
+						0.71875,
+						0.5
+					]
+				},
+				"accent": "#b5cf5a",
 				"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
 			}
 		}

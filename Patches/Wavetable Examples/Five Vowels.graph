@@ -1,0 +1,720 @@
+{
+	"version": 1,
+	"max_voices": 8,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"snapshots": {
+		"format": 1,
+		"list": [
+			{
+				"id": 1,
+				"name": "Ah",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Macro_Vowel": {
+						"value": 0.5,
+						"macro_label": "Vowel"
+					},
+					"Macro_Mouth": {
+						"value": 0.0,
+						"macro_label": "Mouth"
+					},
+					"Wavetable_Choir": {
+						"table": 8,
+						"frame_size": 0,
+						"position": 0.0,
+						"position_mod_depth": 0.0,
+						"frame_mode": 0,
+						"bandlimit": 1024.0,
+						"bandlimit_mod_depth": 0.0,
+						"warp": 3,
+						"warp_amount": 0.0,
+						"warp_amount_mod_depth": 0.0,
+						"frequency": 440.0,
+						"transpose": 0.0,
+						"transpose_mod_depth": 0.0,
+						"detune": 0.0,
+						"phase": 0.0,
+						"start": 2,
+						"fm_amount": 1.0,
+						"unison_voices": 4,
+						"unison_detune": 15.0,
+						"unison_spread": 0.35,
+						"unison_blend": 0.75,
+						"unison_phase": 0,
+						"unison_curve": 0,
+						"level": 0.8
+					},
+					"ADSR_Slide": {
+						"attack_ms": 220.0,
+						"decay_ms": 100.0,
+						"sustain_lvl": 1.0,
+						"release_ms": 900.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"LFO_Vibrato": {
+						"frequency": 4.7,
+						"waveform": 0,
+						"polarity": 0,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 140.0,
+						"decay_ms": 500.0,
+						"sustain_lvl": 0.85,
+						"release_ms": 500.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Chorus_Choir": {
+						"rate_hz": 0.4,
+						"depth_ms": 3.0,
+						"delay_ms": 14.0,
+						"mix": 0.25,
+						"feedback": 0.0
+					},
+					"Reverb_Hall": {
+						"type": 2,
+						"size": 0.7,
+						"decay": 0.6,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.28
+					},
+					"Output_Main": {
+						"volume": 1.0
+					},
+					"Filter_Offset": {
+						"mode": 1,
+						"cutoff": 20.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.475
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 2,
+				"name": "Ee",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Macro_Vowel": {
+						"value": 1.0,
+						"macro_label": "Vowel"
+					},
+					"Macro_Mouth": {
+						"value": 0.0,
+						"macro_label": "Mouth"
+					},
+					"Wavetable_Choir": {
+						"table": 8,
+						"frame_size": 0,
+						"position": 0.0,
+						"position_mod_depth": 0.0,
+						"frame_mode": 0,
+						"bandlimit": 1024.0,
+						"bandlimit_mod_depth": 0.0,
+						"warp": 3,
+						"warp_amount": 0.0,
+						"warp_amount_mod_depth": 0.0,
+						"frequency": 440.0,
+						"transpose": 0.0,
+						"transpose_mod_depth": 0.0,
+						"detune": 0.0,
+						"phase": 0.0,
+						"start": 2,
+						"fm_amount": 1.0,
+						"unison_voices": 4,
+						"unison_detune": 15.0,
+						"unison_spread": 0.35,
+						"unison_blend": 0.75,
+						"unison_phase": 0,
+						"unison_curve": 0,
+						"level": 0.8
+					},
+					"ADSR_Slide": {
+						"attack_ms": 220.0,
+						"decay_ms": 100.0,
+						"sustain_lvl": 1.0,
+						"release_ms": 900.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"LFO_Vibrato": {
+						"frequency": 4.7,
+						"waveform": 0,
+						"polarity": 0,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 140.0,
+						"decay_ms": 500.0,
+						"sustain_lvl": 0.85,
+						"release_ms": 500.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Chorus_Choir": {
+						"rate_hz": 0.4,
+						"depth_ms": 3.0,
+						"delay_ms": 14.0,
+						"mix": 0.25,
+						"feedback": 0.0
+					},
+					"Reverb_Hall": {
+						"type": 2,
+						"size": 0.7,
+						"decay": 0.6,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.28
+					},
+					"Output_Main": {
+						"volume": 1.0
+					},
+					"Filter_Offset": {
+						"mode": 1,
+						"cutoff": 20.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.522
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			},
+			{
+				"id": 3,
+				"name": "Small oh",
+				"values": {
+					"MIDIIn_Keys": {
+						"bend_range": 2.0
+					},
+					"Macro_Vowel": {
+						"value": 0.25,
+						"macro_label": "Vowel"
+					},
+					"Macro_Mouth": {
+						"value": 0.7,
+						"macro_label": "Mouth"
+					},
+					"Wavetable_Choir": {
+						"table": 8,
+						"frame_size": 0,
+						"position": 0.0,
+						"position_mod_depth": 0.0,
+						"frame_mode": 0,
+						"bandlimit": 1024.0,
+						"bandlimit_mod_depth": 0.0,
+						"warp": 3,
+						"warp_amount": 0.0,
+						"warp_amount_mod_depth": 0.0,
+						"frequency": 440.0,
+						"transpose": 0.0,
+						"transpose_mod_depth": 0.0,
+						"detune": 0.0,
+						"phase": 0.0,
+						"start": 2,
+						"fm_amount": 1.0,
+						"unison_voices": 4,
+						"unison_detune": 15.0,
+						"unison_spread": 0.35,
+						"unison_blend": 0.75,
+						"unison_phase": 0,
+						"unison_curve": 0,
+						"level": 0.8
+					},
+					"ADSR_Slide": {
+						"attack_ms": 220.0,
+						"decay_ms": 100.0,
+						"sustain_lvl": 1.0,
+						"release_ms": 900.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"LFO_Vibrato": {
+						"frequency": 4.7,
+						"waveform": 0,
+						"polarity": 0,
+						"range_mode": 0,
+						"mode": 0,
+						"rate_mode": 0,
+						"trigger_mode": 0,
+						"phase_offset": 0.0,
+						"output_scale": 1.0,
+						"sync_division_beats": 1.0
+					},
+					"ADSR_Amp": {
+						"attack_ms": 140.0,
+						"decay_ms": 500.0,
+						"sustain_lvl": 0.85,
+						"release_ms": 500.0,
+						"amplitude": 1.0,
+						"output_scale": 1.0
+					},
+					"Chorus_Choir": {
+						"rate_hz": 0.4,
+						"depth_ms": 3.0,
+						"delay_ms": 14.0,
+						"mix": 0.25,
+						"feedback": 0.0
+					},
+					"Reverb_Hall": {
+						"type": 2,
+						"size": 0.7,
+						"decay": 0.6,
+						"diffusion": 0.7,
+						"pre_delay": 20.0,
+						"motion": 0.2,
+						"mix": 0.28
+					},
+					"Output_Main": {
+						"volume": 1.0
+					},
+					"Filter_Offset": {
+						"mode": 1,
+						"cutoff": 20.0,
+						"resonance": 0.707,
+						"slope": 0,
+						"drive": 0.0,
+						"gain": 0.0,
+						"mix": 1.0
+					},
+					"Gain_Trim": {
+						"gain": 0.427
+					}
+				},
+				"macro_values": {},
+				"route_depths": {}
+			}
+		],
+		"excluded": [],
+		"last_id": 3,
+		"morph": {
+			"mode": "ab",
+			"a": 1,
+			"b": 2,
+			"position": 0.0,
+			"corners": [
+				1,
+				2,
+				0,
+				0
+			],
+			"x": 0.0,
+			"y": 0.0,
+			"driver": null
+		}
+	},
+	"preset": {
+		"format": 1,
+		"id": "2040a6b5-a1e7-5172-8488-35e0e55280dc",
+		"kind": "patch",
+		"name": "Five Vowels",
+		"author": "Ilario De Angelis",
+		"description": "A choir that plays a WAV file of our own as its table: 49 cycles that say oo, oh, ah, eh, ee. The Vowel macro is Position, and each note slides into its vowel from a little below. The Mouth macro turns Warp's Sync, which reads the cycle faster than the note and so makes the singers smaller. Put another table in with the WAV field. The snapshots are Ah, Ee and a Small oh.",
+		"category": "Vocal",
+		"tags": [
+			"Poly",
+			"Warm",
+			"Wide",
+			"Evolving"
+		],
+		"created": "2026-12-23T00:00:00Z",
+		"modified": "2026-12-23T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"file_refs": [
+		{
+			"path": "../../Samples/five_vowels.wav",
+			"sha256": "0f18810c710e026c39f175b2003ca0429cbdee4c7ff3b060bcb5abd372b30dec",
+			"size": 200748
+		}
+	],
+	"nodes": {
+		"MIDIIn_Keys": {
+			"type": "NodeMIDIIn",
+			"params": {
+				"bend_range": 2.0
+			},
+			"position_x": 96.0,
+			"position_y": 288.0
+		},
+		"Macro_Vowel": {
+			"type": "NodeMacro",
+			"params": {
+				"value": 0.5,
+				"macro_label": "Vowel"
+			},
+			"position_x": 96.0,
+			"position_y": 624.0
+		},
+		"Macro_Mouth": {
+			"type": "NodeMacro",
+			"params": {
+				"value": 0.0,
+				"macro_label": "Mouth"
+			},
+			"position_x": 96.0,
+			"position_y": 912.0
+		},
+		"Wavetable_Choir": {
+			"type": "NodeWavetable",
+			"params": {
+				"table": 8,
+				"frame_size": 0,
+				"table_file": "../../Samples/five_vowels.wav",
+				"position": 0.0,
+				"position_mod_depth": 0.0,
+				"frame_mode": 0,
+				"bandlimit": 1024.0,
+				"bandlimit_mod_depth": 0.0,
+				"warp": 3,
+				"warp_amount": 0.0,
+				"warp_amount_mod_depth": 0.0,
+				"frequency": 440.0,
+				"transpose": 0.0,
+				"transpose_mod_depth": 0.0,
+				"detune": 0.0,
+				"phase": 0.0,
+				"start": 2,
+				"fm_amount": 1.0,
+				"unison_voices": 4,
+				"unison_detune": 15.0,
+				"unison_spread": 0.35,
+				"unison_blend": 0.75,
+				"unison_phase": 0,
+				"unison_curve": 0,
+				"level": 0.8
+			},
+			"position_x": 528.0,
+			"position_y": 48.0
+		},
+		"ADSR_Slide": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 220.0,
+				"decay_ms": 100.0,
+				"sustain_lvl": 1.0,
+				"release_ms": 900.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 528.0,
+			"position_y": 624.0
+		},
+		"LFO_Vibrato": {
+			"type": "NodeLFO",
+			"params": {
+				"frequency": 4.7,
+				"waveform": 0,
+				"polarity": 0,
+				"range_mode": 0,
+				"mode": 0,
+				"rate_mode": 0,
+				"trigger_mode": 0,
+				"phase_offset": 0.0,
+				"output_scale": 1.0,
+				"sync_division_beats": 1.0
+			},
+			"position_x": 528.0,
+			"position_y": 1008.0
+		},
+		"ADSR_Amp": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 140.0,
+				"decay_ms": 500.0,
+				"sustain_lvl": 0.85,
+				"release_ms": 500.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 1056.0,
+			"position_y": 384.0
+		},
+		"Chorus_Choir": {
+			"type": "NodeChorus",
+			"params": {
+				"rate_hz": 0.4,
+				"depth_ms": 3.0,
+				"delay_ms": 14.0,
+				"mix": 0.25,
+				"feedback": 0.0
+			},
+			"position_x": 1920.0,
+			"position_y": 384.0
+		},
+		"Reverb_Hall": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 2,
+				"size": 0.7,
+				"decay": 0.6,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.28
+			},
+			"position_x": 2352.0,
+			"position_y": 384.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 1.0
+			},
+			"position_x": 3216.0,
+			"position_y": 384.0
+		},
+		"Filter_Offset": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 1,
+				"cutoff": 20.0,
+				"resonance": 0.707,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1488.0,
+			"position_y": 384.0
+		},
+		"Gain_Trim": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.475
+			},
+			"position_x": 2784.0,
+			"position_y": 384.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Wavetable_Choir",
+			"to_port": 1
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Slide",
+			"to_port": 1
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Amp",
+			"to_port": 1
+		},
+		{
+			"from_node": "Wavetable_Choir",
+			"from_port": 1,
+			"to_node": "ADSR_Amp",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Offset",
+			"from_port": 0,
+			"to_node": "Chorus_Choir",
+			"to_port": 0
+		},
+		{
+			"from_node": "Chorus_Choir",
+			"from_port": 0,
+			"to_node": "Reverb_Hall",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Hall",
+			"from_port": 0,
+			"to_node": "Gain_Trim",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Amp",
+			"from_port": 0,
+			"to_node": "Filter_Offset",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Trim",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "Macro_Vowel",
+			"source_port": 0,
+			"target_node": "Wavetable_Choir",
+			"target_port": 6,
+			"depth": 0.85,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 0.85,
+			"slew_ms": 30.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "vowel",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 2,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "ADSR_Slide",
+			"source_port": 1,
+			"target_node": "Wavetable_Choir",
+			"target_port": 6,
+			"depth": 0.15,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 0.15,
+			"slew_ms": 0.0,
+			"has_scale_source": true,
+			"scale_node": "Macro_Vowel",
+			"scale_port": 0,
+			"ui_color": "#a9b36a",
+			"label": "slides into it",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 3,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "Macro_Mouth",
+			"source_port": 0,
+			"target_node": "Wavetable_Choir",
+			"target_port": 7,
+			"depth": 0.35,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 0.35,
+			"slew_ms": 30.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#c18cff",
+			"label": "smaller mouth",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 4,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Vibrato",
+			"source_port": 0,
+			"target_node": "Wavetable_Choir",
+			"target_port": 5,
+			"depth": 0.12,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -0.12,
+			"max_value": 0.12,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#ff9a6a",
+			"label": "vibrato",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}
