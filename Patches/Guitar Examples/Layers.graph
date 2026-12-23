@@ -111,7 +111,7 @@
 			}
 		],
 		"excluded": [
-			"Input"
+			"Guitar Input"
 		],
 		"last_id": 2,
 		"morph": {
@@ -169,10 +169,10 @@
 			"position_x": 528.0,
 			"position_y": 1200.0
 		},
-		"Input": {
+		"Guitar Input": {
 			"type": "NodeGraphMacro",
 			"params": {
-				"macro_name": "Noise-free Input",
+				"macro_name": "Guitar Input",
 				"macro_values": {
 					"level": 0.0,
 					"threshold": -50.0
@@ -955,7 +955,7 @@
 	},
 	"connections": [
 		{
-			"from_node": "Input",
+			"from_node": "Guitar Input",
 			"from_port": 0,
 			"to_node": "Amp",
 			"to_port": 0
