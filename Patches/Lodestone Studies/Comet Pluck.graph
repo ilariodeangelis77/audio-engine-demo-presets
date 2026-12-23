@@ -607,13 +607,32 @@
 		"made_with": "Audio Engine (graph format 1)",
 		"license": "CC-BY-4.0"
 	},
+	"cable_pins": {
+		"pins": {
+			"pin_1": {
+				"x": 1704.0,
+				"y": 312.0
+			}
+		},
+		"routes": [
+			{
+				"from_node": "MIDIIn_Keys",
+				"from_port": 5,
+				"to_node": "ADSR_Amp",
+				"to_port": 1,
+				"pins": [
+					"pin_1"
+				]
+			}
+		]
+	},
 	"nodes": {
 		"MIDIIn_Keys": {
 			"type": "NodeMIDIIn",
 			"params": {
 				"bend_range": 2.0
 			},
-			"position_x": 96.0,
+			"position_x": 336.0,
 			"position_y": 816.0
 		},
 		"Oscillator_Saw": {
@@ -625,7 +644,7 @@
 				"frequency": 440.0,
 				"retrig": true
 			},
-			"position_x": 528.0,
+			"position_x": 720.0,
 			"position_y": 48.0
 		},
 		"Oscillator_Square": {
@@ -637,7 +656,7 @@
 				"frequency": 440.0,
 				"retrig": true
 			},
-			"position_x": 528.0,
+			"position_x": 720.0,
 			"position_y": 432.0
 		},
 		"Gain_Saw": {
@@ -645,7 +664,7 @@
 			"params": {
 				"gain": 0.3
 			},
-			"position_x": 960.0,
+			"position_x": 1152.0,
 			"position_y": 48.0
 		},
 		"Gain_Square": {
@@ -653,7 +672,7 @@
 			"params": {
 				"gain": 0.12
 			},
-			"position_x": 960.0,
+			"position_x": 1152.0,
 			"position_y": 432.0
 		},
 		"Filter_Comet": {
@@ -713,7 +732,7 @@
 				"side_gain": 1.0,
 				"pan": 0.0
 			},
-			"position_x": 2688.0,
+			"position_x": 2544.0,
 			"position_y": 48.0
 		},
 		"Reverb_Comet": {
@@ -727,7 +746,7 @@
 				"motion": 0.2,
 				"mix": 0.1
 			},
-			"position_x": 3120.0,
+			"position_x": 2832.0,
 			"position_y": 48.0
 		},
 		"Output_Main": {
@@ -735,7 +754,7 @@
 			"params": {
 				"volume": 1.0
 			},
-			"position_x": 3984.0,
+			"position_x": 3360.0,
 			"position_y": 48.0
 		},
 		"Gain_Trim": {
@@ -743,7 +762,7 @@
 			"params": {
 				"gain": 1.16
 			},
-			"position_x": 3552.0,
+			"position_x": 3168.0,
 			"position_y": 48.0
 		}
 	},

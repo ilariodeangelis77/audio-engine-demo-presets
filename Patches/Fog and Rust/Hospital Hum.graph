@@ -317,6 +317,43 @@
 		"made_with": "Audio Engine (graph format 1)",
 		"license": "CC-BY-4.0"
 	},
+	"cable_pins": {
+		"pins": {
+			"pin_1": {
+				"x": 504.0,
+				"y": 2208.0
+			},
+			"pin_2": {
+				"x": 504.0,
+				"y": 792.0
+			},
+			"pin_3": {
+				"x": 1512.0,
+				"y": 696.0
+			}
+		},
+		"routes": [
+			{
+				"from_node": "MIDIIn_Keys",
+				"from_port": 5,
+				"to_node": "ADSR_Drop",
+				"to_port": 1,
+				"pins": [
+					"pin_1"
+				]
+			},
+			{
+				"from_node": "MIDIIn_Keys",
+				"from_port": 5,
+				"to_node": "ADSR_Amp",
+				"to_port": 1,
+				"pins": [
+					"pin_2",
+					"pin_3"
+				]
+			}
+		]
+	},
 	"nodes": {
 		"MIDIIn_Keys": {
 			"type": "NodeMIDIIn",
@@ -397,7 +434,7 @@
 				"gain": 0.0,
 				"mix": 1.0
 			},
-			"position_x": 1392.0,
+			"position_x": 1200.0,
 			"position_y": 432.0
 		},
 		"Filter_Buzz": {
@@ -513,7 +550,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 2256.0,
+			"position_x": 2016.0,
 			"position_y": 432.0
 		},
 		"Reverb_Room": {
@@ -527,7 +564,7 @@
 				"motion": 0.2,
 				"mix": 0.2
 			},
-			"position_x": 2688.0,
+			"position_x": 2496.0,
 			"position_y": 432.0
 		},
 		"Gain_Trim": {
@@ -535,7 +572,7 @@
 			"params": {
 				"gain": 0.42
 			},
-			"position_x": 3120.0,
+			"position_x": 2832.0,
 			"position_y": 432.0
 		},
 		"Output_Main": {
@@ -543,7 +580,7 @@
 			"params": {
 				"volume": 1.0
 			},
-			"position_x": 3552.0,
+			"position_x": 3024.0,
 			"position_y": 432.0
 		}
 	},

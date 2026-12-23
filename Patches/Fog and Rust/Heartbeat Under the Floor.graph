@@ -223,7 +223,7 @@
 			"params": {
 				"bend_range": 2.0
 			},
-			"position_x": 96.0,
+			"position_x": 288.0,
 			"position_y": 816.0
 		},
 		"Resonator_Heart": {
@@ -273,7 +273,7 @@
 				"bow_speed": 0.5,
 				"bow_speed_mod_depth": 0.0
 			},
-			"position_x": 528.0,
+			"position_x": 624.0,
 			"position_y": 816.0
 		},
 		"Delay_Beat": {
@@ -283,7 +283,7 @@
 				"feedback": 0.0,
 				"mix": 0.45
 			},
-			"position_x": 960.0,
+			"position_x": 1152.0,
 			"position_y": 816.0
 		},
 		"Filter_Floor": {
@@ -297,7 +297,7 @@
 				"gain": 0.0,
 				"mix": 1.0
 			},
-			"position_x": 1392.0,
+			"position_x": 1440.0,
 			"position_y": 816.0
 		},
 		"Reverb_Room": {
@@ -319,7 +319,7 @@
 			"params": {
 				"gain": 0.502
 			},
-			"position_x": 2256.0,
+			"position_x": 2160.0,
 			"position_y": 816.0
 		},
 		"Output_Main": {
@@ -327,7 +327,7 @@
 			"params": {
 				"volume": 1.0
 			},
-			"position_x": 2688.0,
+			"position_x": 2352.0,
 			"position_y": 816.0
 		}
 	},

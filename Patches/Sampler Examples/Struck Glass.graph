@@ -71,7 +71,7 @@
 			"params": {
 				"bend_range": 2.0
 			},
-			"position_x": 96.0,
+			"position_x": 144.0,
 			"position_y": 432.0
 		},
 		"Sampler_Glass": {
@@ -178,7 +178,7 @@
 				"level_mod_depth": 0.0
 			},
 			"position_x": 528.0,
-			"position_y": 432.0
+			"position_y": 480.0
 		},
 		"ADSR_Amp": {
 			"type": "NodeADSR",
@@ -190,7 +190,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 960.0,
+			"position_x": 912.0,
 			"position_y": 816.0
 		},
 		"Chorus_Width": {
@@ -216,7 +216,7 @@
 				"motion": 0.2,
 				"mix": 0.2
 			},
-			"position_x": 1824.0,
+			"position_x": 1776.0,
 			"position_y": 816.0
 		},
 		"Output_Main": {
@@ -224,7 +224,7 @@
 			"params": {
 				"volume": 0.5
 			},
-			"position_x": 2256.0,
+			"position_x": 2112.0,
 			"position_y": 816.0
 		}
 	},

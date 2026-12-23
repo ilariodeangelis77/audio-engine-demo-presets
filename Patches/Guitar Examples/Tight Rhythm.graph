@@ -141,8 +141,8 @@
 				"channels": 1,
 				"level": 0.0
 			},
-			"position_x": 96.0,
-			"position_y": 432.0
+			"position_x": 288.0,
+			"position_y": 336.0
 		},
 		"Drive": {
 			"type": "NodeGraphMacro",
@@ -215,7 +215,7 @@
 									}
 								]
 							},
-							"position_x": 96.0,
+							"position_x": 192.0,
 							"position_y": 432.0
 						},
 						"Filter_Tight": {
@@ -274,7 +274,7 @@
 								"mix": 1.0
 							},
 							"position_x": 1824.0,
-							"position_y": 48.0
+							"position_y": 144.0
 						},
 						"MacroOutput": {
 							"type": "NodeGraphMacroOutput",
@@ -292,8 +292,8 @@
 									}
 								]
 							},
-							"position_x": 2256.0,
-							"position_y": 48.0
+							"position_x": 2064.0,
+							"position_y": 144.0
 						}
 					},
 					"bypass_state": {},
@@ -367,8 +367,8 @@
 					}
 				}
 			},
-			"position_x": 528.0,
-			"position_y": 432.0
+			"position_x": 672.0,
+			"position_y": 336.0
 		},
 		"Amp": {
 			"type": "NodeGraphMacro",
@@ -496,7 +496,7 @@
 									}
 								]
 							},
-							"position_x": 96.0,
+							"position_x": 288.0,
 							"position_y": 48.0
 						},
 						"Filter_Tight": {
@@ -510,7 +510,7 @@
 								"gain": 0.0,
 								"mix": 1.0
 							},
-							"position_x": 528.0,
+							"position_x": 576.0,
 							"position_y": 48.0
 						},
 						"Distortion_Preamp": {
@@ -607,7 +607,7 @@
 								"gain": 0.0,
 								"mix": 1.0
 							},
-							"position_x": 2688.0,
+							"position_x": 2640.0,
 							"position_y": 48.0
 						},
 						"Filter_Treble": {
@@ -621,7 +621,7 @@
 								"gain": 0.0,
 								"mix": 1.0
 							},
-							"position_x": 3120.0,
+							"position_x": 3024.0,
 							"position_y": 48.0
 						},
 						"Knob_Sag": {
@@ -649,7 +649,7 @@
 									}
 								]
 							},
-							"position_x": 3552.0,
+							"position_x": 3408.0,
 							"position_y": 48.0
 						}
 					},
@@ -740,8 +740,8 @@
 					}
 				}
 			},
-			"position_x": 960.0,
-			"position_y": 432.0
+			"position_x": 1056.0,
+			"position_y": 336.0
 		},
 		"Cab": {
 			"type": "NodeGraphMacro",
@@ -801,7 +801,7 @@
 									}
 								]
 							},
-							"position_x": 96.0,
+							"position_x": 288.0,
 							"position_y": 48.0
 						},
 						"Filter_Low": {
@@ -815,7 +815,7 @@
 								"gain": 0.0,
 								"mix": 1.0
 							},
-							"position_x": 528.0,
+							"position_x": 576.0,
 							"position_y": 48.0
 						},
 						"Filter_Bite": {
@@ -843,7 +843,7 @@
 								"gain": 0.0,
 								"mix": 1.0
 							},
-							"position_x": 1392.0,
+							"position_x": 1344.0,
 							"position_y": 48.0
 						},
 						"MacroOutput": {
@@ -862,7 +862,7 @@
 									}
 								]
 							},
-							"position_x": 1824.0,
+							"position_x": 1728.0,
 							"position_y": 48.0
 						}
 					},
@@ -929,8 +929,8 @@
 					}
 				}
 			},
-			"position_x": 1392.0,
-			"position_y": 432.0
+			"position_x": 1488.0,
+			"position_y": 336.0
 		},
 		"Gate_Tight": {
 			"type": "NodeGate",
@@ -1128,7 +1128,7 @@
 									}
 								]
 							},
-							"position_x": 96.0,
+							"position_x": 144.0,
 							"position_y": 1200.0
 						},
 						"Delay_Second": {
@@ -1138,7 +1138,7 @@
 								"feedback": 0.0,
 								"mix": 1.0
 							},
-							"position_x": 528.0,
+							"position_x": 576.0,
 							"position_y": 1200.0
 						},
 						"Random_Drift": {
@@ -1154,8 +1154,8 @@
 								"seed": 23,
 								"seed_mode": 0
 							},
-							"position_x": 96.0,
-							"position_y": 1584.0
+							"position_x": 144.0,
+							"position_y": 1488.0
 						},
 						"Stereo_First": {
 							"type": "NodeStereo",
@@ -1165,7 +1165,7 @@
 								"pan": 0.0
 							},
 							"position_x": 960.0,
-							"position_y": 816.0
+							"position_y": 864.0
 						},
 						"Stereo_Second": {
 							"type": "NodeStereo",
@@ -1182,8 +1182,8 @@
 							"params": {
 								"gain": 1.0
 							},
-							"position_x": 1392.0,
-							"position_y": 816.0
+							"position_x": 1296.0,
+							"position_y": 864.0
 						},
 						"Knob_Width": {
 							"type": "NodeMacro",
@@ -1191,16 +1191,16 @@
 								"value": 0.5,
 								"macro_label": "Width"
 							},
-							"position_x": 528.0,
-							"position_y": 1584.0
+							"position_x": 576.0,
+							"position_y": 1488.0
 						},
 						"Crossfade_On": {
 							"type": "NodeCrossfade",
 							"params": {
 								"mix": 1.0
 							},
-							"position_x": 1824.0,
-							"position_y": 48.0
+							"position_x": 1536.0,
+							"position_y": 528.0
 						},
 						"MacroOutput": {
 							"type": "NodeGraphMacroOutput",
@@ -1218,8 +1218,8 @@
 									}
 								]
 							},
-							"position_x": 2256.0,
-							"position_y": 48.0
+							"position_x": 1776.0,
+							"position_y": 528.0
 						}
 					},
 					"bypass_state": {},
@@ -1287,7 +1287,7 @@
 				"feedback": 0.35,
 				"mix": 0.0
 			},
-			"position_x": 2688.0,
+			"position_x": 2544.0,
 			"position_y": 48.0
 		},
 		"Output_Main": {
@@ -1295,7 +1295,7 @@
 			"params": {
 				"volume": 1.0
 			},
-			"position_x": 3552.0,
+			"position_x": 3024.0,
 			"position_y": 48.0
 		},
 		"Gain_Trim": {
@@ -1303,7 +1303,7 @@
 			"params": {
 				"gain": 0.755
 			},
-			"position_x": 3120.0,
+			"position_x": 2832.0,
 			"position_y": 48.0
 		}
 	},

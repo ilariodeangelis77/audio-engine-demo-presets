@@ -36,8 +36,8 @@
 			"params": {
 				"bend_range": 2.0
 			},
-			"position_x": 96.0,
-			"position_y": 432.0
+			"position_x": 144.0,
+			"position_y": 384.0
 		},
 		"Sampler_Bell": {
 			"type": "NodeSampler",
@@ -87,7 +87,7 @@
 			"params": {
 				"volume": 0.486
 			},
-			"position_x": 1392.0,
+			"position_x": 1296.0,
 			"position_y": 432.0
 		}
 	},

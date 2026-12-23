@@ -290,13 +290,37 @@
 		"made_with": "Audio Engine (graph format 1)",
 		"license": "CC-BY-4.0"
 	},
+	"cable_pins": {
+		"pins": {
+			"pin_1": {
+				"x": 2040.0,
+				"y": 696.0
+			},
+			"pin_2": {
+				"x": 2376.0,
+				"y": 696.0
+			}
+		},
+		"routes": [
+			{
+				"from_node": "MIDIIn_Keys",
+				"from_port": 5,
+				"to_node": "ADSR_Amp",
+				"to_port": 1,
+				"pins": [
+					"pin_1",
+					"pin_2"
+				]
+			}
+		]
+	},
 	"nodes": {
 		"MIDIIn_Keys": {
 			"type": "NodeMIDIIn",
 			"params": {
 				"bend_range": 2.0
 			},
-			"position_x": 96.0,
+			"position_x": 144.0,
 			"position_y": 816.0
 		},
 		"Oscillator_HornA": {
@@ -309,7 +333,7 @@
 				"retrig": true
 			},
 			"position_x": 528.0,
-			"position_y": 48.0
+			"position_y": 96.0
 		},
 		"Oscillator_HornB": {
 			"type": "NodeOscillator",
@@ -321,7 +345,7 @@
 				"retrig": true
 			},
 			"position_x": 528.0,
-			"position_y": 432.0
+			"position_y": 480.0
 		},
 		"Oscillator_HornC": {
 			"type": "NodeOscillator",
@@ -334,7 +358,7 @@
 				"shape": 0.3
 			},
 			"position_x": 528.0,
-			"position_y": 816.0
+			"position_y": 960.0
 		},
 		"Gain_HornA": {
 			"type": "NodeGain",
@@ -342,7 +366,7 @@
 				"gain": 0.3
 			},
 			"position_x": 960.0,
-			"position_y": 48.0
+			"position_y": 96.0
 		},
 		"Gain_HornB": {
 			"type": "NodeGain",
@@ -358,7 +382,7 @@
 				"gain": 0.15
 			},
 			"position_x": 960.0,
-			"position_y": 816.0
+			"position_y": 912.0
 		},
 		"ADSR_Dip": {
 			"type": "NodeADSR",
@@ -371,7 +395,7 @@
 				"output_scale": 1.0
 			},
 			"position_x": 528.0,
-			"position_y": 1200.0
+			"position_y": 1248.0
 		},
 		"LFO_Tremble": {
 			"type": "NodeLFO",
@@ -401,7 +425,7 @@
 				"gain": 9.0,
 				"mix": 1.0
 			},
-			"position_x": 1392.0,
+			"position_x": 1200.0,
 			"position_y": 432.0
 		},
 		"Filter_Horn": {
@@ -415,7 +439,7 @@
 				"gain": 0.0,
 				"mix": 1.0
 			},
-			"position_x": 1824.0,
+			"position_x": 1632.0,
 			"position_y": 432.0
 		},
 		"LFO_Blast": {
@@ -432,7 +456,7 @@
 				"output_scale": 0.0,
 				"sync_division_beats": 1.0
 			},
-			"position_x": 1824.0,
+			"position_x": 1776.0,
 			"position_y": 1200.0
 		},
 		"Gain_Blast": {
@@ -440,7 +464,7 @@
 			"params": {
 				"gain": 1.0
 			},
-			"position_x": 2688.0,
+			"position_x": 2496.0,
 			"position_y": 432.0
 		},
 		"ADSR_Amp": {
@@ -453,7 +477,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 3120.0,
+			"position_x": 2736.0,
 			"position_y": 432.0
 		},
 		"Delay_Echo": {
@@ -463,7 +487,7 @@
 				"feedback": 0.4,
 				"mix": 0.0
 			},
-			"position_x": 3552.0,
+			"position_x": 3168.0,
 			"position_y": 432.0
 		},
 		"Gain_Trim": {
@@ -471,7 +495,7 @@
 			"params": {
 				"gain": 0.175
 			},
-			"position_x": 3984.0,
+			"position_x": 3504.0,
 			"position_y": 432.0
 		},
 		"Output_Main": {
@@ -479,7 +503,7 @@
 			"params": {
 				"volume": 1.0
 			},
-			"position_x": 4416.0,
+			"position_x": 3648.0,
 			"position_y": 432.0
 		},
 		"Filter_Offset": {
@@ -493,7 +517,7 @@
 				"gain": 0.0,
 				"mix": 1.0
 			},
-			"position_x": 2256.0,
+			"position_x": 2064.0,
 			"position_y": 432.0
 		}
 	},

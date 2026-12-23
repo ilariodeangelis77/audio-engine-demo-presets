@@ -72,7 +72,7 @@
 				"bow_speed": 0.5,
 				"bow_speed_mod_depth": 0.0
 			},
-			"position_x": 528.0,
+			"position_x": 480.0,
 			"position_y": 816.0
 		},
 		"Math_Hold": {
@@ -83,7 +83,7 @@
 				"value": 1.0
 			},
 			"position_x": 96.0,
-			"position_y": 816.0
+			"position_y": 912.0
 		},
 		"LFO_Lean": {
 			"type": "NodeLFO",
@@ -100,7 +100,7 @@
 				"sync_division_beats": 1.0
 			},
 			"position_x": 96.0,
-			"position_y": 1584.0
+			"position_y": 1296.0
 		},
 		"LFO_Drift": {
 			"type": "NodeLFO",
@@ -117,7 +117,7 @@
 				"sync_division_beats": 1.0
 			},
 			"position_x": 96.0,
-			"position_y": 1968.0
+			"position_y": 1632.0
 		},
 		"Reverb_Void": {
 			"type": "NodeReverb",
@@ -138,7 +138,7 @@
 			"params": {
 				"volume": 0.94
 			},
-			"position_x": 1392.0,
+			"position_x": 1296.0,
 			"position_y": 816.0
 		}
 	},

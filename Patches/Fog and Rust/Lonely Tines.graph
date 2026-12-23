@@ -266,7 +266,7 @@
 			"params": {
 				"bend_range": 2.0
 			},
-			"position_x": 96.0,
+			"position_x": 192.0,
 			"position_y": 816.0
 		},
 		"Resonator_Tine": {
@@ -330,7 +330,7 @@
 				"gain": 0.0,
 				"mix": 1.0
 			},
-			"position_x": 960.0,
+			"position_x": 1056.0,
 			"position_y": 816.0
 		},
 		"LFO_Tremolo": {
@@ -347,7 +347,7 @@
 				"output_scale": 1.0,
 				"sync_division_beats": 1.0
 			},
-			"position_x": 1392.0,
+			"position_x": 1440.0,
 			"position_y": 1200.0
 		},
 		"Gain_Tremolo": {
@@ -355,7 +355,7 @@
 			"params": {
 				"gain": 1.0
 			},
-			"position_x": 1392.0,
+			"position_x": 1440.0,
 			"position_y": 816.0
 		},
 		"Chorus_Tape": {
@@ -367,7 +367,7 @@
 				"mix": 0.35,
 				"feedback": 0.0
 			},
-			"position_x": 1824.0,
+			"position_x": 1632.0,
 			"position_y": 816.0
 		},
 		"Reverb_Room": {
@@ -381,7 +381,7 @@
 				"motion": 0.2,
 				"mix": 0.2
 			},
-			"position_x": 2256.0,
+			"position_x": 2016.0,
 			"position_y": 816.0
 		},
 		"Gain_Trim": {
@@ -389,7 +389,7 @@
 			"params": {
 				"gain": 0.486
 			},
-			"position_x": 2688.0,
+			"position_x": 2352.0,
 			"position_y": 816.0
 		},
 		"Output_Main": {
@@ -397,7 +397,7 @@
 			"params": {
 				"volume": 1.0
 			},
-			"position_x": 3120.0,
+			"position_x": 2544.0,
 			"position_y": 816.0
 		},
 		"Math_KeyHeight": {
@@ -407,7 +407,7 @@
 				"scale": 0.01,
 				"value": 10.0
 			},
-			"position_x": 528.0,
+			"position_x": 576.0,
 			"position_y": 1584.0
 		}
 	},

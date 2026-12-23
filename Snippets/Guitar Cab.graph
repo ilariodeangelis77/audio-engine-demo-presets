@@ -82,7 +82,7 @@
 									}
 								]
 							},
-							"position_x": 96.0,
+							"position_x": 288.0,
 							"position_y": 48.0
 						},
 						"Filter_Low": {
@@ -96,7 +96,7 @@
 								"gain": 0.0,
 								"mix": 1.0
 							},
-							"position_x": 528.0,
+							"position_x": 576.0,
 							"position_y": 48.0
 						},
 						"Filter_Bite": {
@@ -124,7 +124,7 @@
 								"gain": 0.0,
 								"mix": 1.0
 							},
-							"position_x": 1392.0,
+							"position_x": 1344.0,
 							"position_y": 48.0
 						},
 						"MacroOutput": {
@@ -143,7 +143,7 @@
 									}
 								]
 							},
-							"position_x": 1824.0,
+							"position_x": 1728.0,
 							"position_y": 48.0
 						}
 					},

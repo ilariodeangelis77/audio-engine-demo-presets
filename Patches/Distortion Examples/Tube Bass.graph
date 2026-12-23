@@ -29,7 +29,7 @@
 			"params": {
 				"bend_range": 2.0
 			},
-			"position_x": 96.0,
+			"position_x": 144.0,
 			"position_y": 1008.0
 		},
 		"Oscillator_Saw": {
@@ -42,7 +42,7 @@
 				"retrig": true
 			},
 			"position_x": 528.0,
-			"position_y": 432.0
+			"position_y": 480.0
 		},
 		"Oscillator_Sub": {
 			"type": "NodeOscillator",
@@ -75,7 +75,7 @@
 				"gain": 0.0,
 				"mix": 1.0
 			},
-			"position_x": 1392.0,
+			"position_x": 1152.0,
 			"position_y": 816.0
 		},
 		"Distortion_Tube": {
@@ -97,7 +97,7 @@
 				"output": 0.0,
 				"output_mod_depth": 0.0
 			},
-			"position_x": 1824.0,
+			"position_x": 1536.0,
 			"position_y": 816.0
 		},
 		"ADSR_Amp": {
@@ -110,7 +110,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 2256.0,
+			"position_x": 1968.0,
 			"position_y": 1104.0
 		},
 		"Output_Main": {
@@ -118,7 +118,7 @@
 			"params": {
 				"volume": 0.21
 			},
-			"position_x": 2688.0,
+			"position_x": 2400.0,
 			"position_y": 1104.0
 		}
 	},

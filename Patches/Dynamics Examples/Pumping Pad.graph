@@ -35,7 +35,7 @@
 				"gate": 0.5,
 				"run": 0
 			},
-			"position_x": 96.0,
+			"position_x": 288.0,
 			"position_y": 432.0
 		},
 		"Steps_Roots": {
@@ -81,7 +81,7 @@
 					1.0
 				]
 			},
-			"position_x": 528.0,
+			"position_x": 672.0,
 			"position_y": 432.0
 		},
 		"Quantize_Roots": {
@@ -94,7 +94,7 @@
 				"root": 9,
 				"scale": 0
 			},
-			"position_x": 960.0,
+			"position_x": 1056.0,
 			"position_y": 432.0
 		},
 		"Oscillator_Root": {
@@ -106,8 +106,8 @@
 				"frequency": 110.0,
 				"retrig": false
 			},
-			"position_x": 1392.0,
-			"position_y": 48.0
+			"position_x": 1440.0,
+			"position_y": 96.0
 		},
 		"Oscillator_Fifth": {
 			"type": "NodeOscillator",
@@ -118,7 +118,7 @@
 				"frequency": 110.0,
 				"retrig": false
 			},
-			"position_x": 1392.0,
+			"position_x": 1440.0,
 			"position_y": 432.0
 		},
 		"Oscillator_Ninth": {
@@ -130,7 +130,7 @@
 				"frequency": 110.0,
 				"retrig": false
 			},
-			"position_x": 1392.0,
+			"position_x": 1440.0,
 			"position_y": 816.0
 		},
 		"Filter_Pad": {
@@ -144,7 +144,7 @@
 				"gain": 0.0,
 				"mix": 1.0
 			},
-			"position_x": 1824.0,
+			"position_x": 1872.0,
 			"position_y": 432.0
 		},
 		"LFO_Open": {
@@ -161,7 +161,7 @@
 				"output_scale": 1.0,
 				"sync_division_beats": 1.0
 			},
-			"position_x": 1824.0,
+			"position_x": 1872.0,
 			"position_y": 816.0
 		},
 		"Gain_Pad": {
@@ -216,7 +216,7 @@
 				"detection": 0,
 				"link": 1
 			},
-			"position_x": 3552.0,
+			"position_x": 3504.0,
 			"position_y": 432.0
 		},
 		"Clock_Beat": {

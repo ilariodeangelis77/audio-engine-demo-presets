@@ -175,7 +175,7 @@
 							"params": {
 								"ports": []
 							},
-							"position_x": 96.0,
+							"position_x": 288.0,
 							"position_y": 432.0
 						},
 						"AudioIn_Guitar": {
@@ -184,7 +184,7 @@
 								"channels": 1,
 								"level": 0.0
 							},
-							"position_x": 528.0,
+							"position_x": 576.0,
 							"position_y": 432.0
 						},
 						"Filter_NoHum": {
@@ -225,7 +225,7 @@
 								"release": 120.0
 							},
 							"position_x": 1824.0,
-							"position_y": 48.0
+							"position_y": 144.0
 						},
 						"MacroOutput": {
 							"type": "NodeGraphMacroOutput",
@@ -244,7 +244,7 @@
 								]
 							},
 							"position_x": 2256.0,
-							"position_y": 48.0
+							"position_y": 144.0
 						}
 					},
 					"bypass_state": {},
@@ -291,7 +291,7 @@
 					}
 				}
 			},
-			"position_x": 96.0,
+			"position_x": 480.0,
 			"position_y": 432.0
 		},
 		"Follower_Swell": {
@@ -302,7 +302,7 @@
 				"input_gain": 10.0,
 				"output_scale": 1.0
 			},
-			"position_x": 528.0,
+			"position_x": 816.0,
 			"position_y": 432.0
 		},
 		"Gain_Swell": {
@@ -310,7 +310,7 @@
 			"params": {
 				"gain": 0.0
 			},
-			"position_x": 960.0,
+			"position_x": 1200.0,
 			"position_y": 48.0
 		},
 		"Delay_Echo": {
@@ -334,7 +334,7 @@
 				"motion": 0.2,
 				"mix": 0.3
 			},
-			"position_x": 1824.0,
+			"position_x": 1680.0,
 			"position_y": 48.0
 		},
 		"Output_Main": {
@@ -342,7 +342,7 @@
 			"params": {
 				"volume": 1.0
 			},
-			"position_x": 2688.0,
+			"position_x": 2208.0,
 			"position_y": 48.0
 		},
 		"Gain_Trim": {
@@ -350,7 +350,7 @@
 			"params": {
 				"gain": 0.411
 			},
-			"position_x": 2256.0,
+			"position_x": 2016.0,
 			"position_y": 48.0
 		}
 	},

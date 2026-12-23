@@ -23,6 +23,30 @@
 		"made_with": "Audio Engine (graph format 1)",
 		"license": "CC-BY-4.0"
 	},
+	"cable_pins": {
+		"pins": {
+			"pin_1": {
+				"x": 504.0,
+				"y": 1104.0
+			},
+			"pin_2": {
+				"x": 1560.0,
+				"y": 1080.0
+			}
+		},
+		"routes": [
+			{
+				"from_node": "MIDIIn_Keys",
+				"from_port": 5,
+				"to_node": "ADSR_Amp",
+				"to_port": 1,
+				"pins": [
+					"pin_1",
+					"pin_2"
+				]
+			}
+		]
+	},
 	"nodes": {
 		"MIDIIn_Keys": {
 			"type": "NodeMIDIIn",
@@ -42,7 +66,7 @@
 				"retrig": true
 			},
 			"position_x": 528.0,
-			"position_y": 48.0
+			"position_y": 96.0
 		},
 		"Gain_Cluster1": {
 			"type": "NodeGain",
@@ -50,7 +74,7 @@
 				"gain": 0.15
 			},
 			"position_x": 960.0,
-			"position_y": 48.0
+			"position_y": 96.0
 		},
 		"Oscillator_Cluster2": {
 			"type": "NodeOscillator",
@@ -62,7 +86,7 @@
 				"retrig": true
 			},
 			"position_x": 528.0,
-			"position_y": 432.0
+			"position_y": 480.0
 		},
 		"Gain_Cluster2": {
 			"type": "NodeGain",
@@ -82,7 +106,7 @@
 				"retrig": true
 			},
 			"position_x": 528.0,
-			"position_y": 816.0
+			"position_y": 864.0
 		},
 		"Gain_Cluster3": {
 			"type": "NodeGain",
@@ -102,7 +126,7 @@
 				"retrig": true
 			},
 			"position_x": 528.0,
-			"position_y": 1200.0
+			"position_y": 1248.0
 		},
 		"Gain_Cluster4": {
 			"type": "NodeGain",
@@ -122,7 +146,7 @@
 				"retrig": true
 			},
 			"position_x": 528.0,
-			"position_y": 1584.0
+			"position_y": 1632.0
 		},
 		"Gain_Cluster5": {
 			"type": "NodeGain",
@@ -143,7 +167,7 @@
 				"gain": 0.0,
 				"mix": 1.0
 			},
-			"position_x": 1392.0,
+			"position_x": 1248.0,
 			"position_y": 816.0
 		},
 		"ADSR_Amp": {
@@ -156,7 +180,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 1824.0,
+			"position_x": 1680.0,
 			"position_y": 816.0
 		},
 		"Noise_Crackle": {
@@ -164,8 +188,8 @@
 			"params": {
 				"color": 0.6
 			},
-			"position_x": 1392.0,
-			"position_y": 1968.0
+			"position_x": 1344.0,
+			"position_y": 1920.0
 		},
 		"Filter_Crackle": {
 			"type": "NodeFilter",
@@ -178,16 +202,16 @@
 				"gain": 0.0,
 				"mix": 1.0
 			},
-			"position_x": 1824.0,
-			"position_y": 1968.0
+			"position_x": 1680.0,
+			"position_y": 1920.0
 		},
 		"Gain_Crackle": {
 			"type": "NodeGain",
 			"params": {
 				"gain": 0.0
 			},
-			"position_x": 2256.0,
-			"position_y": 1968.0
+			"position_x": 2112.0,
+			"position_y": 1920.0
 		},
 		"Random_Pops": {
 			"type": "NodeRandom",
@@ -202,8 +226,8 @@
 				"seed_mode": 0,
 				"output_scale": 1.0
 			},
-			"position_x": 1824.0,
-			"position_y": 2736.0
+			"position_x": 1680.0,
+			"position_y": 2256.0
 		},
 		"Reverb_Ambience": {
 			"type": "NodeReverb",
@@ -216,7 +240,7 @@
 				"motion": 0.2,
 				"mix": 0.35
 			},
-			"position_x": 3120.0,
+			"position_x": 2784.0,
 			"position_y": 816.0
 		},
 		"Output_Main": {
@@ -224,7 +248,7 @@
 			"params": {
 				"volume": 0.303
 			},
-			"position_x": 3552.0,
+			"position_x": 3120.0,
 			"position_y": 816.0
 		},
 		"ADSR_Crackle": {
@@ -237,8 +261,8 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 2688.0,
-			"position_y": 1968.0
+			"position_x": 2352.0,
+			"position_y": 1920.0
 		}
 	},
 	"connections": [

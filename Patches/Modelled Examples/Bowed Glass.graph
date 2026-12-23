@@ -29,7 +29,7 @@
 			"params": {
 				"bend_range": 2.0
 			},
-			"position_x": 96.0,
+			"position_x": 144.0,
 			"position_y": 816.0
 		},
 		"Resonator_Glass": {
@@ -97,7 +97,7 @@
 				"sync_division_beats": 1.0
 			},
 			"position_x": 528.0,
-			"position_y": 1584.0
+			"position_y": 1296.0
 		},
 		"Reverb_Void": {
 			"type": "NodeReverb",
@@ -110,7 +110,7 @@
 				"motion": 0.2,
 				"mix": 0.35
 			},
-			"position_x": 960.0,
+			"position_x": 1008.0,
 			"position_y": 816.0
 		},
 		"Output_Main": {
@@ -118,7 +118,7 @@
 			"params": {
 				"volume": 0.867
 			},
-			"position_x": 1392.0,
+			"position_x": 1344.0,
 			"position_y": 816.0
 		}
 	},

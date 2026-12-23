@@ -30,7 +30,7 @@
 			"params": {
 				"bend_range": 2.0
 			},
-			"position_x": 96.0,
+			"position_x": 144.0,
 			"position_y": 816.0
 		},
 		"Resonator_Tine": {
@@ -92,7 +92,7 @@
 				"mix": 0.3,
 				"feedback": 0.0
 			},
-			"position_x": 960.0,
+			"position_x": 1008.0,
 			"position_y": 816.0
 		},
 		"Reverb_Room": {
@@ -114,7 +114,7 @@
 			"params": {
 				"volume": 0.744
 			},
-			"position_x": 1824.0,
+			"position_x": 1728.0,
 			"position_y": 816.0
 		}
 	},

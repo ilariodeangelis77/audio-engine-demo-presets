@@ -303,14 +303,38 @@
 		"made_with": "Audio Engine (graph format 1)",
 		"license": "CC-BY-4.0"
 	},
+	"cable_pins": {
+		"pins": {
+			"pin_1": {
+				"x": 1368.0,
+				"y": 696.0
+			},
+			"pin_2": {
+				"x": 1704.0,
+				"y": 696.0
+			}
+		},
+		"routes": [
+			{
+				"from_node": "MIDIIn_Keys",
+				"from_port": 5,
+				"to_node": "ADSR_Amp",
+				"to_port": 1,
+				"pins": [
+					"pin_1",
+					"pin_2"
+				]
+			}
+		]
+	},
 	"nodes": {
 		"MIDIIn_Keys": {
 			"type": "NodeMIDIIn",
 			"params": {
 				"bend_range": 2.0
 			},
-			"position_x": 96.0,
-			"position_y": 816.0
+			"position_x": 336.0,
+			"position_y": 672.0
 		},
 		"Oscillator_Voice": {
 			"type": "NodeOscillator",
@@ -321,7 +345,7 @@
 				"frequency": 440.0,
 				"retrig": true
 			},
-			"position_x": 528.0,
+			"position_x": 720.0,
 			"position_y": 432.0
 		},
 		"Oscillator_Edge": {
@@ -334,7 +358,7 @@
 				"retrig": true,
 				"shape": 0.4
 			},
-			"position_x": 528.0,
+			"position_x": 720.0,
 			"position_y": 816.0
 		},
 		"Gain_Voice": {
@@ -342,7 +366,7 @@
 			"params": {
 				"gain": 0.5
 			},
-			"position_x": 960.0,
+			"position_x": 1152.0,
 			"position_y": 432.0
 		},
 		"Gain_Edge": {
@@ -350,7 +374,7 @@
 			"params": {
 				"gain": 0.12
 			},
-			"position_x": 960.0,
+			"position_x": 1152.0,
 			"position_y": 816.0
 		},
 		"Filter_Mouth": {
@@ -416,7 +440,7 @@
 				"window": 1.0,
 				"mix": 1.0
 			},
-			"position_x": 2688.0,
+			"position_x": 2592.0,
 			"position_y": 432.0
 		},
 		"LFO_Hand": {
@@ -433,7 +457,7 @@
 				"output_scale": 1.0,
 				"sync_division_beats": 1.0
 			},
-			"position_x": 2688.0,
+			"position_x": 2592.0,
 			"position_y": 1200.0
 		},
 		"LFO_Fader": {
@@ -450,7 +474,7 @@
 				"output_scale": 0.0,
 				"sync_division_beats": 1.0
 			},
-			"position_x": 3552.0,
+			"position_x": 3312.0,
 			"position_y": 1200.0
 		},
 		"Gain_Fader": {
@@ -458,7 +482,7 @@
 			"params": {
 				"gain": 1.0
 			},
-			"position_x": 3552.0,
+			"position_x": 3312.0,
 			"position_y": 432.0
 		},
 		"Gain_Trim": {
@@ -466,7 +490,7 @@
 			"params": {
 				"gain": 0.399
 			},
-			"position_x": 3984.0,
+			"position_x": 3504.0,
 			"position_y": 432.0
 		},
 		"Reverb_Room": {
@@ -480,7 +504,7 @@
 				"motion": 0.2,
 				"mix": 0.1
 			},
-			"position_x": 4416.0,
+			"position_x": 3696.0,
 			"position_y": 432.0
 		},
 		"Output_Main": {
@@ -488,7 +512,7 @@
 			"params": {
 				"volume": 1.0
 			},
-			"position_x": 4848.0,
+			"position_x": 4032.0,
 			"position_y": 432.0
 		},
 		"Math_KeyHeight": {
@@ -498,7 +522,7 @@
 				"scale": 0.01,
 				"value": 10.0
 			},
-			"position_x": 528.0,
+			"position_x": 720.0,
 			"position_y": 1296.0
 		},
 		"Filter_Offset": {
@@ -512,7 +536,7 @@
 				"gain": 0.0,
 				"mix": 1.0
 			},
-			"position_x": 3120.0,
+			"position_x": 2928.0,
 			"position_y": 432.0
 		}
 	},

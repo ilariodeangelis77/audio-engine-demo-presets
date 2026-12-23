@@ -4968,7 +4968,7 @@
 				"run": 0
 			},
 			"position_x": 96.0,
-			"position_y": 48.0
+			"position_y": 96.0
 		},
 		"Counter_Bar": {
 			"type": "NodeCounter",
@@ -4977,7 +4977,7 @@
 				"direction": 0
 			},
 			"position_x": 528.0,
-			"position_y": 48.0
+			"position_y": 96.0
 		},
 		"Counter_Section": {
 			"type": "NodeCounter",
@@ -4986,7 +4986,7 @@
 				"direction": 0
 			},
 			"position_x": 960.0,
-			"position_y": 48.0
+			"position_y": 96.0
 		},
 		"Latch_Section": {
 			"type": "NodeLatch",
@@ -4994,7 +4994,7 @@
 				"mode": 0
 			},
 			"position_x": 1392.0,
-			"position_y": 48.0
+			"position_y": 96.0
 		},
 		"Logic_Breath": {
 			"type": "NodeLogic",
@@ -5002,7 +5002,7 @@
 				"operator": 3
 			},
 			"position_x": 1824.0,
-			"position_y": 48.0
+			"position_y": 96.0
 		},
 		"Key_Main": {
 			"type": "NodeKey",
@@ -5214,7 +5214,7 @@
 				"mix_mod_depth": 0.0,
 				"stereo": 1
 			},
-			"position_x": 3552.0,
+			"position_x": 3600.0,
 			"position_y": 1008.0
 		},
 		"Euclid_Bell": {
@@ -5509,7 +5509,7 @@
 				"bow_speed": 0.5,
 				"bow_speed_mod_depth": 0.0
 			},
-			"position_x": 3552.0,
+			"position_x": 3600.0,
 			"position_y": 2160.0
 		},
 		"Math_String": {
@@ -5628,7 +5628,7 @@
 				"gate": 0.5,
 				"run": 0
 			},
-			"position_x": 96.0,
+			"position_x": 1008.0,
 			"position_y": 3312.0
 		},
 		"Logic_Tremolo": {
@@ -5780,7 +5780,7 @@
 			"params": {
 				"color": 0.3
 			},
-			"position_x": 96.0,
+			"position_x": 672.0,
 			"position_y": 4464.0
 		},
 		"Euclid_Pluck": {
@@ -5829,7 +5829,7 @@
 			"params": {
 				"gain": 0.4
 			},
-			"position_x": 3552.0,
+			"position_x": 3600.0,
 			"position_y": 4464.0
 		},
 		"Euclid_Heart": {
@@ -5889,8 +5889,8 @@
 				"bow_speed": 0.5,
 				"bow_speed_mod_depth": 0.0
 			},
-			"position_x": 3120.0,
-			"position_y": 5040.0
+			"position_x": 960.0,
+			"position_y": 4992.0
 		},
 		"Euclid_Tom": {
 			"type": "NodeEuclid",
@@ -5959,8 +5959,8 @@
 				"bow_speed": 0.5,
 				"bow_speed_mod_depth": 0.0
 			},
-			"position_x": 3120.0,
-			"position_y": 5616.0
+			"position_x": 1392.0,
+			"position_y": 5568.0
 		},
 		"Math_Hold": {
 			"type": "NodeMath",
@@ -5969,8 +5969,8 @@
 				"scale": 1.0,
 				"value": 1.0
 			},
-			"position_x": 96.0,
-			"position_y": 6192.0
+			"position_x": 2688.0,
+			"position_y": 6144.0
 		},
 		"LFO_Lean": {
 			"type": "NodeLFO",
@@ -5987,7 +5987,7 @@
 				"sync_division_beats": 1.0
 			},
 			"position_x": 528.0,
-			"position_y": 6768.0
+			"position_y": 6672.0
 		},
 		"LFO_Drift": {
 			"type": "NodeLFO",
@@ -6004,7 +6004,7 @@
 				"sync_division_beats": 1.0
 			},
 			"position_x": 528.0,
-			"position_y": 7344.0
+			"position_y": 7152.0
 		},
 		"Resonator_Bowed": {
 			"type": "NodeResonator",
@@ -6054,7 +6054,7 @@
 				"bow_speed_mod_depth": 0.0
 			},
 			"position_x": 3120.0,
-			"position_y": 6192.0
+			"position_y": 6048.0
 		},
 		"Resonator_Glass": {
 			"type": "NodeResonator",
@@ -6103,8 +6103,8 @@
 				"bow_speed": 0.4,
 				"bow_speed_mod_depth": 0.0
 			},
-			"position_x": 3552.0,
-			"position_y": 6192.0
+			"position_x": 3600.0,
+			"position_y": 6144.0
 		},
 		"Resonator_Rain": {
 			"type": "NodeResonator",
@@ -6154,7 +6154,7 @@
 				"bow_speed_mod_depth": 0.0
 			},
 			"position_x": 3120.0,
-			"position_y": 6768.0
+			"position_y": 6672.0
 		},
 		"Delay_Echo": {
 			"type": "NodeDelay",
@@ -6163,7 +6163,7 @@
 				"feedback": 0.3,
 				"mix": 0.15
 			},
-			"position_x": 3984.0,
+			"position_x": 4032.0,
 			"position_y": 2160.0
 		},
 		"Reverb_Garden": {
@@ -6185,7 +6185,7 @@
 			"params": {
 				"volume": 0.3
 			},
-			"position_x": 5280.0,
+			"position_x": 5136.0,
 			"position_y": 3888.0
 		},
 		"Filter_Offset": {
@@ -6199,7 +6199,7 @@
 				"gain": 0.0,
 				"mix": 1.0
 			},
-			"position_x": 4848.0,
+			"position_x": 4752.0,
 			"position_y": 3888.0
 		}
 	},

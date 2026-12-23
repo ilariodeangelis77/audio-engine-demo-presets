@@ -196,7 +196,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 2688.0,
+			"position_x": 2640.0,
 			"position_y": 816.0
 		},
 		"Delay_Echo": {
@@ -220,7 +220,7 @@
 				"motion": 0.2,
 				"mix": 0.1
 			},
-			"position_x": 3552.0,
+			"position_x": 3408.0,
 			"position_y": 816.0
 		},
 		"Output_Main": {
@@ -228,7 +228,7 @@
 			"params": {
 				"volume": 0.22
 			},
-			"position_x": 3984.0,
+			"position_x": 3744.0,
 			"position_y": 816.0
 		},
 		"Filter_Offset": {

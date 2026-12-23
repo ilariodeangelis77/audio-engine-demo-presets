@@ -42,7 +42,7 @@
 				"frequency": 440.0,
 				"retrig": true
 			},
-			"position_x": 528.0,
+			"position_x": 480.0,
 			"position_y": 432.0
 		},
 		"Oscillator_Bell": {
@@ -55,14 +55,14 @@
 				"retrig": true
 			},
 			"position_x": 528.0,
-			"position_y": 48.0
+			"position_y": 96.0
 		},
 		"Gain_Tine": {
 			"type": "NodeGain",
 			"params": {
 				"gain": 0.45
 			},
-			"position_x": 960.0,
+			"position_x": 912.0,
 			"position_y": 432.0
 		},
 		"ADSR_Tine": {
@@ -75,7 +75,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 1392.0,
+			"position_x": 1152.0,
 			"position_y": 432.0
 		},
 		"ADSR_KeyDown": {
@@ -88,7 +88,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 528.0,
+			"position_x": 480.0,
 			"position_y": 1104.0
 		},
 		"SampleHold_Velocity": {
@@ -98,7 +98,7 @@
 				"polarity": 0,
 				"seed": 1
 			},
-			"position_x": 960.0,
+			"position_x": 912.0,
 			"position_y": 1104.0
 		},
 		"Distortion_Drive": {
@@ -120,7 +120,7 @@
 				"output": 0.0,
 				"output_mod_depth": 0.0
 			},
-			"position_x": 1824.0,
+			"position_x": 1584.0,
 			"position_y": 432.0
 		},
 		"Chorus_Width": {
@@ -132,7 +132,7 @@
 				"mix": 0.3,
 				"feedback": 0.0
 			},
-			"position_x": 2256.0,
+			"position_x": 2016.0,
 			"position_y": 432.0
 		},
 		"Reverb_Room": {
@@ -146,7 +146,7 @@
 				"motion": 0.2,
 				"mix": 0.14
 			},
-			"position_x": 2688.0,
+			"position_x": 2400.0,
 			"position_y": 432.0
 		},
 		"Output_Main": {
@@ -154,7 +154,7 @@
 			"params": {
 				"volume": 0.153
 			},
-			"position_x": 3120.0,
+			"position_x": 2736.0,
 			"position_y": 432.0
 		}
 	},

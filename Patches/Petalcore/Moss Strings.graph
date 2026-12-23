@@ -266,13 +266,37 @@
 		"made_with": "Audio Engine (graph format 1)",
 		"license": "CC-BY-4.0"
 	},
+	"cable_pins": {
+		"pins": {
+			"pin_1": {
+				"x": 504.0,
+				"y": 792.0
+			},
+			"pin_2": {
+				"x": 984.0,
+				"y": 792.0
+			}
+		},
+		"routes": [
+			{
+				"from_node": "MIDIIn_Keys",
+				"from_port": 5,
+				"to_node": "ADSR_Swell",
+				"to_port": 1,
+				"pins": [
+					"pin_1",
+					"pin_2"
+				]
+			}
+		]
+	},
 	"nodes": {
 		"MIDIIn_Keys": {
 			"type": "NodeMIDIIn",
 			"params": {
 				"bend_range": 2.0
 			},
-			"position_x": 96.0,
+			"position_x": 192.0,
 			"position_y": 816.0
 		},
 		"Resonator_Section": {
@@ -340,7 +364,7 @@
 				"sync_division_beats": 1.0
 			},
 			"position_x": 528.0,
-			"position_y": 1584.0
+			"position_y": 1296.0
 		},
 		"ADSR_Swell": {
 			"type": "NodeADSR",
@@ -352,7 +376,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 960.0,
+			"position_x": 1056.0,
 			"position_y": 816.0
 		},
 		"Filter_Soft": {
@@ -366,7 +390,7 @@
 				"gain": 0.0,
 				"mix": 1.0
 			},
-			"position_x": 1392.0,
+			"position_x": 1536.0,
 			"position_y": 816.0
 		},
 		"UniversalBuffer_Fray": {
@@ -380,7 +404,7 @@
 				"position": 0.4,
 				"mix": 0.0
 			},
-			"position_x": 1824.0,
+			"position_x": 1920.0,
 			"position_y": 816.0
 		},
 		"Reverb_Hall": {
@@ -402,7 +426,7 @@
 			"params": {
 				"gain": 0.375
 			},
-			"position_x": 2688.0,
+			"position_x": 2592.0,
 			"position_y": 816.0
 		},
 		"Output_Main": {
@@ -410,7 +434,7 @@
 			"params": {
 				"volume": 1.0
 			},
-			"position_x": 3120.0,
+			"position_x": 2784.0,
 			"position_y": 816.0
 		}
 	},

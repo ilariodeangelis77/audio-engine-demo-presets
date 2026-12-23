@@ -235,7 +235,7 @@
 			"params": {
 				"bend_range": 2.0
 			},
-			"position_x": 96.0,
+			"position_x": 192.0,
 			"position_y": 816.0
 		},
 		"Resonator_Chain": {
@@ -302,7 +302,7 @@
 				"output_scale": 1.0
 			},
 			"position_x": 528.0,
-			"position_y": 1584.0
+			"position_y": 1296.0
 		},
 		"Reverb_Spring": {
 			"type": "NodeReverb",
@@ -315,7 +315,7 @@
 				"motion": 0.2,
 				"mix": 0.25
 			},
-			"position_x": 960.0,
+			"position_x": 1056.0,
 			"position_y": 816.0
 		},
 		"Reverb_Void": {
@@ -337,7 +337,7 @@
 			"params": {
 				"gain": 0.196
 			},
-			"position_x": 1824.0,
+			"position_x": 1728.0,
 			"position_y": 816.0
 		},
 		"Output_Main": {
@@ -345,7 +345,7 @@
 			"params": {
 				"volume": 1.0
 			},
-			"position_x": 2256.0,
+			"position_x": 1920.0,
 			"position_y": 816.0
 		}
 	},

@@ -23,6 +23,30 @@
 		"made_with": "Audio Engine (graph format 1)",
 		"license": "CC-BY-4.0"
 	},
+	"cable_pins": {
+		"pins": {
+			"pin_1": {
+				"x": 456.0,
+				"y": 1056.0
+			},
+			"pin_2": {
+				"x": 876.0,
+				"y": 1056.0
+			}
+		},
+		"routes": [
+			{
+				"from_node": "MIDIIn_Keys",
+				"from_port": 5,
+				"to_node": "ADSR_Amp",
+				"to_port": 1,
+				"pins": [
+					"pin_1",
+					"pin_2"
+				]
+			}
+		]
+	},
 	"nodes": {
 		"MIDIIn_Keys": {
 			"type": "NodeMIDIIn",
@@ -41,8 +65,8 @@
 				"frequency": 440.0,
 				"retrig": true
 			},
-			"position_x": 528.0,
-			"position_y": 48.0
+			"position_x": 480.0,
+			"position_y": 192.0
 		},
 		"ADSR_Strike": {
 			"type": "NodeADSR",
@@ -54,8 +78,8 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 960.0,
-			"position_y": 48.0
+			"position_x": 912.0,
+			"position_y": 192.0
 		},
 		"Oscillator_Carrier": {
 			"type": "NodeOscillator",
@@ -66,7 +90,7 @@
 				"frequency": 440.0,
 				"retrig": true
 			},
-			"position_x": 528.0,
+			"position_x": 480.0,
 			"position_y": 816.0
 		},
 		"Oscillator_Ring": {
@@ -86,7 +110,7 @@
 			"params": {
 				"gain": 0.5
 			},
-			"position_x": 960.0,
+			"position_x": 912.0,
 			"position_y": 816.0
 		},
 		"ADSR_Amp": {
@@ -99,7 +123,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 1392.0,
+			"position_x": 1152.0,
 			"position_y": 816.0
 		},
 		"Delay_Echo": {
@@ -109,7 +133,7 @@
 				"feedback": 0.25,
 				"mix": 0.15
 			},
-			"position_x": 2256.0,
+			"position_x": 1968.0,
 			"position_y": 816.0
 		},
 		"Reverb_Hall": {
@@ -123,7 +147,7 @@
 				"motion": 0.2,
 				"mix": 0.35
 			},
-			"position_x": 2688.0,
+			"position_x": 2256.0,
 			"position_y": 816.0
 		},
 		"Output_Main": {
@@ -131,7 +155,7 @@
 			"params": {
 				"volume": 0.303
 			},
-			"position_x": 3120.0,
+			"position_x": 2592.0,
 			"position_y": 816.0
 		},
 		"Filter_Offset": {
@@ -145,7 +169,7 @@
 				"gain": 0.0,
 				"mix": 1.0
 			},
-			"position_x": 1824.0,
+			"position_x": 1584.0,
 			"position_y": 816.0
 		}
 	},

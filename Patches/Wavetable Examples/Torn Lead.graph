@@ -233,7 +233,7 @@
 			"params": {
 				"bend_range": 2.0
 			},
-			"position_x": 96.0,
+			"position_x": 144.0,
 			"position_y": 288.0
 		},
 		"Wavetable_Sync": {
@@ -305,7 +305,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 1488.0,
+			"position_x": 1440.0,
 			"position_y": 384.0
 		},
 		"Delay_Echo": {
@@ -315,7 +315,7 @@
 				"feedback": 0.32,
 				"mix": 0.2
 			},
-			"position_x": 2352.0,
+			"position_x": 2304.0,
 			"position_y": 384.0
 		},
 		"Reverb_Room": {
@@ -329,7 +329,7 @@
 				"motion": 0.2,
 				"mix": 0.14
 			},
-			"position_x": 2784.0,
+			"position_x": 2592.0,
 			"position_y": 384.0
 		},
 		"Output_Main": {
@@ -337,7 +337,7 @@
 			"params": {
 				"volume": 1.0
 			},
-			"position_x": 3648.0,
+			"position_x": 3120.0,
 			"position_y": 384.0
 		},
 		"Filter_Offset": {
@@ -359,7 +359,7 @@
 			"params": {
 				"gain": 0.407
 			},
-			"position_x": 3216.0,
+			"position_x": 2928.0,
 			"position_y": 384.0
 		}
 	},

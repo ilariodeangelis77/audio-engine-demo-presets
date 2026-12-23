@@ -34,7 +34,7 @@
 				"gate": 0.5,
 				"run": 0
 			},
-			"position_x": 96.0,
+			"position_x": 192.0,
 			"position_y": 1104.0
 		},
 		"Euclid_Kick": {
@@ -44,7 +44,7 @@
 				"steps": 16,
 				"rotate": 0
 			},
-			"position_x": 528.0,
+			"position_x": 624.0,
 			"position_y": 384.0
 		},
 		"GateLength_Kick": {
@@ -53,7 +53,7 @@
 				"length_ms": 30.0,
 				"retrigger": 0
 			},
-			"position_x": 960.0,
+			"position_x": 1008.0,
 			"position_y": 384.0
 		},
 		"Oscillator_Kick": {
@@ -109,7 +109,7 @@
 				"steps": 16,
 				"rotate": 4
 			},
-			"position_x": 528.0,
+			"position_x": 624.0,
 			"position_y": 1104.0
 		},
 		"GateLength_Snare": {
@@ -118,7 +118,7 @@
 				"length_ms": 30.0,
 				"retrigger": 0
 			},
-			"position_x": 960.0,
+			"position_x": 1008.0,
 			"position_y": 1104.0
 		},
 		"Noise_Snare": {
@@ -163,7 +163,7 @@
 				"steps": 16,
 				"rotate": 0
 			},
-			"position_x": 528.0,
+			"position_x": 624.0,
 			"position_y": 1680.0
 		},
 		"GateLength_Hat": {
@@ -172,7 +172,7 @@
 				"length_ms": 12.0,
 				"retrigger": 0
 			},
-			"position_x": 960.0,
+			"position_x": 1008.0,
 			"position_y": 1680.0
 		},
 		"Noise_Hat": {
@@ -180,7 +180,7 @@
 			"params": {
 				"color": 0.6
 			},
-			"position_x": 1392.0,
+			"position_x": 1536.0,
 			"position_y": 1392.0
 		},
 		"Filter_Hat": {
@@ -229,7 +229,7 @@
 				"motion": 0.2,
 				"mix": 0.14
 			},
-			"position_x": 3120.0,
+			"position_x": 2880.0,
 			"position_y": 816.0
 		},
 		"Compressor_Squash": {
@@ -250,7 +250,7 @@
 				"detection": 0,
 				"link": 1
 			},
-			"position_x": 3552.0,
+			"position_x": 3216.0,
 			"position_y": 816.0
 		},
 		"Limiter_Wall": {
@@ -263,7 +263,7 @@
 				"release": 60.0,
 				"lookahead": 5
 			},
-			"position_x": 3984.0,
+			"position_x": 3648.0,
 			"position_y": 816.0
 		},
 		"Output_Main": {
@@ -271,7 +271,7 @@
 			"params": {
 				"volume": 0.63
 			},
-			"position_x": 4416.0,
+			"position_x": 4080.0,
 			"position_y": 816.0
 		}
 	},

@@ -275,13 +275,37 @@
 		"made_with": "Audio Engine (graph format 1)",
 		"license": "CC-BY-4.0"
 	},
+	"cable_pins": {
+		"pins": {
+			"pin_1": {
+				"x": 504.0,
+				"y": 792.0
+			},
+			"pin_2": {
+				"x": 984.0,
+				"y": 792.0
+			}
+		},
+		"routes": [
+			{
+				"from_node": "MIDIIn_Keys",
+				"from_port": 5,
+				"to_node": "ADSR_TinesEase",
+				"to_port": 1,
+				"pins": [
+					"pin_1",
+					"pin_2"
+				]
+			}
+		]
+	},
 	"nodes": {
 		"MIDIIn_Keys": {
 			"type": "NodeMIDIIn",
 			"params": {
 				"bend_range": 2.0
 			},
-			"position_x": 96.0,
+			"position_x": 144.0,
 			"position_y": 816.0
 		},
 		"Resonator_Tines": {
@@ -345,7 +369,7 @@
 				"gain": 3.0,
 				"mix": 1.0
 			},
-			"position_x": 1392.0,
+			"position_x": 1440.0,
 			"position_y": 816.0
 		},
 		"Gain_Dry": {
@@ -353,7 +377,7 @@
 			"params": {
 				"gain": 1.0
 			},
-			"position_x": 1824.0,
+			"position_x": 1872.0,
 			"position_y": 816.0
 		},
 		"LiveBuffer_Rewind": {
@@ -365,7 +389,7 @@
 				"freeze": 0.0,
 				"monitor": 0.0
 			},
-			"position_x": 1824.0,
+			"position_x": 1872.0,
 			"position_y": 1200.0
 		},
 		"ReverseBuffer_Back": {
@@ -378,7 +402,7 @@
 				"offset": 0.0,
 				"mix": 1.0
 			},
-			"position_x": 2256.0,
+			"position_x": 2208.0,
 			"position_y": 1200.0
 		},
 		"Gain_Ghost": {
@@ -386,7 +410,7 @@
 			"params": {
 				"gain": 0.35
 			},
-			"position_x": 2688.0,
+			"position_x": 2496.0,
 			"position_y": 1200.0
 		},
 		"Reverb_Hall": {
@@ -400,7 +424,7 @@
 				"motion": 0.2,
 				"mix": 0.25
 			},
-			"position_x": 3120.0,
+			"position_x": 2736.0,
 			"position_y": 816.0
 		},
 		"Gain_Trim": {
@@ -408,7 +432,7 @@
 			"params": {
 				"gain": 0.498
 			},
-			"position_x": 3552.0,
+			"position_x": 3072.0,
 			"position_y": 816.0
 		},
 		"Output_Main": {
@@ -416,7 +440,7 @@
 			"params": {
 				"volume": 1.0
 			},
-			"position_x": 3984.0,
+			"position_x": 3264.0,
 			"position_y": 816.0
 		},
 		"ADSR_TinesEase": {
@@ -429,7 +453,7 @@
 				"amplitude": 0.3,
 				"output_scale": 1.0
 			},
-			"position_x": 960.0,
+			"position_x": 1008.0,
 			"position_y": 816.0
 		},
 		"Math_KeyHeight": {

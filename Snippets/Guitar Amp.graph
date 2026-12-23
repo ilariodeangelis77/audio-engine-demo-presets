@@ -150,7 +150,7 @@
 									}
 								]
 							},
-							"position_x": 96.0,
+							"position_x": 288.0,
 							"position_y": 48.0
 						},
 						"Filter_Tight": {
@@ -164,7 +164,7 @@
 								"gain": 0.0,
 								"mix": 1.0
 							},
-							"position_x": 528.0,
+							"position_x": 576.0,
 							"position_y": 48.0
 						},
 						"Distortion_Preamp": {
@@ -261,7 +261,7 @@
 								"gain": 0.0,
 								"mix": 1.0
 							},
-							"position_x": 2688.0,
+							"position_x": 2640.0,
 							"position_y": 48.0
 						},
 						"Filter_Treble": {
@@ -275,7 +275,7 @@
 								"gain": 0.0,
 								"mix": 1.0
 							},
-							"position_x": 3120.0,
+							"position_x": 3024.0,
 							"position_y": 48.0
 						},
 						"Knob_Sag": {
@@ -303,7 +303,7 @@
 									}
 								]
 							},
-							"position_x": 3552.0,
+							"position_x": 3408.0,
 							"position_y": 48.0
 						}
 					},

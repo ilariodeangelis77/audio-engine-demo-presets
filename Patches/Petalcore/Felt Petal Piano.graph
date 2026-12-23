@@ -288,7 +288,7 @@
 			"params": {
 				"bend_range": 2.0
 			},
-			"position_x": 96.0,
+			"position_x": 432.0,
 			"position_y": 816.0
 		},
 		"Resonator_Strings": {
@@ -338,7 +338,7 @@
 				"bow_speed": 0.5,
 				"bow_speed_mod_depth": 0.0
 			},
-			"position_x": 528.0,
+			"position_x": 816.0,
 			"position_y": 816.0
 		},
 		"Gain_Makeup": {
@@ -346,7 +346,7 @@
 			"params": {
 				"gain": 2.0
 			},
-			"position_x": 960.0,
+			"position_x": 1296.0,
 			"position_y": 816.0
 		},
 		"Filter_Felt": {
@@ -360,7 +360,7 @@
 				"gain": 0.0,
 				"mix": 1.0
 			},
-			"position_x": 1392.0,
+			"position_x": 1488.0,
 			"position_y": 816.0
 		},
 		"Chorus_Tape": {
@@ -372,7 +372,7 @@
 				"mix": 0.18,
 				"feedback": 0.0
 			},
-			"position_x": 1824.0,
+			"position_x": 1872.0,
 			"position_y": 816.0
 		},
 		"LiveBuffer_Petals": {
@@ -384,7 +384,7 @@
 				"freeze": 0.0,
 				"monitor": 0.0
 			},
-			"position_x": 2256.0,
+			"position_x": 2304.0,
 			"position_y": 1200.0
 		},
 		"GranularBuffer_Petals": {
@@ -401,7 +401,7 @@
 				"reverse": 0.25,
 				"mix": 0.0
 			},
-			"position_x": 2688.0,
+			"position_x": 2640.0,
 			"position_y": 1200.0
 		},
 		"Gain_Petals": {
@@ -409,7 +409,7 @@
 			"params": {
 				"gain": 1.0
 			},
-			"position_x": 3120.0,
+			"position_x": 3024.0,
 			"position_y": 1200.0
 		},
 		"Reverb_Hall": {
@@ -423,7 +423,7 @@
 				"motion": 0.2,
 				"mix": 0.12
 			},
-			"position_x": 3552.0,
+			"position_x": 3264.0,
 			"position_y": 816.0
 		},
 		"Gain_Trim": {
@@ -431,7 +431,7 @@
 			"params": {
 				"gain": 1.12
 			},
-			"position_x": 3984.0,
+			"position_x": 3600.0,
 			"position_y": 816.0
 		},
 		"Output_Main": {
@@ -439,7 +439,7 @@
 			"params": {
 				"volume": 1.0
 			},
-			"position_x": 4416.0,
+			"position_x": 3792.0,
 			"position_y": 816.0
 		},
 		"Math_KeyHeight": {
@@ -449,7 +449,7 @@
 				"scale": 0.01,
 				"value": 10.0
 			},
-			"position_x": 528.0,
+			"position_x": 816.0,
 			"position_y": 1584.0
 		}
 	},

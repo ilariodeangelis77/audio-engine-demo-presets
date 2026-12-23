@@ -47,7 +47,7 @@
 				"mix": 0.5,
 				"feedback": 0.0
 			},
-			"position_x": 528.0,
+			"position_x": 480.0,
 			"position_y": 48.0
 		},
 		"LFO_Wow": {
@@ -65,7 +65,7 @@
 				"sync_division_beats": 1.0
 			},
 			"position_x": 96.0,
-			"position_y": 432.0
+			"position_y": 384.0
 		},
 		"LFO_Flutter": {
 			"type": "NodeLFO",
@@ -81,8 +81,8 @@
 				"output_scale": 1.0,
 				"sync_division_beats": 1.0
 			},
-			"position_x": 528.0,
-			"position_y": 432.0
+			"position_x": 480.0,
+			"position_y": 384.0
 		}
 	},
 	"connections": [

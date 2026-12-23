@@ -252,7 +252,7 @@
 			"params": {
 				"bend_range": 2.0
 			},
-			"position_x": 96.0,
+			"position_x": 144.0,
 			"position_y": 288.0
 		},
 		"Wavetable_Section": {
@@ -301,7 +301,7 @@
 				"output_scale": 1.0,
 				"sync_division_beats": 1.0
 			},
-			"position_x": 96.0,
+			"position_x": 144.0,
 			"position_y": 624.0
 		},
 		"LFO_Breath": {
@@ -345,7 +345,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 1488.0,
+			"position_x": 1440.0,
 			"position_y": 384.0
 		},
 		"Chorus_Ensemble": {
@@ -371,7 +371,7 @@
 				"motion": 0.2,
 				"mix": 0.24
 			},
-			"position_x": 2352.0,
+			"position_x": 2304.0,
 			"position_y": 384.0
 		},
 		"Output_Main": {
@@ -379,7 +379,7 @@
 			"params": {
 				"volume": 1.0
 			},
-			"position_x": 3216.0,
+			"position_x": 2832.0,
 			"position_y": 384.0
 		},
 		"Gain_Trim": {
@@ -387,7 +387,7 @@
 			"params": {
 				"gain": 0.285
 			},
-			"position_x": 2784.0,
+			"position_x": 2640.0,
 			"position_y": 384.0
 		}
 	},

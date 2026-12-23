@@ -51,7 +51,7 @@
 				"gate": 0.5,
 				"run": 0
 			},
-			"position_x": 96.0,
+			"position_x": 144.0,
 			"position_y": 816.0
 		},
 		"Euclid_Kick": {
@@ -61,8 +61,8 @@
 				"steps": 16,
 				"rotate": 0
 			},
-			"position_x": 528.0,
-			"position_y": 48.0
+			"position_x": 576.0,
+			"position_y": 288.0
 		},
 		"Euclid_Snare": {
 			"type": "NodeEuclid",
@@ -71,7 +71,7 @@
 				"steps": 16,
 				"rotate": 4
 			},
-			"position_x": 528.0,
+			"position_x": 576.0,
 			"position_y": 624.0
 		},
 		"Steps_Hat": {
@@ -117,7 +117,7 @@
 					1.0
 				]
 			},
-			"position_x": 528.0,
+			"position_x": 576.0,
 			"position_y": 1200.0
 		},
 		"Sampler_Kick": {
@@ -147,7 +147,7 @@
 				"level_mod_depth": 0.0
 			},
 			"position_x": 960.0,
-			"position_y": 48.0
+			"position_y": 288.0
 		},
 		"Sampler_Snare": {
 			"type": "NodeSampler",
@@ -205,7 +205,7 @@
 				"level_mod_depth": 0.0
 			},
 			"position_x": 960.0,
-			"position_y": 1152.0
+			"position_y": 1200.0
 		},
 		"Distortion_Dust": {
 			"type": "NodeDistortion",
@@ -247,7 +247,7 @@
 				"detection": 0,
 				"link": 1
 			},
-			"position_x": 2256.0,
+			"position_x": 2208.0,
 			"position_y": 624.0
 		},
 		"Reverb_Room": {
@@ -261,7 +261,7 @@
 				"motion": 0.2,
 				"mix": 0.12
 			},
-			"position_x": 2688.0,
+			"position_x": 2640.0,
 			"position_y": 624.0
 		},
 		"Output_Main": {
@@ -269,7 +269,7 @@
 			"params": {
 				"volume": 0.5
 			},
-			"position_x": 3120.0,
+			"position_x": 2976.0,
 			"position_y": 624.0
 		},
 		"Filter_Offset": {

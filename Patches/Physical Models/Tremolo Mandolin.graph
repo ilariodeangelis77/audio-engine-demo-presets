@@ -270,6 +270,49 @@
 		"made_with": "Audio Engine (graph format 1)",
 		"license": "CC-BY-4.0"
 	},
+	"cable_pins": {
+		"pins": {
+			"pin_1": {
+				"x": 408.0,
+				"y": 984.0
+			},
+			"pin_2": {
+				"x": 72.0,
+				"y": 1320.0
+			},
+			"pin_3": {
+				"x": 888.0,
+				"y": 792.0
+			},
+			"pin_4": {
+				"x": 1368.0,
+				"y": 792.0
+			}
+		},
+		"routes": [
+			{
+				"from_node": "MIDIIn_Keys",
+				"from_port": 5,
+				"to_node": "ADSR_Held",
+				"to_port": 1,
+				"pins": [
+					"pin_1",
+					"pin_2"
+				]
+			},
+			{
+				"from_node": "MIDIIn_Keys",
+				"from_port": 5,
+				"to_node": "ADSR_MandolinEase",
+				"to_port": 1,
+				"pins": [
+					"pin_1",
+					"pin_3",
+					"pin_4"
+				]
+			}
+		]
+	},
 	"nodes": {
 		"MIDIIn_Keys": {
 			"type": "NodeMIDIIn",
@@ -290,7 +333,7 @@
 				"run": 0
 			},
 			"position_x": 96.0,
-			"position_y": 1584.0
+			"position_y": 1344.0
 		},
 		"ADSR_Held": {
 			"type": "NodeADSR",
@@ -303,7 +346,7 @@
 				"output_scale": 1.0
 			},
 			"position_x": 96.0,
-			"position_y": 2160.0
+			"position_y": 1824.0
 		},
 		"Logic_Held": {
 			"type": "NodeLogic",
@@ -311,7 +354,7 @@
 				"operator": 0
 			},
 			"position_x": 528.0,
-			"position_y": 1584.0
+			"position_y": 1344.0
 		},
 		"Resonator_Mandolin": {
 			"type": "NodeResonator",
@@ -360,7 +403,7 @@
 				"bow_speed": 0.5,
 				"bow_speed_mod_depth": 0.0
 			},
-			"position_x": 960.0,
+			"position_x": 912.0,
 			"position_y": 816.0
 		},
 		"Filter_Body": {
@@ -374,7 +417,7 @@
 				"gain": 4.0,
 				"mix": 1.0
 			},
-			"position_x": 1824.0,
+			"position_x": 1920.0,
 			"position_y": 816.0
 		},
 		"Reverb_Hall": {
@@ -388,7 +431,7 @@
 				"motion": 0.2,
 				"mix": 0.28
 			},
-			"position_x": 2256.0,
+			"position_x": 2304.0,
 			"position_y": 816.0
 		},
 		"Output_Main": {
@@ -396,7 +439,7 @@
 			"params": {
 				"volume": 1.0
 			},
-			"position_x": 3120.0,
+			"position_x": 2832.0,
 			"position_y": 816.0
 		},
 		"ADSR_MandolinEase": {
@@ -409,7 +452,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 1392.0,
+			"position_x": 1440.0,
 			"position_y": 816.0
 		},
 		"Math_KeyHeight": {
@@ -420,14 +463,14 @@
 				"value": 10.0
 			},
 			"position_x": 528.0,
-			"position_y": 2064.0
+			"position_y": 1728.0
 		},
 		"Gain_Trim": {
 			"type": "NodeGain",
 			"params": {
 				"gain": 0.342
 			},
-			"position_x": 2688.0,
+			"position_x": 2640.0,
 			"position_y": 816.0
 		}
 	},

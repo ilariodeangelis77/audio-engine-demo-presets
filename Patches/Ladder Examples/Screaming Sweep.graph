@@ -29,7 +29,7 @@
 			"params": {
 				"bend_range": 2.0
 			},
-			"position_x": 96.0,
+			"position_x": 384.0,
 			"position_y": 1104.0
 		},
 		"Oscillator_SawLow": {
@@ -41,8 +41,8 @@
 				"frequency": 440.0,
 				"retrig": true
 			},
-			"position_x": 528.0,
-			"position_y": 432.0
+			"position_x": 768.0,
+			"position_y": 480.0
 		},
 		"Oscillator_SawHigh": {
 			"type": "NodeOscillator",
@@ -53,7 +53,7 @@
 				"frequency": 440.0,
 				"retrig": true
 			},
-			"position_x": 528.0,
+			"position_x": 768.0,
 			"position_y": 816.0
 		},
 		"Gain_Saws": {
@@ -61,7 +61,7 @@
 			"params": {
 				"gain": 0.5
 			},
-			"position_x": 960.0,
+			"position_x": 1200.0,
 			"position_y": 816.0
 		},
 		"Ladder_Scream": {
@@ -109,7 +109,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 2256.0,
+			"position_x": 2208.0,
 			"position_y": 1200.0
 		},
 		"Delay_Echo": {
@@ -133,7 +133,7 @@
 				"motion": 0.2,
 				"mix": 0.22
 			},
-			"position_x": 3120.0,
+			"position_x": 2976.0,
 			"position_y": 1200.0
 		},
 		"Output_Main": {
@@ -141,7 +141,7 @@
 			"params": {
 				"volume": 0.1
 			},
-			"position_x": 3552.0,
+			"position_x": 3312.0,
 			"position_y": 1200.0
 		},
 		"Filter_Offset": {

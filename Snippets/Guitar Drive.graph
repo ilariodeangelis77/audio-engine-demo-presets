@@ -95,7 +95,7 @@
 									}
 								]
 							},
-							"position_x": 96.0,
+							"position_x": 192.0,
 							"position_y": 432.0
 						},
 						"Filter_Tight": {
@@ -154,7 +154,7 @@
 								"mix": 1.0
 							},
 							"position_x": 1824.0,
-							"position_y": 48.0
+							"position_y": 144.0
 						},
 						"MacroOutput": {
 							"type": "NodeGraphMacroOutput",
@@ -172,8 +172,8 @@
 									}
 								]
 							},
-							"position_x": 2256.0,
-							"position_y": 48.0
+							"position_x": 2064.0,
+							"position_y": 144.0
 						}
 					},
 					"bypass_state": {},

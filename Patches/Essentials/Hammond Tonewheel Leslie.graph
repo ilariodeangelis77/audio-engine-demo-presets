@@ -333,6 +333,39 @@
 		"made_with": "Audio Engine (graph format 1)",
 		"license": "CC-BY-4.0"
 	},
+	"cable_pins": {
+		"pins": {
+			"pin_1": {
+				"x": 1320.0,
+				"y": 1080.0
+			},
+			"pin_2": {
+				"x": 1656.0,
+				"y": 1080.0
+			}
+		},
+		"routes": [
+			{
+				"from_node": "MIDIIn_Keys",
+				"from_port": 5,
+				"to_node": "ADSR_Click",
+				"to_port": 1,
+				"pins": [
+					"pin_1"
+				]
+			},
+			{
+				"from_node": "MIDIIn_Keys",
+				"from_port": 5,
+				"to_node": "ADSR_Gate",
+				"to_port": 1,
+				"pins": [
+					"pin_1",
+					"pin_2"
+				]
+			}
+		]
+	},
 	"nodes": {
 		"MIDIIn_Keys": {
 			"type": "NodeMIDIIn",
@@ -340,7 +373,7 @@
 				"bend_range": 2.0
 			},
 			"position_x": 96.0,
-			"position_y": 1200.0
+			"position_y": 1056.0
 		},
 		"Oscillator_Drawbar16": {
 			"type": "NodeOscillator",
@@ -352,7 +385,7 @@
 				"retrig": true
 			},
 			"position_x": 528.0,
-			"position_y": 48.0
+			"position_y": 96.0
 		},
 		"Gain_Drawbar16": {
 			"type": "NodeGain",
@@ -360,7 +393,7 @@
 				"gain": 0.3
 			},
 			"position_x": 960.0,
-			"position_y": 48.0
+			"position_y": 96.0
 		},
 		"Oscillator_Drawbar8": {
 			"type": "NodeOscillator",
@@ -468,7 +501,7 @@
 				"color": 0.6
 			},
 			"position_x": 960.0,
-			"position_y": 2352.0
+			"position_y": 2304.0
 		},
 		"ADSR_Click": {
 			"type": "NodeADSR",
@@ -480,16 +513,16 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 1392.0,
-			"position_y": 2352.0
+			"position_x": 1296.0,
+			"position_y": 2304.0
 		},
 		"Gain_Click": {
 			"type": "NodeGain",
 			"params": {
 				"gain": 0.05
 			},
-			"position_x": 1824.0,
-			"position_y": 2352.0
+			"position_x": 1728.0,
+			"position_y": 2304.0
 		},
 		"Filter_Preamp": {
 			"type": "NodeFilter",
@@ -502,7 +535,7 @@
 				"gain": 0.0,
 				"mix": 1.0
 			},
-			"position_x": 1392.0,
+			"position_x": 1344.0,
 			"position_y": 816.0
 		},
 		"ADSR_Gate": {
@@ -515,7 +548,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 1824.0,
+			"position_x": 1728.0,
 			"position_y": 816.0
 		},
 		"Gain_Rotor": {
@@ -523,7 +556,7 @@
 			"params": {
 				"gain": 0.9
 			},
-			"position_x": 2256.0,
+			"position_x": 2208.0,
 			"position_y": 816.0
 		},
 		"Chorus_Horn": {
@@ -535,7 +568,7 @@
 				"mix": 0.4,
 				"feedback": 0.0
 			},
-			"position_x": 2688.0,
+			"position_x": 2400.0,
 			"position_y": 816.0
 		},
 		"Stereo_Cabinet": {
@@ -545,7 +578,7 @@
 				"side_gain": 2.0,
 				"pan": 0.0
 			},
-			"position_x": 3120.0,
+			"position_x": 2784.0,
 			"position_y": 816.0
 		},
 		"Reverb_Spring": {
@@ -559,7 +592,7 @@
 				"motion": 0.2,
 				"mix": 0.15
 			},
-			"position_x": 3552.0,
+			"position_x": 3072.0,
 			"position_y": 816.0
 		},
 		"Output_Main": {
@@ -567,7 +600,7 @@
 			"params": {
 				"volume": 1.0
 			},
-			"position_x": 4416.0,
+			"position_x": 3600.0,
 			"position_y": 816.0
 		},
 		"LFO_Rotor": {
@@ -584,7 +617,7 @@
 				"output_scale": 1.0,
 				"sync_division_beats": 1.0
 			},
-			"position_x": 2256.0,
+			"position_x": 2208.0,
 			"position_y": 1584.0
 		},
 		"Gain_Trim": {
@@ -592,7 +625,7 @@
 			"params": {
 				"gain": 0.37
 			},
-			"position_x": 3984.0,
+			"position_x": 3408.0,
 			"position_y": 816.0
 		}
 	},

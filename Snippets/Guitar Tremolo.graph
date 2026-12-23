@@ -134,14 +134,14 @@
 								"sync_division_beats": 1.0
 							},
 							"position_x": 96.0,
-							"position_y": 816.0
+							"position_y": 624.0
 						},
 						"Gain_Tremolo": {
 							"type": "NodeGain",
 							"params": {
 								"gain": 1.0
 							},
-							"position_x": 528.0,
+							"position_x": 480.0,
 							"position_y": 432.0
 						},
 						"Knob_Depth": {
@@ -151,15 +151,15 @@
 								"macro_label": "Depth"
 							},
 							"position_x": 96.0,
-							"position_y": 1200.0
+							"position_y": 960.0
 						},
 						"Crossfade_On": {
 							"type": "NodeCrossfade",
 							"params": {
 								"mix": 1.0
 							},
-							"position_x": 960.0,
-							"position_y": 48.0
+							"position_x": 720.0,
+							"position_y": 192.0
 						},
 						"MacroOutput": {
 							"type": "NodeGraphMacroOutput",
@@ -177,8 +177,8 @@
 									}
 								]
 							},
-							"position_x": 1392.0,
-							"position_y": 48.0
+							"position_x": 960.0,
+							"position_y": 192.0
 						}
 					},
 					"bypass_state": {},

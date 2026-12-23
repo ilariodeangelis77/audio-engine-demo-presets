@@ -370,7 +370,7 @@
 			"params": {
 				"bend_range": 2.0
 			},
-			"position_x": 96.0,
+			"position_x": 144.0,
 			"position_y": 288.0
 		},
 		"Macro_Vowel": {
@@ -379,7 +379,7 @@
 				"value": 0.5,
 				"macro_label": "Vowel"
 			},
-			"position_x": 96.0,
+			"position_x": 144.0,
 			"position_y": 624.0
 		},
 		"Macro_Mouth": {
@@ -388,7 +388,7 @@
 				"value": 0.0,
 				"macro_label": "Mouth"
 			},
-			"position_x": 96.0,
+			"position_x": 144.0,
 			"position_y": 912.0
 		},
 		"Wavetable_Choir": {
@@ -463,7 +463,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 1056.0,
+			"position_x": 1008.0,
 			"position_y": 384.0
 		},
 		"Chorus_Choir": {
@@ -475,7 +475,7 @@
 				"mix": 0.25,
 				"feedback": 0.0
 			},
-			"position_x": 1920.0,
+			"position_x": 1872.0,
 			"position_y": 384.0
 		},
 		"Reverb_Hall": {
@@ -489,7 +489,7 @@
 				"motion": 0.2,
 				"mix": 0.28
 			},
-			"position_x": 2352.0,
+			"position_x": 2256.0,
 			"position_y": 384.0
 		},
 		"Output_Main": {
@@ -497,7 +497,7 @@
 			"params": {
 				"volume": 1.0
 			},
-			"position_x": 3216.0,
+			"position_x": 2784.0,
 			"position_y": 384.0
 		},
 		"Filter_Offset": {
@@ -519,7 +519,7 @@
 			"params": {
 				"gain": 0.475
 			},
-			"position_x": 2784.0,
+			"position_x": 2592.0,
 			"position_y": 384.0
 		}
 	},

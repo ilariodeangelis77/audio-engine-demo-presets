@@ -431,7 +431,7 @@
 							"params": {
 								"ports": []
 							},
-							"position_x": 96.0,
+							"position_x": 288.0,
 							"position_y": 432.0
 						},
 						"AudioIn_Guitar": {
@@ -440,7 +440,7 @@
 								"channels": 1,
 								"level": 0.0
 							},
-							"position_x": 528.0,
+							"position_x": 576.0,
 							"position_y": 432.0
 						},
 						"Filter_NoHum": {
@@ -481,7 +481,7 @@
 								"release": 120.0
 							},
 							"position_x": 1824.0,
-							"position_y": 48.0
+							"position_y": 144.0
 						},
 						"MacroOutput": {
 							"type": "NodeGraphMacroOutput",
@@ -500,7 +500,7 @@
 								]
 							},
 							"position_x": 2256.0,
-							"position_y": 48.0
+							"position_y": 144.0
 						}
 					},
 					"bypass_state": {},
@@ -547,7 +547,7 @@
 					}
 				}
 			},
-			"position_x": 96.0,
+			"position_x": 528.0,
 			"position_y": 432.0
 		},
 		"Amp": {
@@ -676,7 +676,7 @@
 									}
 								]
 							},
-							"position_x": 96.0,
+							"position_x": 288.0,
 							"position_y": 48.0
 						},
 						"Filter_Tight": {
@@ -690,7 +690,7 @@
 								"gain": 0.0,
 								"mix": 1.0
 							},
-							"position_x": 528.0,
+							"position_x": 576.0,
 							"position_y": 48.0
 						},
 						"Distortion_Preamp": {
@@ -787,7 +787,7 @@
 								"gain": 0.0,
 								"mix": 1.0
 							},
-							"position_x": 2688.0,
+							"position_x": 2640.0,
 							"position_y": 48.0
 						},
 						"Filter_Treble": {
@@ -801,7 +801,7 @@
 								"gain": 0.0,
 								"mix": 1.0
 							},
-							"position_x": 3120.0,
+							"position_x": 3024.0,
 							"position_y": 48.0
 						},
 						"Knob_Sag": {
@@ -829,7 +829,7 @@
 									}
 								]
 							},
-							"position_x": 3552.0,
+							"position_x": 3408.0,
 							"position_y": 48.0
 						}
 					},
@@ -920,7 +920,7 @@
 					}
 				}
 			},
-			"position_x": 528.0,
+			"position_x": 816.0,
 			"position_y": 432.0
 		},
 		"Cab": {
@@ -981,7 +981,7 @@
 									}
 								]
 							},
-							"position_x": 96.0,
+							"position_x": 288.0,
 							"position_y": 48.0
 						},
 						"Filter_Low": {
@@ -995,7 +995,7 @@
 								"gain": 0.0,
 								"mix": 1.0
 							},
-							"position_x": 528.0,
+							"position_x": 576.0,
 							"position_y": 48.0
 						},
 						"Filter_Bite": {
@@ -1023,7 +1023,7 @@
 								"gain": 0.0,
 								"mix": 1.0
 							},
-							"position_x": 1392.0,
+							"position_x": 1344.0,
 							"position_y": 48.0
 						},
 						"MacroOutput": {
@@ -1042,7 +1042,7 @@
 									}
 								]
 							},
-							"position_x": 1824.0,
+							"position_x": 1728.0,
 							"position_y": 48.0
 						}
 					},
@@ -1109,7 +1109,7 @@
 					}
 				}
 			},
-			"position_x": 960.0,
+			"position_x": 1248.0,
 			"position_y": 432.0
 		},
 		"Echo": {
@@ -1182,7 +1182,7 @@
 									}
 								]
 							},
-							"position_x": 96.0,
+							"position_x": 336.0,
 							"position_y": 48.0
 						},
 						"Delay_Echo": {
@@ -1192,8 +1192,8 @@
 								"feedback": 0.4,
 								"mix": 1.0
 							},
-							"position_x": 528.0,
-							"position_y": 432.0
+							"position_x": 672.0,
+							"position_y": 288.0
 						},
 						"Filter_Repeats": {
 							"type": "NodeFilter",
@@ -1207,22 +1207,22 @@
 								"mix": 1.0
 							},
 							"position_x": 960.0,
-							"position_y": 432.0
+							"position_y": 288.0
 						},
 						"Gain_Repeats": {
 							"type": "NodeGain",
 							"params": {
 								"gain": 0.3
 							},
-							"position_x": 1392.0,
-							"position_y": 432.0
+							"position_x": 1344.0,
+							"position_y": 288.0
 						},
 						"Gain_Both": {
 							"type": "NodeGain",
 							"params": {
 								"gain": 1.0
 							},
-							"position_x": 1824.0,
+							"position_x": 1584.0,
 							"position_y": 48.0
 						},
 						"MacroOutput": {
@@ -1241,7 +1241,7 @@
 									}
 								]
 							},
-							"position_x": 2256.0,
+							"position_x": 1776.0,
 							"position_y": 48.0
 						}
 					},
@@ -1308,7 +1308,7 @@
 					}
 				}
 			},
-			"position_x": 1392.0,
+			"position_x": 1536.0,
 			"position_y": 432.0
 		},
 		"PitchShifter_Octave": {
@@ -1324,8 +1324,8 @@
 				"stereo_mode": 1,
 				"preserve_mode": 0
 			},
-			"position_x": 1392.0,
-			"position_y": 816.0
+			"position_x": 1536.0,
+			"position_y": 720.0
 		},
 		"Filter_Halo": {
 			"type": "NodeFilter",
@@ -1338,8 +1338,8 @@
 				"gain": 0.0,
 				"mix": 1.0
 			},
-			"position_x": 1824.0,
-			"position_y": 816.0
+			"position_x": 1872.0,
+			"position_y": 720.0
 		},
 		"Reverb_Halo": {
 			"type": "NodeReverb",
@@ -1353,7 +1353,7 @@
 				"mix": 1.0
 			},
 			"position_x": 2256.0,
-			"position_y": 816.0
+			"position_y": 720.0
 		},
 		"Stereo_Halo": {
 			"type": "NodeStereo",
@@ -1362,23 +1362,23 @@
 				"side_gain": 12.0,
 				"pan": 0.0
 			},
-			"position_x": 2688.0,
-			"position_y": 816.0
+			"position_x": 2592.0,
+			"position_y": 720.0
 		},
 		"Gain_Halo": {
 			"type": "NodeGain",
 			"params": {
 				"gain": 1.0
 			},
-			"position_x": 3120.0,
-			"position_y": 816.0
+			"position_x": 2880.0,
+			"position_y": 720.0
 		},
 		"Gain_Guitar": {
 			"type": "NodeGain",
 			"params": {
 				"gain": 1.0
 			},
-			"position_x": 3120.0,
+			"position_x": 2880.0,
 			"position_y": 432.0
 		},
 		"Gain_Both": {
@@ -1386,7 +1386,7 @@
 			"params": {
 				"gain": 1.0
 			},
-			"position_x": 3552.0,
+			"position_x": 3072.0,
 			"position_y": 432.0
 		},
 		"Space": {
@@ -1434,7 +1434,7 @@
 									}
 								]
 							},
-							"position_x": 96.0,
+							"position_x": 240.0,
 							"position_y": 48.0
 						},
 						"Reverb_Space": {
@@ -1467,7 +1467,7 @@
 									}
 								]
 							},
-							"position_x": 960.0,
+							"position_x": 864.0,
 							"position_y": 48.0
 						}
 					},
@@ -1526,7 +1526,7 @@
 					}
 				}
 			},
-			"position_x": 3984.0,
+			"position_x": 3264.0,
 			"position_y": 432.0
 		},
 		"Output_Main": {
@@ -1534,7 +1534,7 @@
 			"params": {
 				"volume": 1.0
 			},
-			"position_x": 4848.0,
+			"position_x": 3744.0,
 			"position_y": 432.0
 		},
 		"Gain_Trim": {
@@ -1542,7 +1542,7 @@
 			"params": {
 				"gain": 0.976
 			},
-			"position_x": 4416.0,
+			"position_x": 3552.0,
 			"position_y": 432.0
 		}
 	},

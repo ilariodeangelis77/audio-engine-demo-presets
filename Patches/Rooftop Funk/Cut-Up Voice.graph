@@ -285,7 +285,7 @@
 			"params": {
 				"bend_range": 2.0
 			},
-			"position_x": 96.0,
+			"position_x": 144.0,
 			"position_y": 816.0
 		},
 		"Oscillator_Buzz": {
@@ -311,7 +311,7 @@
 				"shape": 0.4
 			},
 			"position_x": 528.0,
-			"position_y": 816.0
+			"position_y": 960.0
 		},
 		"Gain_Buzz": {
 			"type": "NodeGain",
@@ -327,7 +327,7 @@
 				"gain": 0.15
 			},
 			"position_x": 960.0,
-			"position_y": 816.0
+			"position_y": 960.0
 		},
 		"Filter_First": {
 			"type": "NodeFilter",
@@ -355,7 +355,7 @@
 				"mix": 1.0
 			},
 			"position_x": 1392.0,
-			"position_y": 816.0
+			"position_y": 960.0
 		},
 		"Random_Mouth": {
 			"type": "NodeRandom",
@@ -387,7 +387,7 @@
 				"output_scale": 1.0
 			},
 			"position_x": 960.0,
-			"position_y": 1584.0
+			"position_y": 1536.0
 		},
 		"LFO_Syllables": {
 			"type": "NodeLFO",
@@ -436,7 +436,7 @@
 				"mix": 0.3,
 				"feedback": 0.0
 			},
-			"position_x": 2688.0,
+			"position_x": 2736.0,
 			"position_y": 432.0
 		},
 		"Reverb_Room": {
@@ -458,7 +458,7 @@
 			"params": {
 				"gain": 0.225
 			},
-			"position_x": 3552.0,
+			"position_x": 3456.0,
 			"position_y": 432.0
 		},
 		"Output_Main": {
@@ -466,7 +466,7 @@
 			"params": {
 				"volume": 1.0
 			},
-			"position_x": 3984.0,
+			"position_x": 3648.0,
 			"position_y": 432.0
 		}
 	},

@@ -219,7 +219,7 @@
 			"params": {
 				"bend_range": 2.0
 			},
-			"position_x": 96.0,
+			"position_x": 192.0,
 			"position_y": 816.0
 		},
 		"Resonator_Strings": {
@@ -281,7 +281,7 @@
 				"mix": 0.2,
 				"feedback": 0.0
 			},
-			"position_x": 960.0,
+			"position_x": 1056.0,
 			"position_y": 816.0
 		},
 		"Reverb_Hall": {
@@ -295,7 +295,7 @@
 				"motion": 0.2,
 				"mix": 0.35
 			},
-			"position_x": 1392.0,
+			"position_x": 1440.0,
 			"position_y": 816.0
 		},
 		"Gain_Trim": {
@@ -303,7 +303,7 @@
 			"params": {
 				"gain": 1.69
 			},
-			"position_x": 1824.0,
+			"position_x": 1776.0,
 			"position_y": 816.0
 		},
 		"Output_Main": {
@@ -311,7 +311,7 @@
 			"params": {
 				"volume": 1.0
 			},
-			"position_x": 2256.0,
+			"position_x": 1968.0,
 			"position_y": 816.0
 		},
 		"Math_KeyHeight": {
@@ -322,7 +322,7 @@
 				"value": 10.0
 			},
 			"position_x": 528.0,
-			"position_y": 1584.0
+			"position_y": 1344.0
 		}
 	},
 	"connections": [
