@@ -6,7 +6,7 @@
 	"description": "The example library of the Audio Engine preset manager, made real: patches, snippets and module presets built only from the engine's own modules.",
 	"homepage": "https://github.com/ilariodeangelis77/audio-engine-demo-presets",
 	"license": "CC-BY-4.0",
-	"updated": "2026-12-23T21:51:16Z",
+	"updated": "2026-12-23T23:27:50Z",
 	"presets": [
 		{
 			"path": "Module Presets/Glacial Drift.graph",
@@ -573,8 +573,8 @@
 		{
 			"path": "Patches/Experiments/Cryogenic Freeze.graph",
 			"id": "12f75cc5-d6fb-5964-a210-7271525d84a0",
-			"version": 3,
-			"sha256": "4f18e7139a482a08e599265bd920c374a3b8f8232438d69655d9d1074de9f4ff",
+			"version": 4,
+			"sha256": "b236d780210cc2b9254b2359aaa8eecd022dafe7fe4198154dfd90cef288f91a",
 			"size": 6523,
 			"kind": "patch",
 			"name": "Cryogenic Freeze",
