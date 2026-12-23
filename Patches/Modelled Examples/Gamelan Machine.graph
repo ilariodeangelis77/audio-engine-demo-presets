@@ -1,0 +1,366 @@
+{
+	"version": 1,
+	"max_voices": 1,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"preset": {
+		"format": 1,
+		"id": "977987a9-6ae3-5e7c-85a3-8d9d57db5c92",
+		"kind": "patch",
+		"name": "Gamelan Machine",
+		"author": "Ilario De Angelis",
+		"description": "Plays itself: a Clock walks two Steps lines through a pentatonic Quantize into the Note and Trigger of two Resonators, a Bell and a Marimba an octave down, each one body re-struck as it rings.",
+		"category": "Arp & Sequence",
+		"tags": [
+			"Bright",
+			"Rhythmic",
+			"Mono",
+			"Physical"
+		],
+		"created": "2026-12-03T00:00:00Z",
+		"modified": "2026-12-03T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"Clock_Main": {
+			"type": "NodeClock",
+			"params": {
+				"rate": 18,
+				"tempo_source": 0,
+				"bpm": 96.0,
+				"swing": 0.0,
+				"gate": 0.5,
+				"run": 0
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"Steps_High": {
+			"type": "NodeSteps",
+			"params": {
+				"length": 8,
+				"direction": 0,
+				"seed": 1,
+				"values": [
+					0.0,
+					0.4,
+					0.2,
+					0.6,
+					0.8,
+					0.4,
+					0.2,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0
+				],
+				"gates": [
+					1.0,
+					0.0,
+					1.0,
+					1.0,
+					0.0,
+					1.0,
+					1.0,
+					0.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0
+				]
+			},
+			"position_x": 528.0,
+			"position_y": 432.0
+		},
+		"Steps_Low": {
+			"type": "NodeSteps",
+			"params": {
+				"length": 8,
+				"direction": 0,
+				"seed": 2,
+				"values": [
+					0.0,
+					0.0,
+					0.3,
+					0.3,
+					0.5,
+					0.5,
+					0.2,
+					0.2,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0
+				],
+				"gates": [
+					1.0,
+					0.0,
+					0.0,
+					1.0,
+					0.0,
+					0.0,
+					1.0,
+					0.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0
+				]
+			},
+			"position_x": 528.0,
+			"position_y": 1200.0
+		},
+		"Quantize_High": {
+			"type": "NodeQuantize",
+			"params": {
+				"input_mode": 0,
+				"range": 2,
+				"low_note": 69,
+				"transpose": 0,
+				"root": 2,
+				"scale": 1
+			},
+			"position_x": 960.0,
+			"position_y": 432.0
+		},
+		"Quantize_Low": {
+			"type": "NodeQuantize",
+			"params": {
+				"input_mode": 0,
+				"range": 1,
+				"low_note": 50,
+				"transpose": 0,
+				"root": 2,
+				"scale": 1
+			},
+			"position_x": 960.0,
+			"position_y": 1392.0
+		},
+		"Resonator_Bell": {
+			"type": "NodeResonator",
+			"params": {
+				"body_type": 8,
+				"tune": 0.0,
+				"tune_mod_depth": 0.0,
+				"decay": 2.5,
+				"decay_mod_depth": 0.0,
+				"material": 0.3,
+				"material_mod_depth": 0.0,
+				"position": 0.3,
+				"position_mod_depth": 0.0,
+				"inharmonicity": 0.0,
+				"inharmonicity_mod_depth": 0.0,
+				"brightness": 0.0,
+				"listen": 0.7,
+				"listen_mod_depth": 0.0,
+				"width": 0.4,
+				"release": 1.0,
+				"modes": 32,
+				"plate_ratio": 1.5,
+				"stereo": 0,
+				"courses": 1,
+				"detune": 4.0,
+				"tension": 0.0,
+				"rattle": 0.0,
+				"drive": 0.0,
+				"track": 0,
+				"frequency": 220.0,
+				"frequency_mod_depth": 0.0,
+				"level": 0.15,
+				"exciter_type": 0,
+				"hardness": 0.75,
+				"hardness_mod_depth": 0.0,
+				"color": 0.5,
+				"color_mod_depth": 0.0,
+				"noise": 0.1,
+				"length": 0.1,
+				"density": 50.0,
+				"density_mod_depth": 0.0,
+				"velocity_amount": 0.5,
+				"exciter_level": 1.0,
+				"bow_pressure": 0.5,
+				"bow_pressure_mod_depth": 0.0,
+				"bow_speed": 0.5,
+				"bow_speed_mod_depth": 0.0
+			},
+			"position_x": 1392.0,
+			"position_y": 432.0
+		},
+		"Resonator_Marimba": {
+			"type": "NodeResonator",
+			"params": {
+				"body_type": 4,
+				"tune": 0.0,
+				"tune_mod_depth": 0.0,
+				"decay": 1.4,
+				"decay_mod_depth": 0.0,
+				"material": 0.5,
+				"material_mod_depth": 0.0,
+				"position": 0.3,
+				"position_mod_depth": 0.0,
+				"inharmonicity": 0.0,
+				"inharmonicity_mod_depth": 0.0,
+				"brightness": 0.0,
+				"listen": 0.7,
+				"listen_mod_depth": 0.0,
+				"width": 0.3,
+				"release": 1.0,
+				"modes": 32,
+				"plate_ratio": 1.5,
+				"stereo": 0,
+				"courses": 1,
+				"detune": 4.0,
+				"tension": 0.0,
+				"rattle": 0.0,
+				"drive": 0.0,
+				"track": 0,
+				"frequency": 220.0,
+				"frequency_mod_depth": 0.0,
+				"level": 0.22,
+				"exciter_type": 0,
+				"hardness": 0.5,
+				"hardness_mod_depth": 0.0,
+				"color": 0.5,
+				"color_mod_depth": 0.0,
+				"noise": 0.1,
+				"length": 0.1,
+				"density": 50.0,
+				"density_mod_depth": 0.0,
+				"velocity_amount": 0.5,
+				"exciter_level": 1.0,
+				"bow_pressure": 0.5,
+				"bow_pressure_mod_depth": 0.0,
+				"bow_speed": 0.5,
+				"bow_speed_mod_depth": 0.0
+			},
+			"position_x": 1392.0,
+			"position_y": 1200.0
+		},
+		"Delay_Echo": {
+			"type": "NodeDelay",
+			"params": {
+				"interval": 468.8,
+				"feedback": 0.3,
+				"mix": 0.2
+			},
+			"position_x": 1824.0,
+			"position_y": 816.0
+		},
+		"Reverb_Hall": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 2,
+				"size": 0.7,
+				"decay": 0.6,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.25
+			},
+			"position_x": 2256.0,
+			"position_y": 816.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 0.19
+			},
+			"position_x": 2688.0,
+			"position_y": 816.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "Clock_Main",
+			"from_port": 0,
+			"to_node": "Steps_High",
+			"to_port": 0
+		},
+		{
+			"from_node": "Clock_Main",
+			"from_port": 0,
+			"to_node": "Steps_Low",
+			"to_port": 0
+		},
+		{
+			"from_node": "Steps_High",
+			"from_port": 0,
+			"to_node": "Quantize_High",
+			"to_port": 0
+		},
+		{
+			"from_node": "Steps_Low",
+			"from_port": 0,
+			"to_node": "Quantize_Low",
+			"to_port": 0
+		},
+		{
+			"from_node": "Quantize_High",
+			"from_port": 0,
+			"to_node": "Resonator_Bell",
+			"to_port": 1
+		},
+		{
+			"from_node": "Quantize_Low",
+			"from_port": 0,
+			"to_node": "Resonator_Marimba",
+			"to_port": 1
+		},
+		{
+			"from_node": "Steps_High",
+			"from_port": 1,
+			"to_node": "Resonator_Bell",
+			"to_port": 3
+		},
+		{
+			"from_node": "Steps_Low",
+			"from_port": 1,
+			"to_node": "Resonator_Marimba",
+			"to_port": 3
+		},
+		{
+			"from_node": "Resonator_Bell",
+			"from_port": 1,
+			"to_node": "Delay_Echo",
+			"to_port": 0
+		},
+		{
+			"from_node": "Resonator_Marimba",
+			"from_port": 1,
+			"to_node": "Delay_Echo",
+			"to_port": 0
+		},
+		{
+			"from_node": "Delay_Echo",
+			"from_port": 0,
+			"to_node": "Reverb_Hall",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Hall",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": []
+}

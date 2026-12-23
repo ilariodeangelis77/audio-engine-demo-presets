@@ -1,0 +1,236 @@
+{
+	"version": 1,
+	"max_voices": 8,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"preset": {
+		"format": 1,
+		"id": "f888bdba-24bd-5474-af39-02a45da2b47e",
+		"kind": "patch",
+		"name": "Twelve String",
+		"author": "Ilario De Angelis",
+		"description": "Three steel courses per note, a few cents apart and panned slightly: the String body's Courses and Detune. Strum a chord.",
+		"category": "Pluck",
+		"tags": [
+			"Bright",
+			"Wide",
+			"Poly",
+			"Chord",
+			"Physical"
+		],
+		"created": "2026-12-03T00:00:00Z",
+		"modified": "2026-12-03T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"MIDIIn_Keys": {
+			"type": "NodeMIDIIn",
+			"params": {
+				"bend_range": 2.0
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"Resonator_Twelve": {
+			"type": "NodeResonator",
+			"params": {
+				"body_type": 0,
+				"tune": 0.0,
+				"tune_mod_depth": 0.0,
+				"decay": 4.0,
+				"decay_mod_depth": 0.0,
+				"material": 0.35,
+				"material_mod_depth": 0.0,
+				"position": 0.14,
+				"position_mod_depth": 0.0,
+				"inharmonicity": 0.08,
+				"inharmonicity_mod_depth": 0.0,
+				"brightness": 0.0,
+				"listen": 0.7,
+				"listen_mod_depth": 0.0,
+				"width": 0.6,
+				"release": 0.4,
+				"modes": 32,
+				"plate_ratio": 1.5,
+				"stereo": 0,
+				"courses": 3,
+				"detune": 7.0,
+				"tension": 0.0,
+				"rattle": 0.0,
+				"drive": 0.0,
+				"track": 0,
+				"frequency": 220.0,
+				"frequency_mod_depth": 0.0,
+				"level": 0.25,
+				"exciter_type": 1,
+				"hardness": 0.75,
+				"hardness_mod_depth": 0.0,
+				"color": 0.5,
+				"color_mod_depth": 0.0,
+				"noise": 0.12,
+				"length": 0.1,
+				"density": 50.0,
+				"density_mod_depth": 0.0,
+				"velocity_amount": 0.6,
+				"exciter_level": 1.0,
+				"bow_pressure": 0.5,
+				"bow_pressure_mod_depth": 0.0,
+				"bow_speed": 0.5,
+				"bow_speed_mod_depth": 0.0
+			},
+			"position_x": 528.0,
+			"position_y": 816.0
+		},
+		"Chorus_Shimmer": {
+			"type": "NodeChorus",
+			"params": {
+				"rate_hz": 0.4,
+				"depth_ms": 2.0,
+				"delay_ms": 9.0,
+				"mix": 0.18,
+				"feedback": 0.0
+			},
+			"position_x": 1392.0,
+			"position_y": 816.0
+		},
+		"Reverb_Plate": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 3,
+				"size": 0.5,
+				"decay": 0.55,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.2
+			},
+			"position_x": 1824.0,
+			"position_y": 816.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 0.496
+			},
+			"position_x": 2256.0,
+			"position_y": 816.0
+		},
+		"ADSR_TwelveEase": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1.0,
+				"decay_ms": 1.0,
+				"sustain_lvl": 1.0,
+				"release_ms": 10000.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 960.0,
+			"position_y": 816.0
+		},
+		"Math_KeyHeight": {
+			"type": "NodeMath",
+			"params": {
+				"operator": 3,
+				"scale": 0.01,
+				"value": 10.0
+			},
+			"position_x": 528.0,
+			"position_y": 1584.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Resonator_Twelve",
+			"to_port": 2
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Resonator_Twelve",
+			"to_port": 5
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Resonator_Twelve",
+			"to_port": 4
+		},
+		{
+			"from_node": "ADSR_TwelveEase",
+			"from_port": 0,
+			"to_node": "Chorus_Shimmer",
+			"to_port": 0
+		},
+		{
+			"from_node": "Chorus_Shimmer",
+			"from_port": 0,
+			"to_node": "Reverb_Plate",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Plate",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_TwelveEase",
+			"to_port": 1
+		},
+		{
+			"from_node": "Resonator_Twelve",
+			"from_port": 1,
+			"to_node": "ADSR_TwelveEase",
+			"to_port": 0
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Math_KeyHeight",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "Math_KeyHeight",
+			"source_port": 0,
+			"target_node": "ADSR_TwelveEase",
+			"target_port": 6,
+			"depth": -0.06,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -0.6,
+			"max_value": 0.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "level by key",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}

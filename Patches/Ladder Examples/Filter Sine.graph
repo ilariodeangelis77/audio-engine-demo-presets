@@ -1,0 +1,139 @@
+{
+	"version": 1,
+	"max_voices": 1,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"preset": {
+		"format": 1,
+		"id": "e218a158-013d-5dc1-aa1a-6534e76f3d27",
+		"kind": "patch",
+		"name": "Filter Sine",
+		"author": "Ilario De Angelis",
+		"description": "The filter played as an oscillator: nothing goes into the Ladder, its Resonance is at 100 % so the loop sings a near-sine at the Cutoff, and MIDI In's Note goes into its Note input with Key at 100 %. The Cutoff sits at middle C, so the sine plays every key in tune. One voice, legato.",
+		"category": "Lead",
+		"tags": [
+			"Clean",
+			"Mono",
+			"Legato",
+			"Analog-style",
+			"Retro"
+		],
+		"created": "2026-12-17T00:00:00Z",
+		"modified": "2026-12-17T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"MIDIIn_Keys": {
+			"type": "NodeMIDIIn",
+			"params": {
+				"bend_range": 2.0
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"Ladder_Sine": {
+			"type": "NodeLadder",
+			"params": {
+				"model": 0,
+				"cutoff": 261.6256,
+				"cutoff_mod_depth": 0.0,
+				"resonance": 1.0,
+				"resonance_mod_depth": 0.0,
+				"drive": 0.0,
+				"drive_mod_depth": 0.0,
+				"slope": 3,
+				"key": 1.0,
+				"bias": 0.0,
+				"bass": 1
+			},
+			"position_x": 528.0,
+			"position_y": 624.0
+		},
+		"ADSR_Amp": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 8.0,
+				"decay_ms": 250.0,
+				"sustain_lvl": 0.8,
+				"release_ms": 300.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 960.0,
+			"position_y": 816.0
+		},
+		"Delay_Echo": {
+			"type": "NodeDelay",
+			"params": {
+				"interval": 450.0,
+				"feedback": 0.3,
+				"mix": 0.18
+			},
+			"position_x": 1392.0,
+			"position_y": 816.0
+		},
+		"Reverb_Hall": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 2,
+				"size": 0.6,
+				"decay": 0.55,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.2
+			},
+			"position_x": 1824.0,
+			"position_y": 816.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 0.266
+			},
+			"position_x": 2256.0,
+			"position_y": 816.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 1,
+			"to_node": "ADSR_Amp",
+			"to_port": 1
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 6,
+			"to_node": "Ladder_Sine",
+			"to_port": 1
+		},
+		{
+			"from_node": "Ladder_Sine",
+			"from_port": 0,
+			"to_node": "ADSR_Amp",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Amp",
+			"from_port": 0,
+			"to_node": "Delay_Echo",
+			"to_port": 0
+		},
+		{
+			"from_node": "Delay_Echo",
+			"from_port": 0,
+			"to_node": "Reverb_Hall",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Hall",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": []
+}

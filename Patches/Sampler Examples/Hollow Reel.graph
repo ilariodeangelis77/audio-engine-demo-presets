@@ -1,0 +1,271 @@
+{
+	"version": 1,
+	"max_voices": 8,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"preset": {
+		"format": 1,
+		"id": "7d5059a7-3ad2-5869-9ab1-5a1fd79c28b9",
+		"kind": "patch",
+		"name": "Hollow Reel",
+		"author": "Ilario De Angelis",
+		"description": "A two-second pad on a loop whose ends are blended into each other, played over the keyboard as an old tape instrument is. Velocity moves the start: a soft key begins in the attack, a hard one further in, where the filter has opened. An ADSR ends the notes (Play Envelope), and the Ladder rounds them off.",
+		"category": "Pad",
+		"tags": [
+			"Warm",
+			"Poly",
+			"Evolving",
+			"Retro",
+			"Velocity"
+		],
+		"created": "2026-12-22T00:00:00Z",
+		"modified": "2026-12-22T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"file_refs": [
+		{
+			"path": "../../Samples/reel.wav",
+			"sha256": "51b3dacf1db592993cdd2406f2b48d3a06705c6e661790234474ff6cfcc78c08",
+			"size": 201712
+		}
+	],
+	"nodes": {
+		"MIDIIn_Keys": {
+			"type": "NodeMIDIIn",
+			"params": {
+				"bend_range": 2.0
+			},
+			"position_x": 96.0,
+			"position_y": 480.0
+		},
+		"Sampler_Reel": {
+			"type": "NodeSampler",
+			"params": {
+				"sample_file": "../../Samples/reel.wav",
+				"zones": [],
+				"map_name": "",
+				"map_note": "",
+				"root": 48.0,
+				"transpose": 0.0,
+				"transpose_mod_depth": 0.0,
+				"fine": 0.0,
+				"track": 0,
+				"start": 0.0,
+				"start_mod_depth": 0.0,
+				"end": 1.0,
+				"loop": 1,
+				"loop_start": 0.4,
+				"loop_end": 0.98,
+				"loop_crossfade": 0.45,
+				"direction": 0,
+				"play": 2,
+				"release": 10.0,
+				"velocity_amount": 0.4,
+				"level": 0.7,
+				"level_mod_depth": 0.0
+			},
+			"position_x": 528.0,
+			"position_y": 432.0
+		},
+		"ADSR_KeyDown": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1.0,
+				"decay_ms": 1.0,
+				"sustain_lvl": 1.0,
+				"release_ms": 1.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 528.0,
+			"position_y": 1296.0
+		},
+		"SampleHold_Velocity": {
+			"type": "NodeSampleHold",
+			"params": {
+				"mode": 0,
+				"polarity": 0,
+				"seed": 1
+			},
+			"position_x": 960.0,
+			"position_y": 1296.0
+		},
+		"Ladder_Tone": {
+			"type": "NodeLadder",
+			"params": {
+				"model": 0,
+				"cutoff": 1400.0,
+				"cutoff_mod_depth": 0.0,
+				"resonance": 0.3,
+				"resonance_mod_depth": 0.0,
+				"drive": 3.0,
+				"drive_mod_depth": 0.0,
+				"slope": 3,
+				"key": 0.5,
+				"bias": 0.0,
+				"bass": 1
+			},
+			"position_x": 960.0,
+			"position_y": 432.0
+		},
+		"ADSR_Amp": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 90.0,
+				"decay_ms": 800.0,
+				"sustain_lvl": 0.8,
+				"release_ms": 900.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 864.0
+		},
+		"Chorus_Tape": {
+			"type": "NodeChorus",
+			"params": {
+				"rate_hz": 0.35,
+				"depth_ms": 2.0,
+				"delay_ms": 14.0,
+				"mix": 0.2,
+				"feedback": 0.0
+			},
+			"position_x": 1824.0,
+			"position_y": 864.0
+		},
+		"Reverb_Hall": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 2,
+				"size": 0.6,
+				"decay": 0.55,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.22
+			},
+			"position_x": 2256.0,
+			"position_y": 864.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 0.45
+			},
+			"position_x": 2688.0,
+			"position_y": 864.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Sampler_Reel",
+			"to_port": 1
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Sampler_Reel",
+			"to_port": 2
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Sampler_Reel",
+			"to_port": 4
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_KeyDown",
+			"to_port": 1
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 2,
+			"to_node": "SampleHold_Velocity",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_KeyDown",
+			"from_port": 0,
+			"to_node": "SampleHold_Velocity",
+			"to_port": 1
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Amp",
+			"to_port": 1
+		},
+		{
+			"from_node": "Sampler_Reel",
+			"from_port": 0,
+			"to_node": "Ladder_Tone",
+			"to_port": 0
+		},
+		{
+			"from_node": "Ladder_Tone",
+			"from_port": 0,
+			"to_node": "ADSR_Amp",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Amp",
+			"from_port": 0,
+			"to_node": "Chorus_Tape",
+			"to_port": 0
+		},
+		{
+			"from_node": "Chorus_Tape",
+			"from_port": 0,
+			"to_node": "Reverb_Hall",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Hall",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "SampleHold_Velocity",
+			"source_port": 0,
+			"target_node": "Sampler_Reel",
+			"target_port": 6,
+			"depth": 0.3,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 0.3,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "velocity start",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}

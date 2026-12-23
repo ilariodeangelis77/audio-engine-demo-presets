@@ -6,7 +6,7 @@
 	"description": "The example library of the Audio Engine preset manager, made real: patches, snippets and module presets built only from the engine's own modules.",
 	"homepage": "https://github.com/ilariodeangelis77/audio-engine-demo-presets",
 	"license": "CC-BY-4.0",
-	"updated": "2026-12-13T16:17:49Z",
+	"updated": "2026-12-23T15:00:40Z",
 	"presets": [
 		{
 			"path": "Module Presets/Glacial Drift.graph",
@@ -68,6 +68,195 @@
 			"tags": [
 				"Soft",
 				"Evolving"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Capture Examples/Three Boxes.graph",
+			"id": "b18f105d-d91a-515e-8993-783a8e06251d",
+			"version": 1,
+			"sha256": "fc10ec9489fc6a53002a379988e0fe4df4609cf6b9d14930b2c831ab0a82c5ea",
+			"size": 9514,
+			"kind": "patch",
+			"name": "Three Boxes",
+			"category": "Lead",
+			"tags": [
+				"Dirty",
+				"Mono",
+				"Bright"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0",
+			"requires": [
+				"9367f1239e4135f265b968dd3f8a982bf1ece4c44adad2f2ad94f678a390d1c4",
+				"4ebb9586dc46e0843e2285ddc3424c483a88bad3187e5618481c625fd8cb129c",
+				"8ee081c9f01d1f758ba609d244e6e7287b2c866c775274000010441c437dca9c"
+			]
+		},
+		{
+			"path": "Patches/Distortion Examples/Crushed Arp.graph",
+			"id": "0e95e78e-356c-5cb8-bf85-64562aad5f31",
+			"version": 1,
+			"sha256": "f1652ba6f3cbbb05aeeb407ca25d42fcb55e74ed7be5bef254a6f6c8cc77404e",
+			"size": 7422,
+			"kind": "patch",
+			"name": "Crushed Arp",
+			"category": "Arp & Sequence",
+			"tags": [
+				"Dirty",
+				"Rhythmic",
+				"Tempo-synced",
+				"Mono",
+				"Retro"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Distortion Examples/Driven Keys.graph",
+			"id": "5f554543-857b-5567-a375-758e6cd44fc8",
+			"version": 1,
+			"sha256": "39a90aff97c5685210e1c1b8695c137aef1ad20636b806c84d4471f70da79d7d",
+			"size": 5621,
+			"kind": "patch",
+			"name": "Driven Keys",
+			"category": "Keys",
+			"tags": [
+				"Warm",
+				"Dirty",
+				"Poly",
+				"Velocity",
+				"Analog-style"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Distortion Examples/Folded Sine.graph",
+			"id": "e42acea4-90a5-5123-9d71-468a816b75ee",
+			"version": 1,
+			"sha256": "c467d7105ef481edc581e20c8c463bec4a6fca463240ca73ddb074dbbbe05377",
+			"size": 6006,
+			"kind": "patch",
+			"name": "Folded Sine",
+			"category": "Lead",
+			"tags": [
+				"Bright",
+				"Evolving",
+				"Poly",
+				"Analog-style"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Distortion Examples/Fuzz Lead.graph",
+			"id": "96367e35-1e61-51c9-9eb0-789af5e0ecbd",
+			"version": 1,
+			"sha256": "7073ed67f7191ceaf22fb25cb256fbaecf39dc1aec939aecf1b77ce8caadbcc3",
+			"size": 5510,
+			"kind": "patch",
+			"name": "Fuzz Lead",
+			"category": "Lead",
+			"tags": [
+				"Aggressive",
+				"Dirty",
+				"Mono",
+				"Legato",
+				"Mod wheel",
+				"Retro"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Distortion Examples/Tube Bass.graph",
+			"id": "c1a0ffff-f958-5158-8180-3dbe920e6cba",
+			"version": 1,
+			"sha256": "ca557c91ba1c4354a278b07c1d25398999b5d672642e99584abdda963f1ec351",
+			"size": 3666,
+			"kind": "patch",
+			"name": "Tube Bass",
+			"category": "Bass",
+			"tags": [
+				"Warm",
+				"Dirty",
+				"Mono",
+				"Analog-style"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Dynamics Examples/Glued Chords.graph",
+			"id": "28c5323b-7516-560d-a67b-9103ae6fcdcf",
+			"version": 1,
+			"sha256": "27dcceed1de00fe1eccfb382af18f0a212e1b240e782879f7d0b5e1c367f12a0",
+			"size": 5987,
+			"kind": "patch",
+			"name": "Glued Chords",
+			"category": "Keys",
+			"tags": [
+				"Warm",
+				"Poly",
+				"Wide",
+				"Analog-style"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Dynamics Examples/Pumping Pad.graph",
+			"id": "4bf74196-4f3d-5fe4-b658-ef7c2d4d1e69",
+			"version": 1,
+			"sha256": "7c2e6cba9c3ada1eaa7a54896e9e1e2211c289084b7843c2de0798e523608325",
+			"size": 9233,
+			"kind": "patch",
+			"name": "Pumping Pad",
+			"category": "Pad",
+			"tags": [
+				"Rhythmic",
+				"Tempo-synced",
+				"Wide",
+				"Evolving",
+				"Warm"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Dynamics Examples/Squashed Drums.graph",
+			"id": "ebd1ac9f-95bd-57fc-8d40-5febcfaa3581",
+			"version": 1,
+			"sha256": "22366b628386a81e14f5ade35b3b5b324e6a2bc1495d4bfde072df833f620203",
+			"size": 8769,
+			"kind": "patch",
+			"name": "Squashed Drums",
+			"category": "Drum & Percussion",
+			"tags": [
+				"Rhythmic",
+				"Tempo-synced",
+				"Aggressive",
+				"Punchy"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Dynamics Examples/Talking Bass.graph",
+			"id": "07540f86-5551-586c-81fb-7899f076e609",
+			"version": 1,
+			"sha256": "c63f1d38b448f7ccdc03ffb08f5dcc2ef1d870bff085b164a29bd13eb8b55233",
+			"size": 5349,
+			"kind": "patch",
+			"name": "Talking Bass",
+			"category": "Bass",
+			"tags": [
+				"Dirty",
+				"Mono",
+				"Evolving",
+				"Analog-style"
 			],
 			"author": "Ilario De Angelis",
 			"license": "CC-BY-4.0"
@@ -522,6 +711,238 @@
 			"license": "CC-BY-4.0"
 		},
 		{
+			"path": "Patches/Guitar Examples/Clean Room.graph",
+			"id": "0c36b03a-d848-5b0a-a015-6936620a7946",
+			"version": 1,
+			"sha256": "b79a49e7145f593ddb69223d9c1eda14ae141d29251941a6bdd2de53a2831cb5",
+			"size": 27817,
+			"kind": "patch",
+			"name": "Clean Room",
+			"category": "FX & Texture",
+			"tags": [
+				"Guitar",
+				"Clean",
+				"Warm"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Guitar Examples/Edge of Breakup.graph",
+			"id": "e17c46a0-c177-593a-9b33-a9e429a57bb9",
+			"version": 1,
+			"sha256": "9039ace34bc56b8abe57e5c1a5969f2c845f2b6c972da950da44c112d695d703",
+			"size": 24618,
+			"kind": "patch",
+			"name": "Edge of Breakup",
+			"category": "FX & Texture",
+			"tags": [
+				"Guitar",
+				"Warm",
+				"Dirty"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Guitar Examples/Guitar and Bass Synth.graph",
+			"id": "03b57afe-3395-57b5-84d8-e765fab7ab4d",
+			"version": 1,
+			"sha256": "30e978f192e2781d8c71b0a8d865af162294da6d2aaa9f05fc9ceeb550f1ef71",
+			"size": 27445,
+			"kind": "patch",
+			"name": "Guitar and Bass Synth",
+			"category": "FX & Texture",
+			"tags": [
+				"Guitar",
+				"Warm",
+				"Dirty",
+				"Mono"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Guitar Examples/Layers.graph",
+			"id": "43352f25-47fe-5bd6-b944-5f8d2a299b4b",
+			"version": 1,
+			"sha256": "39c010bb21ddf08a4060045a8f85d83f477d3a801a914da65adb71d87ec65750",
+			"size": 22767,
+			"kind": "patch",
+			"name": "Layers",
+			"category": "FX & Texture",
+			"tags": [
+				"Guitar",
+				"Evolving",
+				"Ambient",
+				"Clean"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Guitar Examples/Low Tuning.graph",
+			"id": "0e78d513-3069-5be9-83a7-9de370cd2200",
+			"version": 1,
+			"sha256": "edc7d3a480172ed1480294ccaf2eb14449e7b55149a3bc449a74101bdb234cbf",
+			"size": 24828,
+			"kind": "patch",
+			"name": "Low Tuning",
+			"category": "FX & Texture",
+			"tags": [
+				"Guitar",
+				"Aggressive",
+				"Dirty",
+				"Dark"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Guitar Examples/Split Fuzz.graph",
+			"id": "e2f5e66e-3fde-50b6-b2a9-4b7e6bd3ab08",
+			"version": 1,
+			"sha256": "db866f52523ebd3bcc7a310e1261a6a60b16f8bc37c2df97021af058222a973d",
+			"size": 24892,
+			"kind": "patch",
+			"name": "Split Fuzz",
+			"category": "FX & Texture",
+			"tags": [
+				"Guitar",
+				"Aggressive",
+				"Dirty"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Guitar Examples/Swell.graph",
+			"id": "cbb84f0e-f2cf-53ca-abaf-598e6632d05c",
+			"version": 1,
+			"sha256": "47b308d044acee176f1b9a6592c44cef646b7fc2a3d26045669cec8221b9b3f8",
+			"size": 8484,
+			"kind": "patch",
+			"name": "Swell",
+			"category": "FX & Texture",
+			"tags": [
+				"Guitar",
+				"Ambient",
+				"Evolving",
+				"Wide",
+				"Soft"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Guitar Examples/Talking Filter.graph",
+			"id": "5fdf8c9c-a01d-558d-aeb6-cb4b1e34b393",
+			"version": 1,
+			"sha256": "63727f67c776bc2ce8f6c608b79959b0043e2dd54840513db53c1e930c0d14ba",
+			"size": 32429,
+			"kind": "patch",
+			"name": "Talking Filter",
+			"category": "FX & Texture",
+			"tags": [
+				"Guitar",
+				"Dirty",
+				"Aggressive"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Guitar Examples/Tight Rhythm.graph",
+			"id": "5dda2657-ad95-5f35-81ef-04a655569ce6",
+			"version": 1,
+			"sha256": "ea1c368bcacaf3bd29f9373015ff97241a0237a3d23b07fb3cda13da2f23ad90",
+			"size": 29547,
+			"kind": "patch",
+			"name": "Tight Rhythm",
+			"category": "FX & Texture",
+			"tags": [
+				"Guitar",
+				"Aggressive",
+				"Dirty",
+				"Wide"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Guitar Examples/Two Amps.graph",
+			"id": "fa1b2e2a-9680-5b5d-b8f0-687edeec3332",
+			"version": 1,
+			"sha256": "e73b671ce379f798e647a89485766ebdb7f8d55522428def2d14b975bde906c3",
+			"size": 35628,
+			"kind": "patch",
+			"name": "Two Amps",
+			"category": "FX & Texture",
+			"tags": [
+				"Guitar",
+				"Wide",
+				"Dirty"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Ladder Examples/Acid Line.graph",
+			"id": "05a320fe-a315-50b7-b585-0c89c2340e02",
+			"version": 1,
+			"sha256": "e324af416fb1c88e88e5c6a86227e1f9c82f8a4c3ce2b113646331e80f9fa72d",
+			"size": 8285,
+			"kind": "patch",
+			"name": "Acid Line",
+			"category": "Bass",
+			"tags": [
+				"Aggressive",
+				"Rhythmic",
+				"Mono",
+				"Analog-style",
+				"Retro"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Ladder Examples/Filter Sine.graph",
+			"id": "e218a158-013d-5dc1-aa1a-6534e76f3d27",
+			"version": 1,
+			"sha256": "ac50fb080a5b7ac35edc18ed25d66b0f3e76ea252ebd33583788c8a3fc7bf50e",
+			"size": 2797,
+			"kind": "patch",
+			"name": "Filter Sine",
+			"category": "Lead",
+			"tags": [
+				"Clean",
+				"Mono",
+				"Legato",
+				"Analog-style",
+				"Retro"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Ladder Examples/Screaming Sweep.graph",
+			"id": "f5f2fe90-2508-5b3e-8f40-6509b5c6132e",
+			"version": 1,
+			"sha256": "e9bb5d6093ab018cb99c309ba86dfc2d8cf8ace4776f2b95260e961156e51b88",
+			"size": 5348,
+			"kind": "patch",
+			"name": "Screaming Sweep",
+			"category": "Lead",
+			"tags": [
+				"Aggressive",
+				"Evolving",
+				"Poly",
+				"Analog-style"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
 			"path": "Patches/Lodestone Studies/Comet Pluck.graph",
 			"id": "30d5fb4f-90b9-5164-b9b5-d3477034da16",
 			"version": 2,
@@ -611,6 +1032,300 @@
 				"Wide",
 				"Ambient",
 				"Lodestone"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Modelled Examples/Bowed Cello.graph",
+			"id": "8a2d53bb-e231-5bba-b676-dd26ac624f3c",
+			"version": 1,
+			"sha256": "cb68c3484404c1001884dc315c8299b089a8aab8540b417ad97053efe8875e3d",
+			"size": 4135,
+			"kind": "patch",
+			"name": "Bowed Cello",
+			"category": "Strings",
+			"tags": [
+				"Warm",
+				"Evolving",
+				"Poly",
+				"Velocity",
+				"Physical"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Modelled Examples/Bowed Glass.graph",
+			"id": "e97f4ad8-9756-5e3d-b201-f21fb32e774a",
+			"version": 1,
+			"sha256": "0ba9c13ed04c8e2b9fc55a3cf427e0106cd0bffdeafc6232cc3020449f0e3ba7",
+			"size": 4122,
+			"kind": "patch",
+			"name": "Bowed Glass",
+			"category": "Drone & Atmosphere",
+			"tags": [
+				"Dark",
+				"Evolving",
+				"Cinematic",
+				"Physical"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Modelled Examples/Bowed Rust.graph",
+			"id": "ed704bb1-226f-5e4b-9aaa-6b547e24e08e",
+			"version": 1,
+			"sha256": "f82dee0c3db0daa728388e647d6253a2346235e4fcdb2f3971c3d65008306e64",
+			"size": 5085,
+			"kind": "patch",
+			"name": "Bowed Rust",
+			"category": "Drone & Atmosphere",
+			"tags": [
+				"Dark",
+				"Evolving",
+				"Mono",
+				"Cinematic",
+				"Physical"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Modelled Examples/Breath Flute.graph",
+			"id": "5e4a0a69-292c-5000-a55e-7ca44ba9186e",
+			"version": 1,
+			"sha256": "f8acfca5b7a9a8cb12867b0901dae4e680875edf0e6487f4301d0379fa903f38",
+			"size": 3149,
+			"kind": "patch",
+			"name": "Breath Flute",
+			"category": "Brass & Wind",
+			"tags": [
+				"Soft",
+				"Poly",
+				"Noise",
+				"Physical"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Modelled Examples/Driven Steel.graph",
+			"id": "958d9281-002c-5291-bdb6-4b255a050f6a",
+			"version": 1,
+			"sha256": "71919c27817ea5d5693a6099a35c615922f64bb7c1113e29e4c858e9601d16c6",
+			"size": 3654,
+			"kind": "patch",
+			"name": "Driven Steel",
+			"category": "Lead",
+			"tags": [
+				"Aggressive",
+				"Dirty",
+				"Poly",
+				"Physical"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Modelled Examples/Gamelan Machine.graph",
+			"id": "977987a9-6ae3-5e7c-85a3-8d9d57db5c92",
+			"version": 1,
+			"sha256": "e1df2c72246df4d94f12cd19bb2034d812385fb76be22284b1ee16fd80d0baa9",
+			"size": 6612,
+			"kind": "patch",
+			"name": "Gamelan Machine",
+			"category": "Arp & Sequence",
+			"tags": [
+				"Bright",
+				"Rhythmic",
+				"Mono",
+				"Physical"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Modelled Examples/Karplus by Hand.graph",
+			"id": "53261046-ffa5-5f0f-9f27-069f55a68249",
+			"version": 1,
+			"sha256": "d928aae73f748cc60e1b86188bbacb6f2ef54412e3274faf15895abb25286b28",
+			"size": 3767,
+			"kind": "patch",
+			"name": "Karplus by Hand",
+			"category": "Pluck",
+			"tags": [
+				"Bright",
+				"Poly",
+				"Noise",
+				"Physical"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Modelled Examples/Marimba Hall.graph",
+			"id": "3ade7d06-04be-58b9-b4a7-3aeac8ef5735",
+			"version": 1,
+			"sha256": "b3490d8f397dfda5e15a38c761c7e6918224930eb0cf1d626c4b4a74203db6c5",
+			"size": 5647,
+			"kind": "patch",
+			"name": "Marimba Hall",
+			"category": "Bell & Mallet",
+			"tags": [
+				"Warm",
+				"Poly",
+				"Velocity",
+				"Physical"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Modelled Examples/Nylon Guitar.graph",
+			"id": "90cea35d-10ca-5fb8-b6a1-c435703bd6fb",
+			"version": 1,
+			"sha256": "b5cbbd1821c03366ceb0972576d473eac1e3e0679289309eb665ae0ca6b69ec0",
+			"size": 4531,
+			"kind": "patch",
+			"name": "Nylon Guitar",
+			"category": "Pluck",
+			"tags": [
+				"Warm",
+				"Soft",
+				"Poly",
+				"Velocity",
+				"Physical"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Modelled Examples/Rain on a Plate.graph",
+			"id": "9f2cb8a9-2bda-5de8-af01-a853f3d235b3",
+			"version": 1,
+			"sha256": "57ea7be7a26588ee6c1703934d0da7c0dd0a6e6af606577c570ca2e63b322292",
+			"size": 2912,
+			"kind": "patch",
+			"name": "Rain on a Plate",
+			"category": "FX & Texture",
+			"tags": [
+				"Evolving",
+				"Ambient",
+				"Noise",
+				"Physical"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Modelled Examples/Sitar Buzz.graph",
+			"id": "52ce4b5c-6bbc-5a89-b736-f5a7fff1b3d6",
+			"version": 1,
+			"sha256": "02262f41255f9228a41550af61dc3b90de61b9b59348066dcbb1c3219dc4a411",
+			"size": 3425,
+			"kind": "patch",
+			"name": "Sitar Buzz",
+			"category": "Pluck",
+			"tags": [
+				"Bright",
+				"Dirty",
+				"Poly",
+				"Physical"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Modelled Examples/Sympathetic Strings.graph",
+			"id": "be944748-44a5-5f13-b048-a20a6cb283ce",
+			"version": 1,
+			"sha256": "23a58863b20bf7ed37867d884ea29361c874fa6c8022d27ae21f116008dc8e22",
+			"size": 4239,
+			"kind": "patch",
+			"name": "Sympathetic Strings",
+			"category": "Pad",
+			"tags": [
+				"Warm",
+				"Wide",
+				"Poly",
+				"Chord",
+				"Physical"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Modelled Examples/Tension Toms.graph",
+			"id": "27a1cb86-3cd2-5d61-91b0-8422fbcc2e90",
+			"version": 1,
+			"sha256": "d7bbaded3404c4b4f2f5fd2b48a2f4a773025ee76d289c2f34d63d8f24bb24c8",
+			"size": 2918,
+			"kind": "patch",
+			"name": "Tension Toms",
+			"category": "Drum & Percussion",
+			"tags": [
+				"Warm",
+				"Poly",
+				"Velocity",
+				"Physical"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Modelled Examples/Tine Keys.graph",
+			"id": "be5523df-6a6c-5426-a78a-1088b17deac6",
+			"version": 1,
+			"sha256": "412373ee1301b9e2bbd1454c92abe95cf0b3873fb8b20c8281da80bc3e375a84",
+			"size": 3231,
+			"kind": "patch",
+			"name": "Tine Keys",
+			"category": "Keys",
+			"tags": [
+				"Warm",
+				"Poly",
+				"Velocity",
+				"Retro",
+				"Physical"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Modelled Examples/Tubular Bells.graph",
+			"id": "8ac191d4-106f-59b8-9d78-1466c0c84138",
+			"version": 1,
+			"sha256": "481bffbbdf643a091660ee471d7c8e9d5eaa1a83aee778c0c053bc5b263be1da",
+			"size": 2899,
+			"kind": "patch",
+			"name": "Tubular Bells",
+			"category": "Bell & Mallet",
+			"tags": [
+				"Bright",
+				"Poly",
+				"Cinematic",
+				"Physical"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"path": "Patches/Modelled Examples/Twelve String.graph",
+			"id": "f888bdba-24bd-5474-af39-02a45da2b47e",
+			"version": 1,
+			"sha256": "f5710e5c84db8f07726b2973ce8b77a989772e65836a123308c49d680b5b36fe",
+			"size": 4844,
+			"kind": "patch",
+			"name": "Twelve String",
+			"category": "Pluck",
+			"tags": [
+				"Bright",
+				"Wide",
+				"Poly",
+				"Chord",
+				"Physical"
 			],
 			"author": "Ilario De Angelis",
 			"license": "CC-BY-4.0"
@@ -1445,6 +2160,121 @@
 			"license": "CC-BY-4.0"
 		},
 		{
+			"path": "Patches/Sampler Examples/Backwards Bells.graph",
+			"id": "0bd1e1a6-a2ee-5209-92fb-052ab9f7d17a",
+			"version": 1,
+			"sha256": "7420c535968dd35287859757e9b1be00a735f1823c75c18d8632ee13fc308af5",
+			"size": 2649,
+			"kind": "patch",
+			"name": "Backwards Bells",
+			"category": "Bell & Mallet",
+			"tags": [
+				"Poly",
+				"Cinematic",
+				"Evolving",
+				"Bright"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0",
+			"requires": [
+				"7c439fcb836018181ed6bd2556cb64ccbb2153d68acc6441b262f1d0c9712565"
+			]
+		},
+		{
+			"path": "Patches/Sampler Examples/Dust Break.graph",
+			"id": "de48c42b-acb4-558e-b9c7-46b2e6cb6fde",
+			"version": 1,
+			"sha256": "467e557fd8c434582220000e1a91c51b620ae9e9710b110b4412b5d8f4ed9310",
+			"size": 7951,
+			"kind": "patch",
+			"name": "Dust Break",
+			"category": "Drum & Percussion",
+			"tags": [
+				"Rhythmic",
+				"Tempo-synced",
+				"Dirty",
+				"Punchy"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0",
+			"requires": [
+				"2e21ec8ebdfdc599ba7dca2a97f8866754f19b834ccb7af382082f3456352412",
+				"a850ba450dd8ca790861168e4ecbeeb5acfe538debaf405c0ec35403859b594f",
+				"f8a2809e53296fc040aac57b7e66da563bf3788b26f8ad4720e459fb44a18167"
+			]
+		},
+		{
+			"path": "Patches/Sampler Examples/Hollow Reel.graph",
+			"id": "7d5059a7-3ad2-5869-9ab1-5a1fd79c28b9",
+			"version": 1,
+			"sha256": "46a8333826c9016cdbcc1e3f9971334fb47918fac4070bc7958f083545086d5c",
+			"size": 5538,
+			"kind": "patch",
+			"name": "Hollow Reel",
+			"category": "Pad",
+			"tags": [
+				"Warm",
+				"Poly",
+				"Evolving",
+				"Retro",
+				"Velocity"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0",
+			"requires": [
+				"51b3dacf1db592993cdd2406f2b48d3a06705c6e661790234474ff6cfcc78c08"
+			]
+		},
+		{
+			"path": "Patches/Sampler Examples/Rust Cloud.graph",
+			"id": "35a3f9bc-71bb-56ea-81ca-96ba50cff0ad",
+			"version": 1,
+			"sha256": "83f535eb1ebce837a81c07785516c1180977cf822c5941131e23823e036b6f31",
+			"size": 6079,
+			"kind": "patch",
+			"name": "Rust Cloud",
+			"category": "Drone & Atmosphere",
+			"tags": [
+				"Evolving",
+				"Generative",
+				"Dark",
+				"Wide"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0",
+			"requires": [
+				"51b3dacf1db592993cdd2406f2b48d3a06705c6e661790234474ff6cfcc78c08"
+			]
+		},
+		{
+			"path": "Patches/Sampler Examples/Struck Glass.graph",
+			"id": "148fb014-a760-5a24-aa22-5062877f7bca",
+			"version": 1,
+			"sha256": "e703ac6c294adb86d0a850349388665ff75cd2cdd5ad52e09820906030934d37",
+			"size": 6165,
+			"kind": "patch",
+			"name": "Struck Glass",
+			"category": "Bell & Mallet",
+			"tags": [
+				"Bright",
+				"Poly",
+				"Velocity",
+				"Physical"
+			],
+			"author": "Ilario De Angelis",
+			"license": "CC-BY-4.0",
+			"requires": [
+				"dff4a63e5e0428b47680eee22ac7a25e2dcdcc68e6226c02bce65622e6a39aa8",
+				"3f2614202329d457d2f199b79db63999ce0495e3ca37ac0ddd788a69f1462359",
+				"536bcac6a5e763d58dc2fe53bf7c11167905e80d6107fdb5b5239929ade9598a",
+				"7f843a04d8861ad20aec68d9ee087d545862d6a5fd652f867998c18e5f74b093",
+				"773eae61ad967b28110e2e88031a3ffb8fa3052eeee2cbb32cb5e3b9286aa79d",
+				"3975e84c10de6298431073fb1e27693023cabaf3c1fe2b3b7829f4ca6283fa57",
+				"56762661c7e2e6752ac1367247cc1316ed03586f7951d3398578793da29fd727",
+				"5123d804c1e81c1134f02e5e6533cf47d099af6ba90acd8cc0ad005155fb3d94"
+			]
+		},
+		{
 			"path": "Patches/Tape & Dust/Dust Halo.graph",
 			"id": "309e892c-d080-59d0-8251-aaf33422ee81",
 			"version": 2,
@@ -1551,7 +2381,136 @@
 			"license": "CC-BY-4.0"
 		}
 	],
-	"files": [],
+	"files": [
+		{
+			"sha256": "9367f1239e4135f265b968dd3f8a982bf1ece4c44adad2f2ad94f678a390d1c4",
+			"size": 10338,
+			"name": "Small Box.nam",
+			"kind": "capture",
+			"path": "Captures/Small Box.nam",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"sha256": "4ebb9586dc46e0843e2285ddc3424c483a88bad3187e5618481c625fd8cb129c",
+			"size": 11534,
+			"name": "Tall Box.nam",
+			"kind": "capture",
+			"path": "Captures/Tall Box.nam",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"sha256": "8ee081c9f01d1f758ba609d244e6e7287b2c866c775274000010441c437dca9c",
+			"size": 8007,
+			"name": "Pocket Radio.nam",
+			"kind": "capture",
+			"path": "Captures/Pocket Radio.nam",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"sha256": "7c439fcb836018181ed6bd2556cb64ccbb2153d68acc6441b262f1d0c9712565",
+			"size": 153688,
+			"name": "bell.wav",
+			"kind": "sample",
+			"path": "Samples/bell.wav",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"sha256": "2e21ec8ebdfdc599ba7dca2a97f8866754f19b834ccb7af382082f3456352412",
+			"size": 32728,
+			"name": "kick.wav",
+			"kind": "sample",
+			"path": "Samples/kick.wav",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"sha256": "a850ba450dd8ca790861168e4ecbeeb5acfe538debaf405c0ec35403859b594f",
+			"size": 28888,
+			"name": "snare.wav",
+			"kind": "sample",
+			"path": "Samples/snare.wav",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"sha256": "f8a2809e53296fc040aac57b7e66da563bf3788b26f8ad4720e459fb44a18167",
+			"size": 8728,
+			"name": "hat.wav",
+			"kind": "sample",
+			"path": "Samples/hat.wav",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"sha256": "51b3dacf1db592993cdd2406f2b48d3a06705c6e661790234474ff6cfcc78c08",
+			"size": 201712,
+			"name": "reel.wav",
+			"kind": "sample",
+			"path": "Samples/reel.wav",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"sha256": "dff4a63e5e0428b47680eee22ac7a25e2dcdcc68e6226c02bce65622e6a39aa8",
+			"size": 59608,
+			"name": "glass_60_soft_1.wav",
+			"kind": "sample",
+			"path": "Samples/glass_60_soft_1.wav",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"sha256": "3f2614202329d457d2f199b79db63999ce0495e3ca37ac0ddd788a69f1462359",
+			"size": 59608,
+			"name": "glass_60_soft_2.wav",
+			"kind": "sample",
+			"path": "Samples/glass_60_soft_2.wav",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"sha256": "536bcac6a5e763d58dc2fe53bf7c11167905e80d6107fdb5b5239929ade9598a",
+			"size": 59608,
+			"name": "glass_60_hard_1.wav",
+			"kind": "sample",
+			"path": "Samples/glass_60_hard_1.wav",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"sha256": "7f843a04d8861ad20aec68d9ee087d545862d6a5fd652f867998c18e5f74b093",
+			"size": 59608,
+			"name": "glass_60_hard_2.wav",
+			"kind": "sample",
+			"path": "Samples/glass_60_hard_2.wav",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"sha256": "773eae61ad967b28110e2e88031a3ffb8fa3052eeee2cbb32cb5e3b9286aa79d",
+			"size": 59608,
+			"name": "glass_72_soft_1.wav",
+			"kind": "sample",
+			"path": "Samples/glass_72_soft_1.wav",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"sha256": "3975e84c10de6298431073fb1e27693023cabaf3c1fe2b3b7829f4ca6283fa57",
+			"size": 59608,
+			"name": "glass_72_soft_2.wav",
+			"kind": "sample",
+			"path": "Samples/glass_72_soft_2.wav",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"sha256": "56762661c7e2e6752ac1367247cc1316ed03586f7951d3398578793da29fd727",
+			"size": 59608,
+			"name": "glass_72_hard_1.wav",
+			"kind": "sample",
+			"path": "Samples/glass_72_hard_1.wav",
+			"license": "CC-BY-4.0"
+		},
+		{
+			"sha256": "5123d804c1e81c1134f02e5e6533cf47d099af6ba90acd8cc0ad005155fb3d94",
+			"size": 59608,
+			"name": "glass_72_hard_2.wav",
+			"kind": "sample",
+			"path": "Samples/glass_72_hard_2.wav",
+			"license": "CC-BY-4.0"
+		}
+	],
 	"art": {
 		"tile": {
 			"path": "art/tile.png",
@@ -1571,6 +2530,84 @@
 		"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
 	},
 	"packs": [
+		{
+			"id": "capture-examples",
+			"name": "Capture Examples",
+			"description": "One Neural Processor that holds three captures, which come with the pack.",
+			"folders": [
+				"Patches/Capture Examples"
+			],
+			"art": {
+				"tile": {
+					"path": "packs/capture-examples/tile.png",
+					"sha256": "29e8d342a6699c6fc86871a5dcd5627bdada7901f841324015f80e2deb9b224e",
+					"size": 56782
+				},
+				"banner": {
+					"path": "packs/capture-examples/banner.png",
+					"sha256": "f810b204daeed8faf9268b78f23436388a1dd1c5db4bdac2263f0701fb201ccc",
+					"size": 122520,
+					"focus": [
+						0.71875,
+						0.5
+					]
+				},
+				"accent": "#d9645a",
+				"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
+			}
+		},
+		{
+			"id": "distortion-examples",
+			"name": "Distortion Examples",
+			"description": "The Distortion's curves on keys, a bass, a lead and an arpeggio.",
+			"folders": [
+				"Patches/Distortion Examples"
+			],
+			"art": {
+				"tile": {
+					"path": "packs/distortion-examples/tile.png",
+					"sha256": "dd0f531c940a6e3ef43798f3d51abcde52a787dc99080dc3b585b7e16fd36b07",
+					"size": 64674
+				},
+				"banner": {
+					"path": "packs/distortion-examples/banner.png",
+					"sha256": "f5fbbfc7f91c05c53870814338d2a63357d4938bfa9d2d8fb07220b2e516c1d6",
+					"size": 141237,
+					"focus": [
+						0.71875,
+						0.5
+					]
+				},
+				"accent": "#ed6335",
+				"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
+			}
+		},
+		{
+			"id": "dynamics-examples",
+			"name": "Dynamics Examples",
+			"description": "The Compressor and the Limiter: a pumping pad, glued chords, squashed drums and a talking bass.",
+			"folders": [
+				"Patches/Dynamics Examples"
+			],
+			"art": {
+				"tile": {
+					"path": "packs/dynamics-examples/tile.png",
+					"sha256": "9e46b05f5b75c90248f0ef4a3d85f828694746d0ddef579259ad4fda0528abdc",
+					"size": 39977
+				},
+				"banner": {
+					"path": "packs/dynamics-examples/banner.png",
+					"sha256": "66f1027b5dccd4eefbc4708248c47dc31a050cb5e3d61ee0d13b47b8fbe1cee9",
+					"size": 123318,
+					"focus": [
+						0.6875,
+						0.5
+					]
+				},
+				"accent": "#d08a4e",
+				"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
+			}
+		},
 		{
 			"id": "essentials",
 			"name": "Essentials",
@@ -1676,6 +2713,58 @@
 			}
 		},
 		{
+			"id": "guitar-examples",
+			"name": "Guitar Examples",
+			"description": "Ten patches a guitar plays through, with amps, pedals and cabs built from modules. They need the plugin on an audio track.",
+			"folders": [
+				"Patches/Guitar Examples"
+			],
+			"art": {
+				"tile": {
+					"path": "packs/guitar-examples/tile.png",
+					"sha256": "f5ddce49309ef121059b2950f09859bab1cfd9d9cd96d26c95738a4c67ecb71d",
+					"size": 40156
+				},
+				"banner": {
+					"path": "packs/guitar-examples/banner.png",
+					"sha256": "ba0313fcf2a57abdef1ea12aef546597a050a81c507f0636da1f6b3f56a16ffa",
+					"size": 76103,
+					"focus": [
+						0.71875,
+						0.40625
+					]
+				},
+				"accent": "#d08a4e",
+				"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
+			}
+		},
+		{
+			"id": "ladder-examples",
+			"name": "Ladder Examples",
+			"description": "The Ladder filter: an acid line, a screaming sweep and its own whistle.",
+			"folders": [
+				"Patches/Ladder Examples"
+			],
+			"art": {
+				"tile": {
+					"path": "packs/ladder-examples/tile.png",
+					"sha256": "ade8dec878d8e0861605740fa6936f65cdfb777294100ddf1a932574cafcb2ab",
+					"size": 57268
+				},
+				"banner": {
+					"path": "packs/ladder-examples/banner.png",
+					"sha256": "7777c65e70d28f47d534bc3047f27f8c960e4142e9a4ac7a1a22c7577dd9d4fd",
+					"size": 120062,
+					"focus": [
+						0.71875,
+						0.5
+					]
+				},
+				"accent": "#dbb155",
+				"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
+			}
+		},
+		{
 			"id": "lodestone-studies",
 			"name": "Lodestone Studies",
 			"description": "Patches saved in the Lodestone field: open the Field panel and the stone already moves among their snapshots.",
@@ -1692,6 +2781,32 @@
 					"path": "packs/lodestone-studies/banner.png",
 					"sha256": "d92770a125e3c4d51cde07c532712ec2941fde49c2475650f9aca19ac4dec126",
 					"size": 122876,
+					"focus": [
+						0.71875,
+						0.5
+					]
+				},
+				"accent": "#3fb29c",
+				"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
+			}
+		},
+		{
+			"id": "modelled-examples",
+			"name": "Modelled Examples",
+			"description": "One patch for each way to use the Resonator and the Comb.",
+			"folders": [
+				"Patches/Modelled Examples"
+			],
+			"art": {
+				"tile": {
+					"path": "packs/modelled-examples/tile.png",
+					"sha256": "cd6789d45c7b52e86b74545e6de3e9082a2defbe9536974ebf4e78e3f56136e4",
+					"size": 60403
+				},
+				"banner": {
+					"path": "packs/modelled-examples/banner.png",
+					"sha256": "ec0798f0b95400b9118afc04155cc3d1411339b6bf525ba99d9108bfdc9e759d",
+					"size": 142367,
 					"focus": [
 						0.71875,
 						0.5
@@ -1828,6 +2943,32 @@
 					]
 				},
 				"accent": "#b5cf5a",
+				"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
+			}
+		},
+		{
+			"id": "sampler-examples",
+			"name": "Sampler Examples",
+			"description": "The Sampler on one-shots, loops, a sampled instrument and a cloud of grains. Its samples come with the pack.",
+			"folders": [
+				"Patches/Sampler Examples"
+			],
+			"art": {
+				"tile": {
+					"path": "packs/sampler-examples/tile.png",
+					"sha256": "e5280bd4cd735e1eea8300c3466048fe416d79a91c8aee9ecd7a6dcc2b05a088",
+					"size": 58953
+				},
+				"banner": {
+					"path": "packs/sampler-examples/banner.png",
+					"sha256": "54a17f920d6ffb060d3fb8b9ae4ec25be1069edd148fa00aa228bf828dd89c22",
+					"size": 121722,
+					"focus": [
+						0.71875,
+						0.5
+					]
+				},
+				"accent": "#4fc4d1",
 				"credit": "Original art by Ilario De Angelis, drawn by make_demo_preset_repo.py from shapes and noise"
 			}
 		},

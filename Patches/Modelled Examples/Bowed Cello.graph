@@ -1,0 +1,194 @@
+{
+	"version": 1,
+	"max_voices": 8,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"preset": {
+		"format": 1,
+		"id": "8a2d53bb-e231-5bba-b676-dd26ac624f3c",
+		"kind": "patch",
+		"name": "Bowed Cello",
+		"author": "Ilario De Angelis",
+		"description": "A bowed string: the Bow closes a friction loop with the String while the key is held. Velocity is the bow's speed; an LFO adds a slow vibrato through the Resonator's pitch route.",
+		"category": "Strings",
+		"tags": [
+			"Warm",
+			"Evolving",
+			"Poly",
+			"Velocity",
+			"Physical"
+		],
+		"created": "2026-12-03T00:00:00Z",
+		"modified": "2026-12-03T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"MIDIIn_Keys": {
+			"type": "NodeMIDIIn",
+			"params": {
+				"bend_range": 2.0
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"Resonator_Cello": {
+			"type": "NodeResonator",
+			"params": {
+				"body_type": 0,
+				"tune": -12.0,
+				"tune_mod_depth": 0.0,
+				"decay": 6.0,
+				"decay_mod_depth": 0.0,
+				"material": 0.45,
+				"material_mod_depth": 0.0,
+				"position": 0.12,
+				"position_mod_depth": 0.0,
+				"inharmonicity": 0.0,
+				"inharmonicity_mod_depth": 0.0,
+				"brightness": 0.0,
+				"listen": 0.7,
+				"listen_mod_depth": 0.0,
+				"width": 0.3,
+				"release": 0.35,
+				"modes": 32,
+				"plate_ratio": 1.5,
+				"stereo": 0,
+				"courses": 1,
+				"detune": 4.0,
+				"tension": 0.0,
+				"rattle": 0.0,
+				"drive": 0.0,
+				"track": 0,
+				"frequency": 220.0,
+				"frequency_mod_depth": 0.0,
+				"level": 0.55,
+				"exciter_type": 4,
+				"hardness": 0.5,
+				"hardness_mod_depth": 0.0,
+				"color": 0.5,
+				"color_mod_depth": 0.0,
+				"noise": 0.1,
+				"length": 0.1,
+				"density": 50.0,
+				"density_mod_depth": 0.0,
+				"velocity_amount": 0.6,
+				"exciter_level": 1.0,
+				"bow_pressure": 0.55,
+				"bow_pressure_mod_depth": 0.0,
+				"bow_speed": 0.55,
+				"bow_speed_mod_depth": 0.0
+			},
+			"position_x": 528.0,
+			"position_y": 816.0
+		},
+		"LFO_Vibrato": {
+			"type": "NodeLFO",
+			"params": {
+				"frequency": 5.2,
+				"waveform": 0,
+				"polarity": 0,
+				"range_mode": 0,
+				"mode": 0,
+				"rate_mode": 0,
+				"trigger_mode": 0,
+				"phase_offset": 0.0,
+				"output_scale": 1.0,
+				"sync_division_beats": 1.0
+			},
+			"position_x": 528.0,
+			"position_y": 1584.0
+		},
+		"Reverb_Hall": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 2,
+				"size": 0.75,
+				"decay": 0.65,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.25
+			},
+			"position_x": 960.0,
+			"position_y": 816.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 0.39
+			},
+			"position_x": 1392.0,
+			"position_y": 816.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Resonator_Cello",
+			"to_port": 2
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Resonator_Cello",
+			"to_port": 5
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Resonator_Cello",
+			"to_port": 4
+		},
+		{
+			"from_node": "Resonator_Cello",
+			"from_port": 1,
+			"to_node": "Reverb_Hall",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Hall",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Vibrato",
+			"source_port": 0,
+			"target_node": "Resonator_Cello",
+			"target_port": 6,
+			"depth": 0.12,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -0.12,
+			"max_value": 0.12,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "vibrato",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}

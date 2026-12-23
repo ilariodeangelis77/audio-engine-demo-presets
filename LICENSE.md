@@ -2,8 +2,9 @@
 
 Copyright 2026 Ilario De Angelis.
 
-The presets in this repository (every `.graph` file and `index.json`) and its pictures (every `.png`
-file, under `art/` and `packs/`) are licensed under the Creative Commons Attribution 4.0 International
+The presets in this repository (every `.graph` file and `index.json`), its samples and captures (every
+`.wav` file under `Samples/` and `.nam` file under `Captures/`) and its pictures (every `.png` file, under
+`art/` and `packs/`) are licensed under the Creative Commons Attribution 4.0 International
 licence (CC-BY-4.0).
 
 You are free to share (copy and redistribute in any medium or format) and adapt (remix, transform and

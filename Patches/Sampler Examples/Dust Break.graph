@@ -1,0 +1,406 @@
+{
+	"version": 1,
+	"max_voices": 1,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"preset": {
+		"format": 1,
+		"id": "de48c42b-acb4-558e-b9c7-46b2e6cb6fde",
+		"kind": "patch",
+		"name": "Dust Break",
+		"author": "Ilario De Angelis",
+		"description": "Plays itself: three one-shot Samplers, struck on their Trigger. Two Euclid rings play the kick and the snare; a Steps line plays the hat and pitches it a few semitones up and down. The three go through the Distortion's Soft curve and the Compressor, which pulls the dust up between the hits.",
+		"category": "Drum & Percussion",
+		"tags": [
+			"Rhythmic",
+			"Tempo-synced",
+			"Dirty",
+			"Punchy"
+		],
+		"created": "2026-12-22T00:00:00Z",
+		"modified": "2026-12-22T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"file_refs": [
+		{
+			"path": "../../Samples/kick.wav",
+			"sha256": "2e21ec8ebdfdc599ba7dca2a97f8866754f19b834ccb7af382082f3456352412",
+			"size": 32728
+		},
+		{
+			"path": "../../Samples/snare.wav",
+			"sha256": "a850ba450dd8ca790861168e4ecbeeb5acfe538debaf405c0ec35403859b594f",
+			"size": 28888
+		},
+		{
+			"path": "../../Samples/hat.wav",
+			"sha256": "f8a2809e53296fc040aac57b7e66da563bf3788b26f8ad4720e459fb44a18167",
+			"size": 8728
+		}
+	],
+	"nodes": {
+		"Clock_Main": {
+			"type": "NodeClock",
+			"params": {
+				"rate": 18,
+				"tempo_source": 0,
+				"bpm": 92.0,
+				"swing": 0.16,
+				"gate": 0.5,
+				"run": 0
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"Euclid_Kick": {
+			"type": "NodeEuclid",
+			"params": {
+				"hits": 5,
+				"steps": 16,
+				"rotate": 0
+			},
+			"position_x": 528.0,
+			"position_y": 48.0
+		},
+		"Euclid_Snare": {
+			"type": "NodeEuclid",
+			"params": {
+				"hits": 2,
+				"steps": 16,
+				"rotate": 4
+			},
+			"position_x": 528.0,
+			"position_y": 624.0
+		},
+		"Steps_Hat": {
+			"type": "NodeSteps",
+			"params": {
+				"length": 8,
+				"direction": 0,
+				"seed": 1,
+				"values": [
+					0.5,
+					0.5,
+					0.62,
+					0.5,
+					0.5,
+					0.38,
+					0.5,
+					0.75,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0
+				],
+				"gates": [
+					1.0,
+					0.5,
+					1.0,
+					1.0,
+					1.0,
+					0.5,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0
+				]
+			},
+			"position_x": 528.0,
+			"position_y": 1200.0
+		},
+		"Sampler_Kick": {
+			"type": "NodeSampler",
+			"params": {
+				"sample_file": "../../Samples/kick.wav",
+				"zones": [],
+				"map_name": "",
+				"map_note": "",
+				"root": 60.0,
+				"transpose": 0.0,
+				"transpose_mod_depth": 0.0,
+				"fine": 0.0,
+				"track": 1,
+				"start": 0.0,
+				"start_mod_depth": 0.0,
+				"end": 1.0,
+				"loop": 0,
+				"loop_start": 0.0,
+				"loop_end": 1.0,
+				"loop_crossfade": 0.0,
+				"direction": 0,
+				"play": 1,
+				"release": 10.0,
+				"velocity_amount": 1.0,
+				"level": 0.9,
+				"level_mod_depth": 0.0
+			},
+			"position_x": 960.0,
+			"position_y": 48.0
+		},
+		"Sampler_Snare": {
+			"type": "NodeSampler",
+			"params": {
+				"sample_file": "../../Samples/snare.wav",
+				"zones": [],
+				"map_name": "",
+				"map_note": "",
+				"root": 60.0,
+				"transpose": 0.0,
+				"transpose_mod_depth": 0.0,
+				"fine": 0.0,
+				"track": 1,
+				"start": 0.0,
+				"start_mod_depth": 0.0,
+				"end": 1.0,
+				"loop": 0,
+				"loop_start": 0.0,
+				"loop_end": 1.0,
+				"loop_crossfade": 0.0,
+				"direction": 0,
+				"play": 1,
+				"release": 10.0,
+				"velocity_amount": 1.0,
+				"level": 0.7,
+				"level_mod_depth": 0.0
+			},
+			"position_x": 960.0,
+			"position_y": 624.0
+		},
+		"Sampler_Hat": {
+			"type": "NodeSampler",
+			"params": {
+				"sample_file": "../../Samples/hat.wav",
+				"zones": [],
+				"map_name": "",
+				"map_note": "",
+				"root": 60.0,
+				"transpose": 0.0,
+				"transpose_mod_depth": 0.0,
+				"fine": 0.0,
+				"track": 1,
+				"start": 0.0,
+				"start_mod_depth": 0.0,
+				"end": 1.0,
+				"loop": 0,
+				"loop_start": 0.0,
+				"loop_end": 1.0,
+				"loop_crossfade": 0.0,
+				"direction": 0,
+				"play": 1,
+				"release": 10.0,
+				"velocity_amount": 1.0,
+				"level": 0.35,
+				"level_mod_depth": 0.0
+			},
+			"position_x": 960.0,
+			"position_y": 1152.0
+		},
+		"Distortion_Dust": {
+			"type": "NodeDistortion",
+			"params": {
+				"type": 0,
+				"drive": 8.0,
+				"drive_mod_depth": 0.0,
+				"bias": 0.0,
+				"bias_mod_depth": 0.0,
+				"bits": 8.0,
+				"bits_mod_depth": 0.0,
+				"rate": 8000.0,
+				"rate_mod_depth": 0.0,
+				"tone": -0.2,
+				"tone_mod_depth": 0.0,
+				"mix": 1.0,
+				"mix_mod_depth": 0.0,
+				"output": 0.0,
+				"output_mod_depth": 0.0
+			},
+			"position_x": 1392.0,
+			"position_y": 624.0
+		},
+		"Compressor_Pull": {
+			"type": "NodeCompressor",
+			"params": {
+				"threshold": -24.0,
+				"threshold_mod_depth": 0.0,
+				"ratio": 4.0,
+				"ratio_mod_depth": 0.0,
+				"attack": 8.0,
+				"release": 90.0,
+				"knee": 6.0,
+				"makeup": 6.0,
+				"makeup_mod_depth": 0.0,
+				"auto_makeup": 0,
+				"mix": 1.0,
+				"mix_mod_depth": 0.0,
+				"detection": 0,
+				"link": 1
+			},
+			"position_x": 2256.0,
+			"position_y": 624.0
+		},
+		"Reverb_Room": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 1,
+				"size": 0.3,
+				"decay": 0.3,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.12
+			},
+			"position_x": 2688.0,
+			"position_y": 624.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 0.5
+			},
+			"position_x": 3120.0,
+			"position_y": 624.0
+		},
+		"Filter_Offset": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 1,
+				"cutoff": 20.0,
+				"resonance": 0.707,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 624.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "Clock_Main",
+			"from_port": 0,
+			"to_node": "Euclid_Kick",
+			"to_port": 0
+		},
+		{
+			"from_node": "Clock_Main",
+			"from_port": 0,
+			"to_node": "Euclid_Snare",
+			"to_port": 0
+		},
+		{
+			"from_node": "Clock_Main",
+			"from_port": 0,
+			"to_node": "Steps_Hat",
+			"to_port": 0
+		},
+		{
+			"from_node": "Euclid_Kick",
+			"from_port": 0,
+			"to_node": "Sampler_Kick",
+			"to_port": 3
+		},
+		{
+			"from_node": "Euclid_Snare",
+			"from_port": 0,
+			"to_node": "Sampler_Snare",
+			"to_port": 3
+		},
+		{
+			"from_node": "Steps_Hat",
+			"from_port": 1,
+			"to_node": "Sampler_Hat",
+			"to_port": 3
+		},
+		{
+			"from_node": "Sampler_Kick",
+			"from_port": 0,
+			"to_node": "Distortion_Dust",
+			"to_port": 0
+		},
+		{
+			"from_node": "Sampler_Snare",
+			"from_port": 0,
+			"to_node": "Distortion_Dust",
+			"to_port": 0
+		},
+		{
+			"from_node": "Sampler_Hat",
+			"from_port": 0,
+			"to_node": "Distortion_Dust",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Offset",
+			"from_port": 0,
+			"to_node": "Compressor_Pull",
+			"to_port": 0
+		},
+		{
+			"from_node": "Compressor_Pull",
+			"from_port": 0,
+			"to_node": "Reverb_Room",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Room",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		},
+		{
+			"from_node": "Distortion_Dust",
+			"from_port": 0,
+			"to_node": "Filter_Offset",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "Steps_Hat",
+			"source_port": 0,
+			"target_node": "Sampler_Hat",
+			"target_port": 5,
+			"depth": 8.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 8.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "hat pitch",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}

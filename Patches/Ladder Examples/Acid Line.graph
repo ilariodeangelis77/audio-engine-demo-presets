@@ -1,0 +1,433 @@
+{
+	"version": 1,
+	"max_voices": 1,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"preset": {
+		"format": 1,
+		"id": "05a320fe-a315-50b7-b585-0c89c2340e02",
+		"kind": "patch",
+		"name": "Acid Line",
+		"author": "Ilario De Angelis",
+		"description": "Plays itself: a Clock walks a sixteen-step line in A minor into a saw, and the Ladder's Diode model squelches it at 90 % Resonance. An envelope on every step opens the Cutoff (in octaves) and pushes the Drive; a second Steps line accents some steps, and Key at 50 % keeps the squelch with the notes. More Drive grits it up, and squashes the resonance as a driven ladder does.",
+		"category": "Bass",
+		"tags": [
+			"Aggressive",
+			"Rhythmic",
+			"Mono",
+			"Analog-style",
+			"Retro"
+		],
+		"created": "2026-12-17T00:00:00Z",
+		"modified": "2026-12-17T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"Clock_Main": {
+			"type": "NodeClock",
+			"params": {
+				"rate": 18,
+				"tempo_source": 0,
+				"bpm": 124.0,
+				"swing": 0.0,
+				"gate": 0.55,
+				"run": 0
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"Steps_Line": {
+			"type": "NodeSteps",
+			"params": {
+				"length": 16,
+				"direction": 0,
+				"seed": 1,
+				"values": [
+					0.0,
+					0.0,
+					0.2916666666666667,
+					0.0,
+					0.125,
+					0.0,
+					0.4166666666666667,
+					0.20833333333333334,
+					0.0,
+					0.2916666666666667,
+					0.0,
+					0.5,
+					0.125,
+					0.0,
+					0.3333333333333333,
+					0.2916666666666667
+				],
+				"gates": [
+					1.0,
+					1.0,
+					1.0,
+					0.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					0.0,
+					1.0,
+					1.0,
+					1.0,
+					0.0,
+					1.0,
+					1.0
+				]
+			},
+			"position_x": 528.0,
+			"position_y": 816.0
+		},
+		"Steps_Accent": {
+			"type": "NodeSteps",
+			"params": {
+				"length": 16,
+				"direction": 0,
+				"seed": 1,
+				"values": [
+					1.0,
+					0.0,
+					0.0,
+					0.0,
+					1.0,
+					0.0,
+					0.0,
+					1.0,
+					0.0,
+					0.0,
+					1.0,
+					0.0,
+					0.0,
+					0.0,
+					1.0,
+					0.0
+				],
+				"gates": [
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0
+				]
+			},
+			"position_x": 528.0,
+			"position_y": 1200.0
+		},
+		"Quantize_Line": {
+			"type": "NodeQuantize",
+			"params": {
+				"input_mode": 0,
+				"range": 2,
+				"low_note": 33,
+				"transpose": 0,
+				"root": 9,
+				"scale": 2
+			},
+			"position_x": 960.0,
+			"position_y": 432.0
+		},
+		"Oscillator_Saw": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 0.0,
+				"detune": 0.0,
+				"frequency": 110.0,
+				"retrig": false
+			},
+			"position_x": 1392.0,
+			"position_y": 192.0
+		},
+		"ADSR_Squelch": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1.0,
+				"decay_ms": 190.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 90.0,
+				"amplitude": 0.8,
+				"output_scale": 1.0
+			},
+			"position_x": 960.0,
+			"position_y": 1008.0
+		},
+		"Ladder_Acid": {
+			"type": "NodeLadder",
+			"params": {
+				"model": 1,
+				"cutoff": 400.0,
+				"cutoff_mod_depth": 0.0,
+				"resonance": 0.9,
+				"resonance_mod_depth": 0.0,
+				"drive": 0.0,
+				"drive_mod_depth": 0.0,
+				"slope": 3,
+				"key": 0.5,
+				"bias": 0.2,
+				"bass": 1
+			},
+			"position_x": 1824.0,
+			"position_y": 432.0
+		},
+		"ADSR_Amp": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 2.0,
+				"decay_ms": 240.0,
+				"sustain_lvl": 0.55,
+				"release_ms": 60.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 2688.0,
+			"position_y": 816.0
+		},
+		"Delay_Echo": {
+			"type": "NodeDelay",
+			"params": {
+				"interval": 362.9,
+				"feedback": 0.3,
+				"mix": 0.16
+			},
+			"position_x": 3120.0,
+			"position_y": 816.0
+		},
+		"Reverb_Room": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 1,
+				"size": 0.35,
+				"decay": 0.35,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.1
+			},
+			"position_x": 3552.0,
+			"position_y": 816.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 0.22
+			},
+			"position_x": 3984.0,
+			"position_y": 816.0
+		},
+		"Filter_Offset": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 1,
+				"cutoff": 20.0,
+				"resonance": 0.707,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 2256.0,
+			"position_y": 432.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "Quantize_Line",
+			"from_port": 0,
+			"to_node": "Oscillator_Saw",
+			"to_port": 3
+		},
+		{
+			"from_node": "Steps_Line",
+			"from_port": 1,
+			"to_node": "ADSR_Squelch",
+			"to_port": 1
+		},
+		{
+			"from_node": "Steps_Line",
+			"from_port": 1,
+			"to_node": "ADSR_Amp",
+			"to_port": 1
+		},
+		{
+			"from_node": "Clock_Main",
+			"from_port": 0,
+			"to_node": "Steps_Line",
+			"to_port": 0
+		},
+		{
+			"from_node": "Clock_Main",
+			"from_port": 0,
+			"to_node": "Steps_Accent",
+			"to_port": 0
+		},
+		{
+			"from_node": "Steps_Line",
+			"from_port": 0,
+			"to_node": "Quantize_Line",
+			"to_port": 0
+		},
+		{
+			"from_node": "Quantize_Line",
+			"from_port": 0,
+			"to_node": "Ladder_Acid",
+			"to_port": 1
+		},
+		{
+			"from_node": "Oscillator_Saw",
+			"from_port": 0,
+			"to_node": "Ladder_Acid",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Offset",
+			"from_port": 0,
+			"to_node": "ADSR_Amp",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Amp",
+			"from_port": 0,
+			"to_node": "Delay_Echo",
+			"to_port": 0
+		},
+		{
+			"from_node": "Delay_Echo",
+			"from_port": 0,
+			"to_node": "Reverb_Room",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Room",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		},
+		{
+			"from_node": "Ladder_Acid",
+			"from_port": 0,
+			"to_node": "Filter_Offset",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "ADSR_Squelch",
+			"source_port": 1,
+			"target_node": "Ladder_Acid",
+			"target_port": 2,
+			"depth": 4.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 4.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "squelch",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 2,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "ADSR_Squelch",
+			"source_port": 1,
+			"target_node": "Ladder_Acid",
+			"target_port": 5,
+			"depth": 8.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 8.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#a9b36a",
+			"label": "bite",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 3,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "Steps_Accent",
+			"source_port": 0,
+			"target_node": "ADSR_Squelch",
+			"target_port": 6,
+			"depth": 0.4,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 0.4,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#c18cff",
+			"label": "accent",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}

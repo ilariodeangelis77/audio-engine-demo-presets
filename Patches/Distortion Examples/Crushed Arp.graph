@@ -1,0 +1,368 @@
+{
+	"version": 1,
+	"max_voices": 1,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"preset": {
+		"format": 1,
+		"id": "0e95e78e-356c-5cb8-bf85-64562aad5f31",
+		"kind": "patch",
+		"name": "Crushed Arp",
+		"author": "Ilario De Angelis",
+		"description": "Plays itself: a Clock walks a sixteen-step line in A minor pentatonic into a triangle, and two Distortions take it apart. Bitcrush first, which a slow LFO moves between 3 and 7 bits, so the quiet ends of each note break up into steps; then Downsample, whose Rate a two-bar LFO sweeps an octave and a half either side of 3 kHz, from a soft whistle of aliasing to a harsh one. The Tone takes the edge off the top.",
+		"category": "Arp & Sequence",
+		"tags": [
+			"Dirty",
+			"Rhythmic",
+			"Tempo-synced",
+			"Mono",
+			"Retro"
+		],
+		"created": "2026-12-17T00:00:00Z",
+		"modified": "2026-12-17T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"Clock_Main": {
+			"type": "NodeClock",
+			"params": {
+				"rate": 18,
+				"tempo_source": 0,
+				"bpm": 112.0,
+				"swing": 0.0,
+				"gate": 0.5,
+				"run": 0
+			},
+			"position_x": 96.0,
+			"position_y": 816.0
+		},
+		"Steps_Line": {
+			"type": "NodeSteps",
+			"params": {
+				"length": 16,
+				"direction": 0,
+				"seed": 1,
+				"values": [
+					0.0,
+					0.5,
+					0.2916666666666667,
+					0.625,
+					0.0,
+					0.4166666666666667,
+					0.7916666666666666,
+					0.5,
+					0.125,
+					0.625,
+					0.2916666666666667,
+					0.9166666666666666,
+					0.0,
+					0.5,
+					0.7083333333333334,
+					0.4166666666666667
+				],
+				"gates": [
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					0.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					0.0,
+					1.0,
+					1.0
+				]
+			},
+			"position_x": 528.0,
+			"position_y": 816.0
+		},
+		"Quantize_Line": {
+			"type": "NodeQuantize",
+			"params": {
+				"input_mode": 0,
+				"range": 2,
+				"low_note": 45,
+				"transpose": 0,
+				"root": 9,
+				"scale": 0
+			},
+			"position_x": 960.0,
+			"position_y": 432.0
+		},
+		"Oscillator_Tri": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 3,
+				"transpose": 0.0,
+				"detune": 0.0,
+				"frequency": 110.0,
+				"retrig": false
+			},
+			"position_x": 1392.0,
+			"position_y": 192.0
+		},
+		"ADSR_Amp": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 2.0,
+				"decay_ms": 220.0,
+				"sustain_lvl": 0.35,
+				"release_ms": 120.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 432.0
+		},
+		"Distortion_Bits": {
+			"type": "NodeDistortion",
+			"params": {
+				"type": 4,
+				"drive": 0.0,
+				"drive_mod_depth": 0.0,
+				"bias": 0.0,
+				"bias_mod_depth": 0.0,
+				"bits": 5.0,
+				"bits_mod_depth": 0.0,
+				"rate": 8000.0,
+				"rate_mod_depth": 0.0,
+				"tone": 0.0,
+				"tone_mod_depth": 0.0,
+				"mix": 1.0,
+				"mix_mod_depth": 0.0,
+				"output": 0.0,
+				"output_mod_depth": 0.0
+			},
+			"position_x": 2256.0,
+			"position_y": 432.0
+		},
+		"LFO_Bits": {
+			"type": "NodeLFO",
+			"params": {
+				"frequency": 0.07,
+				"waveform": 1,
+				"polarity": 0,
+				"range_mode": 0,
+				"mode": 0,
+				"rate_mode": 0,
+				"trigger_mode": 0,
+				"phase_offset": 0.0,
+				"output_scale": 1.0,
+				"sync_division_beats": 1.0
+			},
+			"position_x": 2256.0,
+			"position_y": 1008.0
+		},
+		"Distortion_Rate": {
+			"type": "NodeDistortion",
+			"params": {
+				"type": 5,
+				"drive": 0.0,
+				"drive_mod_depth": 0.0,
+				"bias": 0.0,
+				"bias_mod_depth": 0.0,
+				"bits": 8.0,
+				"bits_mod_depth": 0.0,
+				"rate": 3000.0,
+				"rate_mod_depth": 0.0,
+				"tone": -0.35,
+				"tone_mod_depth": 0.0,
+				"mix": 1.0,
+				"mix_mod_depth": 0.0,
+				"output": 0.0,
+				"output_mod_depth": 0.0
+			},
+			"position_x": 2688.0,
+			"position_y": 432.0
+		},
+		"LFO_Rate": {
+			"type": "NodeLFO",
+			"params": {
+				"frequency": 0.25,
+				"waveform": 1,
+				"polarity": 0,
+				"range_mode": 0,
+				"mode": 0,
+				"rate_mode": 1,
+				"trigger_mode": 2,
+				"phase_offset": 0.0,
+				"output_scale": 1.0,
+				"sync_division_beats": 8.0
+			},
+			"position_x": 2688.0,
+			"position_y": 1008.0
+		},
+		"Delay_Echo": {
+			"type": "NodeDelay",
+			"params": {
+				"interval": 401.8,
+				"feedback": 0.32,
+				"mix": 0.18
+			},
+			"position_x": 3120.0,
+			"position_y": 432.0
+		},
+		"Reverb_Room": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 1,
+				"size": 0.4,
+				"decay": 0.4,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.12
+			},
+			"position_x": 3552.0,
+			"position_y": 432.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 0.3
+			},
+			"position_x": 3984.0,
+			"position_y": 432.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "Quantize_Line",
+			"from_port": 0,
+			"to_node": "Oscillator_Tri",
+			"to_port": 3
+		},
+		{
+			"from_node": "Steps_Line",
+			"from_port": 1,
+			"to_node": "ADSR_Amp",
+			"to_port": 1
+		},
+		{
+			"from_node": "Clock_Main",
+			"from_port": 0,
+			"to_node": "Steps_Line",
+			"to_port": 0
+		},
+		{
+			"from_node": "Steps_Line",
+			"from_port": 0,
+			"to_node": "Quantize_Line",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Tri",
+			"from_port": 0,
+			"to_node": "ADSR_Amp",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Amp",
+			"from_port": 0,
+			"to_node": "Distortion_Bits",
+			"to_port": 0
+		},
+		{
+			"from_node": "Distortion_Bits",
+			"from_port": 0,
+			"to_node": "Distortion_Rate",
+			"to_port": 0
+		},
+		{
+			"from_node": "Distortion_Rate",
+			"from_port": 0,
+			"to_node": "Delay_Echo",
+			"to_port": 0
+		},
+		{
+			"from_node": "Delay_Echo",
+			"from_port": 0,
+			"to_node": "Reverb_Room",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Room",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Bits",
+			"source_port": 0,
+			"target_node": "Distortion_Bits",
+			"target_port": 3,
+			"depth": 2.0,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -2.0,
+			"max_value": 2.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "bits",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 2,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Rate",
+			"source_port": 0,
+			"target_node": "Distortion_Rate",
+			"target_port": 4,
+			"depth": 1.5,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -1.5,
+			"max_value": 1.5,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#a9b36a",
+			"label": "rate sweep",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}

@@ -1,0 +1,476 @@
+{
+	"version": 1,
+	"max_voices": 1,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"preset": {
+		"format": 1,
+		"id": "4bf74196-4f3d-5fe4-b658-ef7c2d4d1e69",
+		"kind": "patch",
+		"name": "Pumping Pad",
+		"author": "Ilario De Angelis",
+		"description": "Plays itself: a kick on every beat and a pad of saws stacked in fifths, its root moving once a bar. The pad and its reverb go through the Compressor while the kick feeds its Sidechain, so the pad ducks under each kick and swells back: the pump of house music. Release sets how fast it comes back, Ratio how deep it goes. The Sidechain takes the kick before its own volume, so turning the kick down leaves the pump as it is.",
+		"category": "Pad",
+		"tags": [
+			"Rhythmic",
+			"Tempo-synced",
+			"Wide",
+			"Evolving",
+			"Warm"
+		],
+		"created": "2026-12-22T00:00:00Z",
+		"modified": "2026-12-22T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"Clock_Bars": {
+			"type": "NodeClock",
+			"params": {
+				"rate": 6,
+				"tempo_source": 0,
+				"bpm": 122.0,
+				"swing": 0.0,
+				"gate": 0.5,
+				"run": 0
+			},
+			"position_x": 96.0,
+			"position_y": 432.0
+		},
+		"Steps_Roots": {
+			"type": "NodeSteps",
+			"params": {
+				"length": 4,
+				"direction": 0,
+				"seed": 1,
+				"values": [
+					0.0,
+					0.125,
+					0.4166666666666667,
+					0.20833333333333334,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0,
+					0.0
+				],
+				"gates": [
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					1.0
+				]
+			},
+			"position_x": 528.0,
+			"position_y": 432.0
+		},
+		"Quantize_Roots": {
+			"type": "NodeQuantize",
+			"params": {
+				"input_mode": 0,
+				"range": 2,
+				"low_note": 45,
+				"transpose": 0,
+				"root": 9,
+				"scale": 0
+			},
+			"position_x": 960.0,
+			"position_y": 432.0
+		},
+		"Oscillator_Root": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 0.0,
+				"detune": -6.0,
+				"frequency": 110.0,
+				"retrig": false
+			},
+			"position_x": 1392.0,
+			"position_y": 48.0
+		},
+		"Oscillator_Fifth": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 7.0,
+				"detune": 5.0,
+				"frequency": 110.0,
+				"retrig": false
+			},
+			"position_x": 1392.0,
+			"position_y": 432.0
+		},
+		"Oscillator_Ninth": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 2,
+				"transpose": 14.0,
+				"detune": -3.0,
+				"frequency": 110.0,
+				"retrig": false
+			},
+			"position_x": 1392.0,
+			"position_y": 816.0
+		},
+		"Filter_Pad": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 0,
+				"cutoff": 1500.0,
+				"resonance": 0.8,
+				"slope": 1,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 432.0
+		},
+		"LFO_Open": {
+			"type": "NodeLFO",
+			"params": {
+				"frequency": 0.08,
+				"waveform": 1,
+				"polarity": 0,
+				"range_mode": 0,
+				"mode": 0,
+				"rate_mode": 0,
+				"trigger_mode": 0,
+				"phase_offset": 0.0,
+				"output_scale": 1.0,
+				"sync_division_beats": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 816.0
+		},
+		"Gain_Pad": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.25
+			},
+			"position_x": 2256.0,
+			"position_y": 432.0
+		},
+		"Chorus_Width": {
+			"type": "NodeChorus",
+			"params": {
+				"rate_hz": 0.3,
+				"depth_ms": 4.0,
+				"delay_ms": 14.0,
+				"mix": 0.5,
+				"feedback": 0.0
+			},
+			"position_x": 2688.0,
+			"position_y": 432.0
+		},
+		"Reverb_Hall": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 2,
+				"size": 0.7,
+				"decay": 0.6,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.3
+			},
+			"position_x": 3120.0,
+			"position_y": 432.0
+		},
+		"Compressor_Pump": {
+			"type": "NodeCompressor",
+			"params": {
+				"threshold": -24.0,
+				"threshold_mod_depth": 0.0,
+				"ratio": 4.0,
+				"ratio_mod_depth": 0.0,
+				"attack": 1.0,
+				"release": 170.0,
+				"knee": 6.0,
+				"makeup": 0.0,
+				"makeup_mod_depth": 0.0,
+				"auto_makeup": 0,
+				"mix": 1.0,
+				"mix_mod_depth": 0.0,
+				"detection": 0,
+				"link": 1
+			},
+			"position_x": 3552.0,
+			"position_y": 432.0
+		},
+		"Clock_Beat": {
+			"type": "NodeClock",
+			"params": {
+				"rate": 12,
+				"tempo_source": 0,
+				"bpm": 122.0,
+				"swing": 0.0,
+				"gate": 0.15,
+				"run": 0
+			},
+			"position_x": 2256.0,
+			"position_y": 1488.0
+		},
+		"Oscillator_Kick": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": 0.0,
+				"detune": 0.0,
+				"frequency": 46.0,
+				"retrig": false
+			},
+			"position_x": 2688.0,
+			"position_y": 1104.0
+		},
+		"ADSR_KickPitch": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 0.5,
+				"decay_ms": 45.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 20.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 2688.0,
+			"position_y": 1680.0
+		},
+		"ADSR_Kick": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1.0,
+				"decay_ms": 240.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 80.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 3120.0,
+			"position_y": 1296.0
+		},
+		"Gain_Kick": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.55
+			},
+			"position_x": 3552.0,
+			"position_y": 1296.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 0.77
+			},
+			"position_x": 3984.0,
+			"position_y": 816.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "Quantize_Roots",
+			"from_port": 0,
+			"to_node": "Oscillator_Root",
+			"to_port": 3
+		},
+		{
+			"from_node": "Quantize_Roots",
+			"from_port": 0,
+			"to_node": "Oscillator_Fifth",
+			"to_port": 3
+		},
+		{
+			"from_node": "Quantize_Roots",
+			"from_port": 0,
+			"to_node": "Oscillator_Ninth",
+			"to_port": 3
+		},
+		{
+			"from_node": "Clock_Beat",
+			"from_port": 0,
+			"to_node": "ADSR_KickPitch",
+			"to_port": 1
+		},
+		{
+			"from_node": "Clock_Beat",
+			"from_port": 0,
+			"to_node": "ADSR_Kick",
+			"to_port": 1
+		},
+		{
+			"from_node": "Clock_Bars",
+			"from_port": 0,
+			"to_node": "Steps_Roots",
+			"to_port": 0
+		},
+		{
+			"from_node": "Steps_Roots",
+			"from_port": 0,
+			"to_node": "Quantize_Roots",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Root",
+			"from_port": 0,
+			"to_node": "Filter_Pad",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Fifth",
+			"from_port": 0,
+			"to_node": "Filter_Pad",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Ninth",
+			"from_port": 0,
+			"to_node": "Filter_Pad",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Pad",
+			"from_port": 0,
+			"to_node": "Gain_Pad",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Pad",
+			"from_port": 0,
+			"to_node": "Chorus_Width",
+			"to_port": 0
+		},
+		{
+			"from_node": "Chorus_Width",
+			"from_port": 0,
+			"to_node": "Reverb_Hall",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Hall",
+			"from_port": 0,
+			"to_node": "Compressor_Pump",
+			"to_port": 0
+		},
+		{
+			"from_node": "Compressor_Pump",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Kick",
+			"from_port": 0,
+			"to_node": "ADSR_Kick",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Kick",
+			"from_port": 0,
+			"to_node": "Gain_Kick",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Kick",
+			"from_port": 0,
+			"to_node": "Compressor_Pump",
+			"to_port": 1
+		},
+		{
+			"from_node": "Gain_Kick",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "LFO_Open",
+			"source_port": 0,
+			"target_node": "Filter_Pad",
+			"target_port": 1,
+			"depth": 700.0,
+			"is_bipolar": true,
+			"input_mode": "bipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": -700.0,
+			"max_value": 700.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "slow opening",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		},
+		{
+			"id": 2,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "ADSR_KickPitch",
+			"source_port": 1,
+			"target_node": "Oscillator_Kick",
+			"target_port": 2,
+			"depth": 140.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 140.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#a9b36a",
+			"label": "kick drop",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}

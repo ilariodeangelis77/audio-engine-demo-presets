@@ -14,7 +14,7 @@ The app fetches `index.json`, lists the presets, and installs the ones you pick 
 
 ## What is in it
 
-Every preset is built from the engine's own modules: no samples, SoundFonts, MIDI files or captures, so `index.json` lists no files besides the presets.
+Every preset is built from the engine's own modules. Two packs also play files, which come with them: Sampler Examples the samples in `Samples/` and Capture Examples the captures in `Captures/`. All of them are our own.
 
 | Preset | Kind | Category | Snapshots | Morph | Folder |
 | --- | --- | --- | --- | --- | --- |
@@ -94,6 +94,50 @@ Every preset is built from the engine's own modules: no samples, SoundFonts, MID
 | Dewdrops | patch | FX & Texture | Dew, Brook | A/B | Patches/Petalcore |
 | Dusk Meadow | patch | FX & Texture | Crickets, Songbirds | A/B | Patches/Petalcore |
 | Seedling 808 | patch | Bass | Soft, Bloom | A/B | Patches/Petalcore |
+| Driven Keys | patch | Keys | None |  | Patches/Distortion Examples |
+| Fuzz Lead | patch | Lead | None |  | Patches/Distortion Examples |
+| Folded Sine | patch | Lead | None |  | Patches/Distortion Examples |
+| Tube Bass | patch | Bass | None |  | Patches/Distortion Examples |
+| Crushed Arp | patch | Arp & Sequence | None |  | Patches/Distortion Examples |
+| Pumping Pad | patch | Pad | None |  | Patches/Dynamics Examples |
+| Glued Chords | patch | Keys | None |  | Patches/Dynamics Examples |
+| Squashed Drums | patch | Drum & Percussion | None |  | Patches/Dynamics Examples |
+| Talking Bass | patch | Bass | None |  | Patches/Dynamics Examples |
+| Clean Room | patch | FX & Texture | Dry, Wide, Sway | A/B | Patches/Guitar Examples |
+| Edge of Breakup | patch | FX & Texture | Rhythm, Push | A/B | Patches/Guitar Examples |
+| Tight Rhythm | patch | FX & Texture | Rhythm, Lead | A/B | Patches/Guitar Examples |
+| Split Fuzz | patch | FX & Texture | Clean, Both, Fuzz | A/B | Patches/Guitar Examples |
+| Talking Filter | patch | FX & Texture | Follow, Fixed | A/B | Patches/Guitar Examples |
+| Two Amps | patch | FX & Texture | Clean, Crunch, Wide | A/B | Patches/Guitar Examples |
+| Swell | patch | FX & Texture | Near, Far | A/B | Patches/Guitar Examples |
+| Guitar and Bass Synth | patch | FX & Texture | Off, Under | A/B | Patches/Guitar Examples |
+| Low Tuning | patch | FX & Texture | Down 2, Down 5 | A/B | Patches/Guitar Examples |
+| Layers | patch | FX & Texture | Play, Loop | A/B | Patches/Guitar Examples |
+| Acid Line | patch | Bass | None |  | Patches/Ladder Examples |
+| Screaming Sweep | patch | Lead | None |  | Patches/Ladder Examples |
+| Filter Sine | patch | Lead | None |  | Patches/Ladder Examples |
+| Marimba Hall | patch | Bell & Mallet | None |  | Patches/Modelled Examples |
+| Nylon Guitar | patch | Pluck | None |  | Patches/Modelled Examples |
+| Twelve String | patch | Pluck | None |  | Patches/Modelled Examples |
+| Bowed Cello | patch | Strings | None |  | Patches/Modelled Examples |
+| Bowed Glass | patch | Drone & Atmosphere | None |  | Patches/Modelled Examples |
+| Tine Keys | patch | Keys | None |  | Patches/Modelled Examples |
+| Tubular Bells | patch | Bell & Mallet | None |  | Patches/Modelled Examples |
+| Tension Toms | patch | Drum & Percussion | None |  | Patches/Modelled Examples |
+| Breath Flute | patch | Brass & Wind | None |  | Patches/Modelled Examples |
+| Sitar Buzz | patch | Pluck | None |  | Patches/Modelled Examples |
+| Driven Steel | patch | Lead | None |  | Patches/Modelled Examples |
+| Rain on a Plate | patch | FX & Texture | None |  | Patches/Modelled Examples |
+| Karplus by Hand | patch | Pluck | None |  | Patches/Modelled Examples |
+| Sympathetic Strings | patch | Pad | None |  | Patches/Modelled Examples |
+| Gamelan Machine | patch | Arp & Sequence | None |  | Patches/Modelled Examples |
+| Bowed Rust | patch | Drone & Atmosphere | None |  | Patches/Modelled Examples |
+| Dust Break | patch | Drum & Percussion | None |  | Patches/Sampler Examples |
+| Hollow Reel | patch | Pad | None |  | Patches/Sampler Examples |
+| Backwards Bells | patch | Bell & Mallet | None |  | Patches/Sampler Examples |
+| Struck Glass | patch | Bell & Mallet | None |  | Patches/Sampler Examples |
+| Rust Cloud | patch | Drone & Atmosphere | None |  | Patches/Sampler Examples |
+| Three Boxes | patch | Lead | Small Box, Tall Box, Pocket Radio | A/B | Patches/Capture Examples |
 | Tape Wobble | snippet | FX & Texture | None |  | Snippets |
 | Rotor Cabinet | snippet | FX & Texture | None |  | Snippets |
 | Blackhole Tail | snippet | FX & Texture | None |  | Snippets |
@@ -193,6 +237,59 @@ The patches in `Patches/Petalcore` are keys for botanica, also called petalcore:
 | Dusk Meadow | FX & Texture | Crickets, Songbirds |
 | Seedling 808 | Bass | Soft, Bloom |
 
+## Examples
+
+The packs whose names end in Examples are the graphs of the Audio Engine project's `examples/` folder, a few for each newer module. They need an Audio Engine build from 2026-12-23 or later.
+
+Guitar Examples plays what comes in, so put the plugin on an audio track with a guitar: the standalone app has no audio input and stays silent. Sampler Examples plays WAV files rendered from our own patches. Capture Examples plays three captures through one Neural Processor; they are filters of our own written as NAM models, not recordings of anyone's gear.
+
+| Patch | Category | Folder |
+| --- | --- | --- |
+| Driven Keys | Keys | Patches/Distortion Examples |
+| Fuzz Lead | Lead | Patches/Distortion Examples |
+| Folded Sine | Lead | Patches/Distortion Examples |
+| Tube Bass | Bass | Patches/Distortion Examples |
+| Crushed Arp | Arp & Sequence | Patches/Distortion Examples |
+| Pumping Pad | Pad | Patches/Dynamics Examples |
+| Glued Chords | Keys | Patches/Dynamics Examples |
+| Squashed Drums | Drum & Percussion | Patches/Dynamics Examples |
+| Talking Bass | Bass | Patches/Dynamics Examples |
+| Clean Room | FX & Texture | Patches/Guitar Examples |
+| Edge of Breakup | FX & Texture | Patches/Guitar Examples |
+| Tight Rhythm | FX & Texture | Patches/Guitar Examples |
+| Split Fuzz | FX & Texture | Patches/Guitar Examples |
+| Talking Filter | FX & Texture | Patches/Guitar Examples |
+| Two Amps | FX & Texture | Patches/Guitar Examples |
+| Swell | FX & Texture | Patches/Guitar Examples |
+| Guitar and Bass Synth | FX & Texture | Patches/Guitar Examples |
+| Low Tuning | FX & Texture | Patches/Guitar Examples |
+| Layers | FX & Texture | Patches/Guitar Examples |
+| Acid Line | Bass | Patches/Ladder Examples |
+| Screaming Sweep | Lead | Patches/Ladder Examples |
+| Filter Sine | Lead | Patches/Ladder Examples |
+| Marimba Hall | Bell & Mallet | Patches/Modelled Examples |
+| Nylon Guitar | Pluck | Patches/Modelled Examples |
+| Twelve String | Pluck | Patches/Modelled Examples |
+| Bowed Cello | Strings | Patches/Modelled Examples |
+| Bowed Glass | Drone & Atmosphere | Patches/Modelled Examples |
+| Tine Keys | Keys | Patches/Modelled Examples |
+| Tubular Bells | Bell & Mallet | Patches/Modelled Examples |
+| Tension Toms | Drum & Percussion | Patches/Modelled Examples |
+| Breath Flute | Brass & Wind | Patches/Modelled Examples |
+| Sitar Buzz | Pluck | Patches/Modelled Examples |
+| Driven Steel | Lead | Patches/Modelled Examples |
+| Rain on a Plate | FX & Texture | Patches/Modelled Examples |
+| Karplus by Hand | Pluck | Patches/Modelled Examples |
+| Sympathetic Strings | Pad | Patches/Modelled Examples |
+| Gamelan Machine | Arp & Sequence | Patches/Modelled Examples |
+| Bowed Rust | Drone & Atmosphere | Patches/Modelled Examples |
+| Dust Break | Drum & Percussion | Patches/Sampler Examples |
+| Hollow Reel | Pad | Patches/Sampler Examples |
+| Backwards Bells | Bell & Mallet | Patches/Sampler Examples |
+| Struck Glass | Bell & Mallet | Patches/Sampler Examples |
+| Rust Cloud | Drone & Atmosphere | Patches/Sampler Examples |
+| Three Boxes | Lead | Patches/Capture Examples |
+
 ## Filter blends
 
 Where snapshots differ in Filter type (Low Pass, Band Pass, High Pass), blending them glides the filter through Band Pass instead of switching halfway. Glass Pad, Lodestone Drift, Tidal Field do this. Gravity Bass and Pendulum Keys and Rust Cathedral use the Filter's Morph type, whose knob moves smoothly between low, band and high pass; the snapshots set the knob, and in Gravity Bass the wobble LFO sweeps it too. These need an Audio Engine build from 2026-12-02 or later: an older build plays the Morph type as Tilt.
@@ -215,10 +312,17 @@ Each folder of `Patches/` is a pack of its own in the browser, with its own art;
 | Rooftop Funk | Patches/Rooftop Funk | `#b5cf5a` | 0.72, 0.41 | 52 KiB | 105 KiB |
 | Fog and Rust | Patches/Fog and Rust | `#dbb155` | 0.72, 0.38 | 81 KiB | 184 KiB |
 | Petalcore | Patches/Petalcore | `#e07a8f` | 0.72, 0.41 | 48 KiB | 91 KiB |
+| Capture Examples | Patches/Capture Examples | `#d9645a` | 0.72, 0.50 | 55 KiB | 120 KiB |
+| Distortion Examples | Patches/Distortion Examples | `#ed6335` | 0.72, 0.50 | 63 KiB | 138 KiB |
+| Dynamics Examples | Patches/Dynamics Examples | `#d08a4e` | 0.69, 0.50 | 39 KiB | 120 KiB |
+| Guitar Examples | Patches/Guitar Examples | `#d08a4e` | 0.72, 0.41 | 39 KiB | 74 KiB |
+| Ladder Examples | Patches/Ladder Examples | `#dbb155` | 0.72, 0.50 | 56 KiB | 117 KiB |
+| Modelled Examples | Patches/Modelled Examples | `#3fb29c` | 0.72, 0.50 | 59 KiB | 139 KiB |
+| Sampler Examples | Patches/Sampler Examples | `#4fc4d1` | 0.72, 0.50 | 58 KiB | 119 KiB |
 
 ## Licence
 
-All presets and pictures are by Ilario De Angelis and licensed under the Creative Commons Attribution 4.0 International licence (CC-BY-4.0): you may use, share and adapt them, including commercially, with credit. Sounds you make or record with the presets are yours, with no credit needed. See LICENSE.md.
+All presets, samples, captures and pictures are by Ilario De Angelis and licensed under the Creative Commons Attribution 4.0 International licence (CC-BY-4.0): you may use, share and adapt them, including commercially, with credit. Sounds you make or record with the presets are yours, with no credit needed. See LICENSE.md.
 
 ## How it is made
 

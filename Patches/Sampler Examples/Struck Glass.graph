@@ -1,0 +1,282 @@
+{
+	"version": 1,
+	"max_voices": 8,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"preset": {
+		"format": 1,
+		"id": "148fb014-a760-5a24-aa22-5062877f7bca",
+		"kind": "patch",
+		"name": "Struck Glass",
+		"author": "Ilario De Angelis",
+		"description": "A small sampled instrument, made from our own Resonator: eight blows on a plate of glass over two keys, two velocities that fade into each other, and two that take turns, so a repeated note is never the same twice. Open Map on the display to see it. An ADSR shapes each note (Play Envelope).",
+		"category": "Bell & Mallet",
+		"tags": [
+			"Bright",
+			"Poly",
+			"Velocity",
+			"Physical"
+		],
+		"created": "2026-12-22T00:00:00Z",
+		"modified": "2026-12-22T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"file_refs": [
+		{
+			"path": "../../Samples/glass_60_soft_1.wav",
+			"sha256": "dff4a63e5e0428b47680eee22ac7a25e2dcdcc68e6226c02bce65622e6a39aa8",
+			"size": 59608
+		},
+		{
+			"path": "../../Samples/glass_60_soft_2.wav",
+			"sha256": "3f2614202329d457d2f199b79db63999ce0495e3ca37ac0ddd788a69f1462359",
+			"size": 59608
+		},
+		{
+			"path": "../../Samples/glass_60_hard_1.wav",
+			"sha256": "536bcac6a5e763d58dc2fe53bf7c11167905e80d6107fdb5b5239929ade9598a",
+			"size": 59608
+		},
+		{
+			"path": "../../Samples/glass_60_hard_2.wav",
+			"sha256": "7f843a04d8861ad20aec68d9ee087d545862d6a5fd652f867998c18e5f74b093",
+			"size": 59608
+		},
+		{
+			"path": "../../Samples/glass_72_soft_1.wav",
+			"sha256": "773eae61ad967b28110e2e88031a3ffb8fa3052eeee2cbb32cb5e3b9286aa79d",
+			"size": 59608
+		},
+		{
+			"path": "../../Samples/glass_72_soft_2.wav",
+			"sha256": "3975e84c10de6298431073fb1e27693023cabaf3c1fe2b3b7829f4ca6283fa57",
+			"size": 59608
+		},
+		{
+			"path": "../../Samples/glass_72_hard_1.wav",
+			"sha256": "56762661c7e2e6752ac1367247cc1316ed03586f7951d3398578793da29fd727",
+			"size": 59608
+		},
+		{
+			"path": "../../Samples/glass_72_hard_2.wav",
+			"sha256": "5123d804c1e81c1134f02e5e6533cf47d099af6ba90acd8cc0ad005155fb3d94",
+			"size": 59608
+		}
+	],
+	"nodes": {
+		"MIDIIn_Keys": {
+			"type": "NodeMIDIIn",
+			"params": {
+				"bend_range": 2.0
+			},
+			"position_x": 96.0,
+			"position_y": 432.0
+		},
+		"Sampler_Glass": {
+			"type": "NodeSampler",
+			"params": {
+				"sample_file": "",
+				"zones": [
+					{
+						"file": "../../Samples/glass_60_soft_1.wav",
+						"high_key": 65,
+						"high_velocity": 94,
+						"fade_out": 25,
+						"level": 0.45,
+						"group": 1,
+						"turns": 2
+					},
+					{
+						"file": "../../Samples/glass_60_soft_2.wav",
+						"high_key": 65,
+						"high_velocity": 94,
+						"fade_out": 25,
+						"level": 0.45,
+						"group": 1,
+						"turns": 2,
+						"turn": 1
+					},
+					{
+						"file": "../../Samples/glass_60_hard_1.wav",
+						"high_key": 65,
+						"low_velocity": 70,
+						"fade_in": 25,
+						"group": 2,
+						"turns": 2
+					},
+					{
+						"file": "../../Samples/glass_60_hard_2.wav",
+						"high_key": 65,
+						"low_velocity": 70,
+						"fade_in": 25,
+						"group": 2,
+						"turns": 2,
+						"turn": 1
+					},
+					{
+						"file": "../../Samples/glass_72_soft_1.wav",
+						"low_key": 66,
+						"high_velocity": 94,
+						"fade_out": 25,
+						"level": 0.45,
+						"group": 3,
+						"turns": 2,
+						"root": 72.0
+					},
+					{
+						"file": "../../Samples/glass_72_soft_2.wav",
+						"low_key": 66,
+						"high_velocity": 94,
+						"fade_out": 25,
+						"level": 0.45,
+						"group": 3,
+						"turns": 2,
+						"root": 72.0,
+						"turn": 1
+					},
+					{
+						"file": "../../Samples/glass_72_hard_1.wav",
+						"low_key": 66,
+						"low_velocity": 70,
+						"fade_in": 25,
+						"group": 4,
+						"turns": 2,
+						"root": 72.0
+					},
+					{
+						"file": "../../Samples/glass_72_hard_2.wav",
+						"low_key": 66,
+						"low_velocity": 70,
+						"fade_in": 25,
+						"group": 4,
+						"turns": 2,
+						"root": 72.0,
+						"turn": 1
+					}
+				],
+				"map_name": "Struck Glass",
+				"map_note": "",
+				"root": 60.0,
+				"transpose": 0.0,
+				"transpose_mod_depth": 0.0,
+				"fine": 0.0,
+				"track": 0,
+				"start": 0.0,
+				"start_mod_depth": 0.0,
+				"end": 1.0,
+				"loop": 0,
+				"loop_start": 0.0,
+				"loop_end": 1.0,
+				"loop_crossfade": 0.0,
+				"direction": 0,
+				"play": 2,
+				"release": 10.0,
+				"velocity_amount": 0.6,
+				"level": 1.4,
+				"level_mod_depth": 0.0
+			},
+			"position_x": 528.0,
+			"position_y": 432.0
+		},
+		"ADSR_Amp": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1.0,
+				"decay_ms": 900.0,
+				"sustain_lvl": 0.4,
+				"release_ms": 350.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 960.0,
+			"position_y": 816.0
+		},
+		"Chorus_Width": {
+			"type": "NodeChorus",
+			"params": {
+				"rate_hz": 0.5,
+				"depth_ms": 1.5,
+				"delay_ms": 9.0,
+				"mix": 0.25,
+				"feedback": 0.0
+			},
+			"position_x": 1392.0,
+			"position_y": 816.0
+		},
+		"Reverb_Room": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 5,
+				"size": 0.5,
+				"decay": 0.45,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.2
+			},
+			"position_x": 1824.0,
+			"position_y": 816.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 0.5
+			},
+			"position_x": 2256.0,
+			"position_y": 816.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Sampler_Glass",
+			"to_port": 1
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Sampler_Glass",
+			"to_port": 2
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "Sampler_Glass",
+			"to_port": 4
+		},
+		{
+			"from_node": "MIDIIn_Keys",
+			"from_port": 5,
+			"to_node": "ADSR_Amp",
+			"to_port": 1
+		},
+		{
+			"from_node": "Sampler_Glass",
+			"from_port": 0,
+			"to_node": "ADSR_Amp",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Amp",
+			"from_port": 0,
+			"to_node": "Chorus_Width",
+			"to_port": 0
+		},
+		{
+			"from_node": "Chorus_Width",
+			"from_port": 0,
+			"to_node": "Reverb_Room",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Room",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": []
+}

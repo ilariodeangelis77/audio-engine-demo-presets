@@ -1,0 +1,454 @@
+{
+	"version": 1,
+	"max_voices": 1,
+	"bypass_state": {},
+	"chain_members": {},
+	"composition_groups": {},
+	"preset": {
+		"format": 1,
+		"id": "ebd1ac9f-95bd-57fc-8d40-5febcfaa3581",
+		"kind": "patch",
+		"name": "Squashed Drums",
+		"author": "Ilario De Angelis",
+		"description": "Plays itself: a kick, a snare and hats from three Euclid rings, summed and squashed. The Compressor is fast and hard (8:1) and its Mix at 60 % keeps the dry hits on top of the flattened ones, which is parallel compression: the room between the hits comes up and the hits keep their punch. The Limiter then lifts the kit 9 dB into its Ceiling, and nothing gets past it.",
+		"category": "Drum & Percussion",
+		"tags": [
+			"Rhythmic",
+			"Tempo-synced",
+			"Aggressive",
+			"Punchy"
+		],
+		"created": "2026-12-22T00:00:00Z",
+		"modified": "2026-12-22T00:00:00Z",
+		"made_with": "Audio Engine (graph format 1)",
+		"license": "CC-BY-4.0"
+	},
+	"nodes": {
+		"Clock_Main": {
+			"type": "NodeClock",
+			"params": {
+				"rate": 18,
+				"tempo_source": 0,
+				"bpm": 104.0,
+				"swing": 0.12,
+				"gate": 0.5,
+				"run": 0
+			},
+			"position_x": 96.0,
+			"position_y": 1104.0
+		},
+		"Euclid_Kick": {
+			"type": "NodeEuclid",
+			"params": {
+				"hits": 5,
+				"steps": 16,
+				"rotate": 0
+			},
+			"position_x": 528.0,
+			"position_y": 384.0
+		},
+		"GateLength_Kick": {
+			"type": "NodeGateLength",
+			"params": {
+				"length_ms": 30.0,
+				"retrigger": 0
+			},
+			"position_x": 960.0,
+			"position_y": 384.0
+		},
+		"Oscillator_Kick": {
+			"type": "NodeOscillator",
+			"params": {
+				"waveform": 0,
+				"transpose": 0.0,
+				"detune": 0.0,
+				"frequency": 48.0,
+				"retrig": false
+			},
+			"position_x": 1392.0,
+			"position_y": 48.0
+		},
+		"ADSR_KickPitch": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 0.5,
+				"decay_ms": 40.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 20.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 1392.0,
+			"position_y": 576.0
+		},
+		"ADSR_Kick": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1.0,
+				"decay_ms": 260.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 80.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 288.0
+		},
+		"Gain_Kick": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.6
+			},
+			"position_x": 2256.0,
+			"position_y": 288.0
+		},
+		"Euclid_Snare": {
+			"type": "NodeEuclid",
+			"params": {
+				"hits": 2,
+				"steps": 16,
+				"rotate": 4
+			},
+			"position_x": 528.0,
+			"position_y": 1104.0
+		},
+		"GateLength_Snare": {
+			"type": "NodeGateLength",
+			"params": {
+				"length_ms": 30.0,
+				"retrigger": 0
+			},
+			"position_x": 960.0,
+			"position_y": 1104.0
+		},
+		"Noise_Snare": {
+			"type": "NodeNoise",
+			"params": {
+				"color": 0.0
+			},
+			"position_x": 1392.0,
+			"position_y": 816.0
+		},
+		"Filter_Snare": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 2,
+				"cutoff": 1800.0,
+				"resonance": 0.9,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 816.0
+		},
+		"ADSR_Snare": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 1.0,
+				"decay_ms": 170.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 90.0,
+				"amplitude": 1.0,
+				"output_scale": 1.0
+			},
+			"position_x": 2256.0,
+			"position_y": 1008.0
+		},
+		"Euclid_Hat": {
+			"type": "NodeEuclid",
+			"params": {
+				"hits": 11,
+				"steps": 16,
+				"rotate": 0
+			},
+			"position_x": 528.0,
+			"position_y": 1680.0
+		},
+		"GateLength_Hat": {
+			"type": "NodeGateLength",
+			"params": {
+				"length_ms": 12.0,
+				"retrigger": 0
+			},
+			"position_x": 960.0,
+			"position_y": 1680.0
+		},
+		"Noise_Hat": {
+			"type": "NodeNoise",
+			"params": {
+				"color": 0.6
+			},
+			"position_x": 1392.0,
+			"position_y": 1392.0
+		},
+		"Filter_Hat": {
+			"type": "NodeFilter",
+			"params": {
+				"mode": 1,
+				"cutoff": 7500.0,
+				"resonance": 0.8,
+				"slope": 0,
+				"drive": 0.0,
+				"gain": 0.0,
+				"mix": 1.0
+			},
+			"position_x": 1824.0,
+			"position_y": 1392.0
+		},
+		"ADSR_Hat": {
+			"type": "NodeADSR",
+			"params": {
+				"attack_ms": 0.5,
+				"decay_ms": 45.0,
+				"sustain_lvl": 0.0,
+				"release_ms": 30.0,
+				"amplitude": 0.4,
+				"output_scale": 1.0
+			},
+			"position_x": 2256.0,
+			"position_y": 1584.0
+		},
+		"Gain_Kit": {
+			"type": "NodeGain",
+			"params": {
+				"gain": 0.6
+			},
+			"position_x": 2688.0,
+			"position_y": 816.0
+		},
+		"Reverb_Room": {
+			"type": "NodeReverb",
+			"params": {
+				"type": 1,
+				"size": 0.35,
+				"decay": 0.3,
+				"diffusion": 0.7,
+				"pre_delay": 20.0,
+				"motion": 0.2,
+				"mix": 0.14
+			},
+			"position_x": 3120.0,
+			"position_y": 816.0
+		},
+		"Compressor_Squash": {
+			"type": "NodeCompressor",
+			"params": {
+				"threshold": -32.0,
+				"threshold_mod_depth": 0.0,
+				"ratio": 8.0,
+				"ratio_mod_depth": 0.0,
+				"attack": 0.5,
+				"release": 70.0,
+				"knee": 6.0,
+				"makeup": 12.0,
+				"makeup_mod_depth": 0.0,
+				"auto_makeup": 0,
+				"mix": 0.6,
+				"mix_mod_depth": 0.0,
+				"detection": 0,
+				"link": 1
+			},
+			"position_x": 3552.0,
+			"position_y": 816.0
+		},
+		"Limiter_Wall": {
+			"type": "NodeLimiter",
+			"params": {
+				"gain": 9.0,
+				"gain_mod_depth": 0.0,
+				"ceiling": -1.0,
+				"ceiling_mod_depth": 0.0,
+				"release": 60.0,
+				"lookahead": 5
+			},
+			"position_x": 3984.0,
+			"position_y": 816.0
+		},
+		"Output_Main": {
+			"type": "NodeOutput",
+			"params": {
+				"volume": 0.63
+			},
+			"position_x": 4416.0,
+			"position_y": 816.0
+		}
+	},
+	"connections": [
+		{
+			"from_node": "GateLength_Kick",
+			"from_port": 0,
+			"to_node": "ADSR_KickPitch",
+			"to_port": 1
+		},
+		{
+			"from_node": "GateLength_Kick",
+			"from_port": 0,
+			"to_node": "ADSR_Kick",
+			"to_port": 1
+		},
+		{
+			"from_node": "GateLength_Snare",
+			"from_port": 0,
+			"to_node": "ADSR_Snare",
+			"to_port": 1
+		},
+		{
+			"from_node": "GateLength_Hat",
+			"from_port": 0,
+			"to_node": "ADSR_Hat",
+			"to_port": 1
+		},
+		{
+			"from_node": "Clock_Main",
+			"from_port": 0,
+			"to_node": "Euclid_Kick",
+			"to_port": 0
+		},
+		{
+			"from_node": "Clock_Main",
+			"from_port": 0,
+			"to_node": "Euclid_Snare",
+			"to_port": 0
+		},
+		{
+			"from_node": "Clock_Main",
+			"from_port": 0,
+			"to_node": "Euclid_Hat",
+			"to_port": 0
+		},
+		{
+			"from_node": "Euclid_Kick",
+			"from_port": 0,
+			"to_node": "GateLength_Kick",
+			"to_port": 0
+		},
+		{
+			"from_node": "Oscillator_Kick",
+			"from_port": 0,
+			"to_node": "ADSR_Kick",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Kick",
+			"from_port": 0,
+			"to_node": "Gain_Kick",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Kick",
+			"from_port": 0,
+			"to_node": "Gain_Kit",
+			"to_port": 0
+		},
+		{
+			"from_node": "Euclid_Snare",
+			"from_port": 0,
+			"to_node": "GateLength_Snare",
+			"to_port": 0
+		},
+		{
+			"from_node": "Noise_Snare",
+			"from_port": 0,
+			"to_node": "Filter_Snare",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Snare",
+			"from_port": 0,
+			"to_node": "ADSR_Snare",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Snare",
+			"from_port": 0,
+			"to_node": "Gain_Kit",
+			"to_port": 0
+		},
+		{
+			"from_node": "Euclid_Hat",
+			"from_port": 0,
+			"to_node": "GateLength_Hat",
+			"to_port": 0
+		},
+		{
+			"from_node": "Noise_Hat",
+			"from_port": 0,
+			"to_node": "Filter_Hat",
+			"to_port": 0
+		},
+		{
+			"from_node": "Filter_Hat",
+			"from_port": 0,
+			"to_node": "ADSR_Hat",
+			"to_port": 0
+		},
+		{
+			"from_node": "ADSR_Hat",
+			"from_port": 0,
+			"to_node": "Gain_Kit",
+			"to_port": 0
+		},
+		{
+			"from_node": "Gain_Kit",
+			"from_port": 0,
+			"to_node": "Reverb_Room",
+			"to_port": 0
+		},
+		{
+			"from_node": "Reverb_Room",
+			"from_port": 0,
+			"to_node": "Compressor_Squash",
+			"to_port": 0
+		},
+		{
+			"from_node": "Compressor_Squash",
+			"from_port": 0,
+			"to_node": "Limiter_Wall",
+			"to_port": 0
+		},
+		{
+			"from_node": "Limiter_Wall",
+			"from_port": 0,
+			"to_node": "Output_Main",
+			"to_port": 0
+		}
+	],
+	"modulation_routes": [
+		{
+			"id": 1,
+			"schema_version": 5,
+			"enabled": true,
+			"source_node": "ADSR_KickPitch",
+			"source_port": 1,
+			"target_node": "Oscillator_Kick",
+			"target_port": 2,
+			"depth": 140.0,
+			"is_bipolar": false,
+			"input_mode": "unipolar",
+			"source_output_scale": 1.0,
+			"route_type": "control",
+			"transform": "linear",
+			"remap_enabled": false,
+			"remap_curve_id": "",
+			"remap_curve": [],
+			"remap_interpolation": "linear",
+			"clamp_enabled": true,
+			"min_value": 0.0,
+			"max_value": 140.0,
+			"slew_ms": 0.0,
+			"has_scale_source": false,
+			"scale_node": "",
+			"scale_port": 0,
+			"ui_color": "#73c8ff",
+			"label": "kick drop",
+			"selected": false,
+			"voice_mode": "auto",
+			"source_voice_scope": "auto",
+			"target_voice_scope": "auto",
+			"voice_display": "exact",
+			"voice_aggregation": "none"
+		}
+	]
+}
