@@ -277,7 +277,7 @@
 				"bow_speed_mod_depth": 0.0
 			},
 			"position_x": 1392.0,
-			"position_y": 1344.0
+			"position_y": 1200.0
 		},
 		"Delay_Echo": {
 			"type": "NodeDelay",

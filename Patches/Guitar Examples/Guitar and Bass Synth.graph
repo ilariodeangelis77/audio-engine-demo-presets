@@ -820,7 +820,7 @@
 				}
 			},
 			"position_x": 528.0,
-			"position_y": 48.0
+			"position_y": 96.0
 		},
 		"Cab": {
 			"type": "NodeGraphMacro",
@@ -1009,7 +1009,7 @@
 				}
 			},
 			"position_x": 960.0,
-			"position_y": 48.0
+			"position_y": 96.0
 		},
 		"Filter_NoHum": {
 			"type": "NodeFilter",
@@ -1155,24 +1155,24 @@
 			"params": {
 				"gain": 1.0
 			},
-			"position_x": 4128.0,
-			"position_y": 432.0
+			"position_x": 4032.0,
+			"position_y": 384.0
 		},
 		"Output_Main": {
 			"type": "NodeOutput",
 			"params": {
 				"volume": 1.0
 			},
-			"position_x": 4512.0,
-			"position_y": 432.0
+			"position_x": 4416.0,
+			"position_y": 384.0
 		},
 		"Gain_Trim": {
 			"type": "NodeGain",
 			"params": {
 				"gain": 1.522
 			},
-			"position_x": 4320.0,
-			"position_y": 432.0
+			"position_x": 4224.0,
+			"position_y": 384.0
 		}
 	},
 	"connections": [

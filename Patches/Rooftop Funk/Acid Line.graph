@@ -234,6 +234,18 @@
 			"pin_2": {
 				"x": 1944.0,
 				"y": 696.0
+			},
+			"pin_3": {
+				"x": 504.0,
+				"y": 1056.0
+			},
+			"pin_4": {
+				"x": 936.0,
+				"y": 1464.0
+			},
+			"pin_5": {
+				"x": 1368.0,
+				"y": 1464.0
 			}
 		},
 		"routes": [
@@ -245,6 +257,17 @@
 				"pins": [
 					"pin_1",
 					"pin_2"
+				]
+			},
+			{
+				"from_node": "MIDIIn_Keys",
+				"from_port": 2,
+				"to_node": "SampleHold_Velocity",
+				"to_port": 0,
+				"pins": [
+					"pin_3",
+					"pin_4",
+					"pin_5"
 				]
 			}
 		]
@@ -376,7 +399,7 @@
 				"output_scale": 1.0
 			},
 			"position_x": 960.0,
-			"position_y": 1680.0
+			"position_y": 1584.0
 		},
 		"SampleHold_Velocity": {
 			"type": "NodeSampleHold",
@@ -386,7 +409,7 @@
 				"seed": 1
 			},
 			"position_x": 1392.0,
-			"position_y": 1680.0
+			"position_y": 1584.0
 		},
 		"Filter_Offset": {
 			"type": "NodeFilter",

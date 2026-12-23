@@ -89,7 +89,7 @@
 				"output_scale": 1.0
 			},
 			"position_x": 480.0,
-			"position_y": 1104.0
+			"position_y": 1152.0
 		},
 		"SampleHold_Velocity": {
 			"type": "NodeSampleHold",

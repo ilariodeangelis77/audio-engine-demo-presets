@@ -27,8 +27,8 @@
 	"cable_pins": {
 		"pins": {
 			"pin_1": {
-				"x": 1704.0,
-				"y": 312.0
+				"x": 1368.0,
+				"y": 984.0
 			}
 		},
 		"routes": [
@@ -36,6 +36,15 @@
 				"from_node": "MIDIIn_Keys",
 				"from_port": 5,
 				"to_node": "ADSR_Pad",
+				"to_port": 1,
+				"pins": [
+					"pin_1"
+				]
+			},
+			{
+				"from_node": "MIDIIn_Keys",
+				"from_port": 5,
+				"to_node": "ADSR_Break",
 				"to_port": 1,
 				"pins": [
 					"pin_1"

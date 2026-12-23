@@ -274,7 +274,7 @@
 								"mix": 1.0
 							},
 							"position_x": 1824.0,
-							"position_y": 144.0
+							"position_y": 192.0
 						},
 						"MacroOutput": {
 							"type": "NodeGraphMacroOutput",
@@ -293,7 +293,7 @@
 								]
 							},
 							"position_x": 2064.0,
-							"position_y": 144.0
+							"position_y": 192.0
 						}
 					},
 					"bypass_state": {},
@@ -364,6 +364,25 @@
 					},
 					"macro_surface": {
 						"layout": {}
+					},
+					"cable_pins": {
+						"pins": {
+							"pin_1": {
+								"x": 504.0,
+								"y": 408.0
+							}
+						},
+						"routes": [
+							{
+								"from_node": "MacroInput",
+								"from_port": 0,
+								"to_node": "Crossfade_On",
+								"to_port": 0,
+								"pins": [
+									"pin_1"
+								]
+							}
+						]
 					}
 				}
 			},
@@ -1200,7 +1219,7 @@
 								"mix": 1.0
 							},
 							"position_x": 1536.0,
-							"position_y": 528.0
+							"position_y": 576.0
 						},
 						"MacroOutput": {
 							"type": "NodeGraphMacroOutput",
@@ -1219,7 +1238,7 @@
 								]
 							},
 							"position_x": 1776.0,
-							"position_y": 528.0
+							"position_y": 576.0
 						}
 					},
 					"bypass_state": {},

@@ -149,6 +149,25 @@
 		"made_with": "Audio Engine (graph format 1)",
 		"license": "CC-BY-4.0"
 	},
+	"cable_pins": {
+		"pins": {
+			"pin_1": {
+				"x": 1656.0,
+				"y": 624.0
+			}
+		},
+		"routes": [
+			{
+				"from_node": "Cab",
+				"from_port": 0,
+				"to_node": "Gain_Both",
+				"to_port": 0,
+				"pins": [
+					"pin_1"
+				]
+			}
+		]
+	},
 	"nodes": {
 		"MIDIIn_Keys": {
 			"type": "NodeMIDIIn",

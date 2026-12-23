@@ -514,7 +514,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 2160.0,
+			"position_x": 2064.0,
 			"position_y": 432.0
 		},
 		"PhaseVocoder_Fairy": {
@@ -526,7 +526,7 @@
 				"quality": 2,
 				"phase_lock": false
 			},
-			"position_x": 2592.0,
+			"position_x": 2496.0,
 			"position_y": 432.0
 		},
 		"Gain_Smooth": {
@@ -534,7 +534,7 @@
 			"params": {
 				"gain": 1.0
 			},
-			"position_x": 2976.0,
+			"position_x": 2880.0,
 			"position_y": 432.0
 		},
 		"LiveBuffer_Choir": {
@@ -546,7 +546,7 @@
 				"freeze": 0.0,
 				"monitor": 0.0
 			},
-			"position_x": 2976.0,
+			"position_x": 2880.0,
 			"position_y": 816.0
 		},
 		"SpliceEchoBuffer_Stutter": {
@@ -560,7 +560,7 @@
 				"spread": 0.8,
 				"mix": 0.0
 			},
-			"position_x": 3312.0,
+			"position_x": 3216.0,
 			"position_y": 816.0
 		},
 		"Random_Flip": {
@@ -576,7 +576,7 @@
 				"seed_mode": 0,
 				"output_scale": 1.0
 			},
-			"position_x": 3312.0,
+			"position_x": 3216.0,
 			"position_y": 1200.0
 		},
 		"Chorus_Choir": {
@@ -588,7 +588,7 @@
 				"mix": 0.4,
 				"feedback": 0.0
 			},
-			"position_x": 3744.0,
+			"position_x": 3648.0,
 			"position_y": 432.0
 		},
 		"Reverb_Hall": {
@@ -602,7 +602,7 @@
 				"motion": 0.2,
 				"mix": 0.4
 			},
-			"position_x": 4128.0,
+			"position_x": 4032.0,
 			"position_y": 432.0
 		},
 		"Gain_Trim": {
@@ -610,7 +610,7 @@
 			"params": {
 				"gain": 0.276
 			},
-			"position_x": 4464.0,
+			"position_x": 4368.0,
 			"position_y": 432.0
 		},
 		"Output_Main": {
@@ -618,7 +618,7 @@
 			"params": {
 				"volume": 1.0
 			},
-			"position_x": 4656.0,
+			"position_x": 4560.0,
 			"position_y": 432.0
 		},
 		"Math_KeyHeight": {

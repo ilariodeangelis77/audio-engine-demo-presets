@@ -4956,6 +4956,324 @@
 		"made_with": "Audio Engine (graph format 1)",
 		"license": "CC-BY-4.0"
 	},
+	"cable_pins": {
+		"pins": {
+			"pin_1": {
+				"x": 936.0,
+				"y": 744.0
+			},
+			"pin_2": {
+				"x": 1272.0,
+				"y": 744.0
+			},
+			"pin_3": {
+				"x": 408.0,
+				"y": 576.0
+			},
+			"pin_4": {
+				"x": 1800.0,
+				"y": 984.0
+			},
+			"pin_5": {
+				"x": 2136.0,
+				"y": 984.0
+			},
+			"pin_6": {
+				"x": 2136.0,
+				"y": 1560.0
+			},
+			"pin_7": {
+				"x": 1368.0,
+				"y": 1800.0
+			},
+			"pin_8": {
+				"x": 2232.0,
+				"y": 1896.0
+			},
+			"pin_9": {
+				"x": 2568.0,
+				"y": 1896.0
+			},
+			"pin_10": {
+				"x": 1704.0,
+				"y": 1560.0
+			},
+			"pin_11": {
+				"x": 2136.0,
+				"y": 576.0
+			},
+			"pin_12": {
+				"x": 840.0,
+				"y": 2136.0
+			},
+			"pin_13": {
+				"x": 2568.0,
+				"y": 2136.0
+			},
+			"pin_14": {
+				"x": 2136.0,
+				"y": 1800.0
+			},
+			"pin_15": {
+				"x": 1368.0,
+				"y": 2136.0
+			},
+			"pin_16": {
+				"x": 1368.0,
+				"y": 3000.0
+			},
+			"pin_17": {
+				"x": 1704.0,
+				"y": 3000.0
+			},
+			"pin_18": {
+				"x": 1704.0,
+				"y": 576.0
+			},
+			"pin_19": {
+				"x": 1800.0,
+				"y": 2376.0
+			},
+			"pin_20": {
+				"x": 2568.0,
+				"y": 3048.0
+			},
+			"pin_21": {
+				"x": 1704.0,
+				"y": 96.0
+			},
+			"pin_22": {
+				"x": 1368.0,
+				"y": 1560.0
+			},
+			"pin_23": {
+				"x": 840.0,
+				"y": 984.0
+			},
+			"pin_24": {
+				"x": 936.0,
+				"y": 1800.0
+			},
+			"pin_25": {
+				"x": 1368.0,
+				"y": 2376.0
+			},
+			"pin_26": {
+				"x": 1800.0,
+				"y": 1224.0
+			},
+			"pin_27": {
+				"x": 2568.0,
+				"y": 1560.0
+			},
+			"pin_28": {
+				"x": 504.0,
+				"y": 3984.0
+			},
+			"pin_29": {
+				"x": 840.0,
+				"y": 3984.0
+			},
+			"pin_30": {
+				"x": 2568.0,
+				"y": 3864.0
+			},
+			"pin_31": {
+				"x": 2568.0,
+				"y": 504.0
+			},
+			"pin_32": {
+				"x": 3096.0,
+				"y": 4032.0
+			},
+			"pin_33": {
+				"x": 3000.0,
+				"y": 3288.0
+			}
+		},
+		"routes": [
+			{
+				"from_node": "Key_Main",
+				"from_port": 1,
+				"to_node": "Math_ChordRoot",
+				"to_port": 1,
+				"pins": [
+					"pin_1",
+					"pin_2"
+				]
+			},
+			{
+				"from_node": "Key_Main",
+				"from_port": 0,
+				"to_node": "Quantize_Mallet",
+				"to_port": 2,
+				"pins": [
+					"pin_3",
+					"pin_4",
+					"pin_5"
+				]
+			},
+			{
+				"from_node": "Key_Main",
+				"from_port": 0,
+				"to_node": "Quantize_Bell",
+				"to_port": 2,
+				"pins": [
+					"pin_3",
+					"pin_4",
+					"pin_5",
+					"pin_6"
+				]
+			},
+			{
+				"from_node": "Chance_Bell",
+				"from_port": 0,
+				"to_node": "Resonator_Bell",
+				"to_port": 3,
+				"pins": [
+					"pin_7",
+					"pin_8",
+					"pin_9"
+				]
+			},
+			{
+				"from_node": "Steps_Progression",
+				"from_port": 0,
+				"to_node": "Math_String",
+				"to_port": 1,
+				"pins": [
+					"pin_10"
+				]
+			},
+			{
+				"from_node": "Key_Main",
+				"from_port": 0,
+				"to_node": "Quantize_String",
+				"to_port": 2,
+				"pins": [
+					"pin_3",
+					"pin_4",
+					"pin_5",
+					"pin_11"
+				]
+			},
+			{
+				"from_node": "Euclid_String",
+				"from_port": 0,
+				"to_node": "Resonator_String",
+				"to_port": 3,
+				"pins": [
+					"pin_12",
+					"pin_13"
+				]
+			},
+			{
+				"from_node": "Math_Mallet",
+				"from_port": 0,
+				"to_node": "ShiftRegister_Memory",
+				"to_port": 1,
+				"pins": [
+					"pin_14",
+					"pin_15"
+				]
+			},
+			{
+				"from_node": "Chance_Box",
+				"from_port": 0,
+				"to_node": "Quantize_Box",
+				"to_port": 1,
+				"pins": [
+					"pin_16",
+					"pin_17"
+				]
+			},
+			{
+				"from_node": "Key_Main",
+				"from_port": 0,
+				"to_node": "Quantize_Box",
+				"to_port": 2,
+				"pins": [
+					"pin_3",
+					"pin_4",
+					"pin_18",
+					"pin_19"
+				]
+			},
+			{
+				"from_node": "Chance_Box",
+				"from_port": 0,
+				"to_node": "Resonator_Box",
+				"to_port": 3,
+				"pins": [
+					"pin_16",
+					"pin_17",
+					"pin_20"
+				]
+			},
+			{
+				"from_node": "Latch_Section",
+				"from_port": 0,
+				"to_node": "Logic_Tremolo",
+				"to_port": 1,
+				"pins": [
+					"pin_21",
+					"pin_22"
+				]
+			},
+			{
+				"from_node": "Key_Main",
+				"from_port": 0,
+				"to_node": "Quantize_Tremolo",
+				"to_port": 2,
+				"pins": [
+					"pin_3",
+					"pin_23",
+					"pin_24",
+					"pin_25"
+				]
+			},
+			{
+				"from_node": "Latch_Section",
+				"from_port": 0,
+				"to_node": "Resonator_Mandolin",
+				"to_port": 4,
+				"pins": [
+					"pin_26",
+					"pin_27"
+				]
+			},
+			{
+				"from_node": "Key_Main",
+				"from_port": 0,
+				"to_node": "Quantize_Fifth",
+				"to_port": 2,
+				"pins": [
+					"pin_28",
+					"pin_29",
+					"pin_30"
+				]
+			},
+			{
+				"from_node": "Logic_Breath",
+				"from_port": 0,
+				"to_node": "Resonator_Bottle",
+				"to_port": 4,
+				"pins": [
+					"pin_31",
+					"pin_32"
+				]
+			},
+			{
+				"from_node": "Math_High",
+				"from_port": 0,
+				"to_node": "Comb_Pluck",
+				"to_port": 1,
+				"pins": [
+					"pin_33"
+				]
+			}
+		]
+	},
 	"nodes": {
 		"Clock_Main": {
 			"type": "NodeClock",
@@ -4968,7 +5286,7 @@
 				"run": 0
 			},
 			"position_x": 96.0,
-			"position_y": 96.0
+			"position_y": 48.0
 		},
 		"Counter_Bar": {
 			"type": "NodeCounter",
@@ -4977,7 +5295,7 @@
 				"direction": 0
 			},
 			"position_x": 528.0,
-			"position_y": 96.0
+			"position_y": 48.0
 		},
 		"Counter_Section": {
 			"type": "NodeCounter",
@@ -4986,7 +5304,7 @@
 				"direction": 0
 			},
 			"position_x": 960.0,
-			"position_y": 96.0
+			"position_y": 48.0
 		},
 		"Latch_Section": {
 			"type": "NodeLatch",
@@ -4994,7 +5312,7 @@
 				"mode": 0
 			},
 			"position_x": 1392.0,
-			"position_y": 96.0
+			"position_y": 48.0
 		},
 		"Logic_Breath": {
 			"type": "NodeLogic",
@@ -5002,7 +5320,7 @@
 				"operator": 3
 			},
 			"position_x": 1824.0,
-			"position_y": 96.0
+			"position_y": 48.0
 		},
 		"Key_Main": {
 			"type": "NodeKey",
@@ -5889,8 +6207,8 @@
 				"bow_speed": 0.5,
 				"bow_speed_mod_depth": 0.0
 			},
-			"position_x": 960.0,
-			"position_y": 4992.0
+			"position_x": 3120.0,
+			"position_y": 5040.0
 		},
 		"Euclid_Tom": {
 			"type": "NodeEuclid",
@@ -5959,8 +6277,8 @@
 				"bow_speed": 0.5,
 				"bow_speed_mod_depth": 0.0
 			},
-			"position_x": 1392.0,
-			"position_y": 5568.0
+			"position_x": 3120.0,
+			"position_y": 5616.0
 		},
 		"Math_Hold": {
 			"type": "NodeMath",

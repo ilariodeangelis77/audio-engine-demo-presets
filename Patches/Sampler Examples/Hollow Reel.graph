@@ -37,8 +37,8 @@
 			"params": {
 				"bend_range": 2.0
 			},
-			"position_x": 144.0,
-			"position_y": 432.0
+			"position_x": 96.0,
+			"position_y": 480.0
 		},
 		"Sampler_Reel": {
 			"type": "NodeSampler",
@@ -66,8 +66,8 @@
 				"level": 0.7,
 				"level_mod_depth": 0.0
 			},
-			"position_x": 576.0,
-			"position_y": 480.0
+			"position_x": 480.0,
+			"position_y": 432.0
 		},
 		"ADSR_KeyDown": {
 			"type": "NodeADSR",
@@ -107,8 +107,8 @@
 				"bias": 0.0,
 				"bass": 1
 			},
-			"position_x": 1008.0,
-			"position_y": 480.0
+			"position_x": 960.0,
+			"position_y": 432.0
 		},
 		"ADSR_Amp": {
 			"type": "NodeADSR",

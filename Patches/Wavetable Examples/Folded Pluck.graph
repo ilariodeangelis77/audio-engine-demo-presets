@@ -75,7 +75,7 @@
 				"output_scale": 1.0
 			},
 			"position_x": 528.0,
-			"position_y": 864.0
+			"position_y": 912.0
 		},
 		"SampleHold_Velocity": {
 			"type": "NodeSampleHold",
@@ -85,7 +85,7 @@
 				"seed": 1
 			},
 			"position_x": 960.0,
-			"position_y": 864.0
+			"position_y": 912.0
 		},
 		"ADSR_Fold": {
 			"type": "NodeADSR",
@@ -98,7 +98,7 @@
 				"output_scale": 1.0
 			},
 			"position_x": 528.0,
-			"position_y": 1248.0
+			"position_y": 1296.0
 		},
 		"ADSR_Amp": {
 			"type": "NodeADSR",

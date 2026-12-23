@@ -336,10 +336,14 @@
 	"cable_pins": {
 		"pins": {
 			"pin_1": {
-				"x": 1320.0,
-				"y": 1080.0
+				"x": 504.0,
+				"y": 1872.0
 			},
 			"pin_2": {
+				"x": 1080.0,
+				"y": 1944.0
+			},
+			"pin_3": {
 				"x": 1656.0,
 				"y": 1080.0
 			}
@@ -351,7 +355,8 @@
 				"to_node": "ADSR_Click",
 				"to_port": 1,
 				"pins": [
-					"pin_1"
+					"pin_1",
+					"pin_2"
 				]
 			},
 			{
@@ -361,7 +366,8 @@
 				"to_port": 1,
 				"pins": [
 					"pin_1",
-					"pin_2"
+					"pin_2",
+					"pin_3"
 				]
 			}
 		]
@@ -373,7 +379,7 @@
 				"bend_range": 2.0
 			},
 			"position_x": 96.0,
-			"position_y": 1056.0
+			"position_y": 1200.0
 		},
 		"Oscillator_Drawbar16": {
 			"type": "NodeOscillator",
@@ -405,7 +411,7 @@
 				"retrig": true
 			},
 			"position_x": 528.0,
-			"position_y": 432.0
+			"position_y": 480.0
 		},
 		"Gain_Drawbar8": {
 			"type": "NodeGain",
@@ -425,7 +431,7 @@
 				"retrig": true
 			},
 			"position_x": 528.0,
-			"position_y": 816.0
+			"position_y": 864.0
 		},
 		"Gain_Drawbar513": {
 			"type": "NodeGain",
@@ -445,7 +451,7 @@
 				"retrig": true
 			},
 			"position_x": 528.0,
-			"position_y": 1200.0
+			"position_y": 1248.0
 		},
 		"Gain_Drawbar4": {
 			"type": "NodeGain",
@@ -465,7 +471,7 @@
 				"retrig": true
 			},
 			"position_x": 528.0,
-			"position_y": 1584.0
+			"position_y": 1632.0
 		},
 		"Gain_Drawbar223": {
 			"type": "NodeGain",
@@ -485,7 +491,7 @@
 				"retrig": true
 			},
 			"position_x": 528.0,
-			"position_y": 1968.0
+			"position_y": 2016.0
 		},
 		"Gain_Drawbar2": {
 			"type": "NodeGain",

@@ -280,7 +280,7 @@
 								"mix": 1.0
 							},
 							"position_x": 1536.0,
-							"position_y": 528.0
+							"position_y": 576.0
 						},
 						"MacroOutput": {
 							"type": "NodeGraphMacroOutput",
@@ -299,7 +299,7 @@
 								]
 							},
 							"position_x": 1776.0,
-							"position_y": 528.0
+							"position_y": 576.0
 						}
 					},
 					"bypass_state": {},

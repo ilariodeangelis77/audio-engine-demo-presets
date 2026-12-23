@@ -273,8 +273,8 @@
 	"cable_pins": {
 		"pins": {
 			"pin_1": {
-				"x": 408.0,
-				"y": 984.0
+				"x": 360.0,
+				"y": 1080.0
 			},
 			"pin_2": {
 				"x": 72.0,
@@ -306,7 +306,6 @@
 				"to_node": "ADSR_MandolinEase",
 				"to_port": 1,
 				"pins": [
-					"pin_1",
 					"pin_3",
 					"pin_4"
 				]

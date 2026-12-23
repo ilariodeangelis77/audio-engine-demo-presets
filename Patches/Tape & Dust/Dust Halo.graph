@@ -44,6 +44,16 @@
 					"pin_1",
 					"pin_2"
 				]
+			},
+			{
+				"from_node": "MIDIIn_Keys",
+				"from_port": 5,
+				"to_node": "ADSR_Crackle",
+				"to_port": 1,
+				"pins": [
+					"pin_1",
+					"pin_2"
+				]
 			}
 		]
 	},
@@ -188,7 +198,7 @@
 			"params": {
 				"color": 0.6
 			},
-			"position_x": 1344.0,
+			"position_x": 1392.0,
 			"position_y": 1920.0
 		},
 		"Filter_Crackle": {
@@ -240,7 +250,7 @@
 				"motion": 0.2,
 				"mix": 0.35
 			},
-			"position_x": 2784.0,
+			"position_x": 2976.0,
 			"position_y": 816.0
 		},
 		"Output_Main": {
@@ -248,7 +258,7 @@
 			"params": {
 				"volume": 0.303
 			},
-			"position_x": 3120.0,
+			"position_x": 3312.0,
 			"position_y": 816.0
 		},
 		"ADSR_Crackle": {
@@ -261,7 +271,7 @@
 				"amplitude": 1.0,
 				"output_scale": 1.0
 			},
-			"position_x": 2352.0,
+			"position_x": 2544.0,
 			"position_y": 1920.0
 		}
 	},
